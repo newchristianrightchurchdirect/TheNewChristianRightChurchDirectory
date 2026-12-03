@@ -1,66 +1,37 @@
-"""Fill HoG missing entries by copying verses from matching titles in other
-hymnals (PD-era texts that appear in HoG2015 unchanged)."""
-import json, os, re
-from difflib import SequenceMatcher
+"""Fill empty Hymns of Grace hymns from the same text in another hymnal we already hold.
 
-BASE = r'C:\Users\Dustina\Websites\church-directory'
-DATA = os.path.join(BASE, 'public', 'hymnal-data')
-
-def norm(s):
-    s = re.sub(r'[^a-z0-9 ]', '', (s or '').lower())
-    return re.sub(r'\s+', ' ', s).strip()
-
-def first_line(h):
-    if not h.get('verses'): return ''
-    for v in h['verses']:
-        if v.get('isChorus') == 'True': continue
-        t = (v.get('text') or '').strip().split('\n')[0]
-        return norm(t)
-    return ''
-
-hog_path = os.path.join(DATA, 'hymns_of_grace.json')
-hog = json.load(open(hog_path, encoding='utf-8'))
-missing = [h for h in hog['hymns'] if not h.get('verses')]
-
-by_title = {}
-by_firstline = {}
-for fname in ['trinity_hymnal_1961.json', 'trinity_hymnal_1990.json',
-              'sacred_harp_1991.json', 'cantus_christi.json',
-              'trinity_hymnal_baptist.json', 'book_of_psalms_for_worship.json',
-              'trinity_psalter_hymnal.json']:
-    d = json.load(open(os.path.join(DATA, fname), encoding='utf-8'))
-    for h in d['hymns']:
-        if not h.get('verses'): continue
-        t = norm(h.get('title'))
-        if t and t not in by_title:
-            by_title[t] = (fname, h)
-        fl = first_line(h)
-        if fl and fl not in by_firstline:
-            by_firstline[fl] = (fname, h)
-
-filled = 0
-for h in missing:
-    t = norm(h.get('title'))
-    src = None
-    if t in by_title:
-        src = by_title[t]
-    elif t in by_firstline:
-        src = by_firstline[t]
-    else:
-        short = ' '.join(t.split()[:5])
-        for ot, s in by_title.items():
-            if ot.startswith(short) or short.startswith(ot[:30]):
-                if SequenceMatcher(None, t, ot).ratio() > 0.95:
-                    src = s; break
-    if src:
-        fname, src_h = src
-        h['verses'] = src_h['verses']
-        filled += 1
-
-with open(hog_path, 'w', encoding='utf-8') as f:
-    json.dump(hog, f, ensure_ascii=False, indent=2)
-
-total = len(hog['hymns'])
-have = sum(1 for h in hog['hymns'] if h.get('verses'))
-print(f'Filled {filled} from other hymnals')
-print(f'HoG coverage now: {have}/{total} ({100*have/total:.1f}%)')
+Only pairs checked by eye (same hymn, same author) are listed. The text is copied as that hymnal
+prints it and the entry gets a note saying so: Hymns of Grace capitalizes divine pronouns and may
+choose or order stanzas differently, so the book's own page should replace these when available.
+usage: python scripts/fill-hog-from-other-hymnals.py [--dry]
+"""
+import json, os, sys, time
+sys.stdout.reconfigure(encoding='utf-8')
+HD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'public', 'hymnal-data')
+PAIRS = {  # HoG number: (hymnal file, number, label)
+    '80': ('trinity_psalter_hymnal', '351', 'Trinity Psalter Hymnal #351'),
+    '206': ('trinity_hymnal_1990', '498', 'Trinity Hymnal (1990) #498'),
+    '213': ('trinity_hymnal_1990', '523', 'Trinity Hymnal (1990) #523'),
+    '328': ('trinity_hymnal_1990', '107', 'Trinity Hymnal (1990) #107'),
+    '346': ('trinity_hymnal_1990', '719', 'Trinity Hymnal (1990) #719'),
+    '347': ('trinity_hymnal_1990', '450', 'Trinity Hymnal (1990) #450'),
+}
+DATA = os.path.join(HD, 'hymns_of_grace.json')
+d = json.load(open(DATA, encoding='utf-8'))
+by = {h['number']: h for h in d['hymns']}
+n = 0
+for hn, (f, num, label) in PAIRS.items():
+    h = by[hn]
+    if any(str(v.get('text', '')).strip() for v in h.get('verses') or []):
+        continue
+    src = {x['number']: x for x in json.load(open(os.path.join(HD, f + '.json'), encoding='utf-8'))['hymns']}[num]
+    h['verses'] = [{'number': v.get('number'), 'isChorus': bool(v.get('isChorus')), 'text': v['text']} for v in src['verses']]
+    h['lyricsSource'] = f'text from {label}; not yet checked against the Hymns of Grace page'
+    n += 1
+    print(f'#{hn} {h["title"]} <- {label} ({len(h["verses"])} verses)')
+print(n, 'filled')
+if n and '--dry' not in sys.argv:
+    open(f'{DATA}.bak-other-{int(time.time())}', 'wb').write(open(DATA, 'rb').read())
+    json.dump(d, open(DATA + '.tmp', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, separators=(',', ':'))
+    json.load(open(DATA + '.tmp', encoding='utf-8'))
+    os.replace(DATA + '.tmp', DATA)
