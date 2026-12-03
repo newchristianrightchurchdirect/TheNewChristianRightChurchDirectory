@@ -26,10 +26,12 @@ CASES = {
     # petition pastors — kept as a regression case
     4415: (False, 'piquabaptist.org', ['Wellman', 'Brent Phillips', 'Matt Flora']),
     # no website exists for this one (as far as hand research found): the fetcher must not invent one
-    4419: (False, '', []),
+    4419: (False, 'southsidewooster.com', ['Grimwood']),  # needs TAVILY_API_KEY; without search: no site
     # look-alike traps from batches 14-15: same-named churches in other states must be rejected
     4402: (False, '', []),   # montereybaptist.org is Monterey Baptist, LUBBOCK TX
-    4413: (False, '', []),   # the podcasting Oxford Baptist is in Oxford, NORTH CAROLINA
+    # 4413: the podcasting Oxford Baptist (Oxford, NC) must be rejected; with search the fetcher finds the REAL one,
+    # oxfordbaptistchurchohio.com ("Pastor Rudy Allen", Hamilton OH) — hand research missed it
+    4413: (False, 'oxfordbaptistchurchohio.com', ['Rudy Allen']),
     4410: (False, '', []),   # Freedom House at fhweb.squarespace.com is in CHARLOTTE NC
 }
 

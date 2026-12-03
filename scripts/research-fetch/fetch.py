@@ -26,7 +26,9 @@ UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 MAX_PAGES = 14
 TIMEOUT = 20
 SKIP_HOSTS = ('facebook.com', 'instagram.com', 'x.com', 'twitter.com', 'tiktok.com', 'linkedin.com',
-              'youtube.com', 'google.com', 'apple.com', 'spotify.com', 'amazon.com', 'pinterest.com')
+              'youtube.com', 'google.com', 'apple.com', 'spotify.com', 'amazon.com', 'pinterest.com',
+              'archive.org', 'tavily.com', 'wikipedia.org')
+MAX_TEXT = 120_000  # longer pages are books/directories, not church pages
 PAGE_HINT = re.compile(r'about|belie|faith|doctrin|confess|statement|staff|leader|pastor|elder|who-we-are|'
                        r'our-team|team|ministr|school|academy|sermon|history|distinctive|values|mission', re.I)
 PARKED = re.compile(r'domain (is )?for sale|buy this domain|parked free|godaddy|this domain may be for sale|'
@@ -120,7 +122,9 @@ def accept_site(text, row):
     if city and re.search(rf'\b{re.escape(city)}\b', low) and state_ok:
         return True, f"names {row['city']}, {st}"
     for p in row.get('pastors') or []:
-        if p.split()[-1].lower() in low:
+        parts = p.split()
+        # full name (first and last), not a bare surname: "Allen" alone matches too many churches
+        if len(parts) >= 2 and re.search(rf'{re.escape(parts[0].lower())}\W+(?:\w+\.?\s+)?{re.escape(parts[-1].lower())}', low):
             return True, f'names {p}'
     return False, 'city and pastors absent'
 
@@ -246,7 +250,15 @@ def search_pages(row, log, have):
             have.add(u)
             raw, code, final = get(u)
             if raw:
-                pages.append({'url': final, 'title': title_of(raw), 'source': f'search: {q}', 'text': to_text(raw)})
+                text = to_text(raw)
+                if len(text) > MAX_TEXT:
+                    log.append(f'result {u}: skipped, {len(text)} chars (a book or directory, not a church page)')
+                    continue
+                low = text.lower()
+                if row['name'].lower() not in low and not any(p.lower() in low for p in row.get('pastors') or []):
+                    log.append(f'result {u}: skipped, names neither the church nor a pastor')
+                    continue
+                pages.append({'url': final, 'title': title_of(raw), 'source': f'search: {q}', 'text': text})
             else:
                 log.append(f'result {u}: {code}')
     return results, pages
@@ -279,12 +291,44 @@ def excerpts(pages, row, width=220):
     return out
 
 
+DIRECTORY_HOSTS = ('churchfinder', 'faithstreet', 'churcheslist', 'usachurches', 'disciplepair', 'mapquest', 'yelp',
+                   'bible.com', 'podcasts', 'player.fm', 'buzzsprout', 'subsplash', 'sermonaudio', 'linkedin', 'fecministries',
+                   'scbo.org', 'thevillagereporter', 'naicslist', 'pewsearch', 'churchstaffing', 'ivy.fm', 'omny.fm')
+
+
+def site_from_results(row, results, log, have):
+    """A search result on the church's own domain: its home page must pass the same city+state test."""
+    words = [w for w in re.sub(r'[^a-z ]', '', row['name'].lower()).split() if w not in ('church', 'the', 'of', 'community')]
+    tried = set()
+    for x in results:
+        host = urlparse(x['url']).netloc.lower().replace('www.', '')
+        if host in tried or any(h in host for h in SKIP_HOSTS + DIRECTORY_HOSTS):
+            continue
+        if not any(w[:5] in host.replace('-', '') for w in words if len(w) >= 4):
+            continue  # the church's own domain carries its name
+        tried.add(host)
+        root = f'https://{host}/'
+        raw, code, final = get(root)
+        if not raw:
+            continue
+        ok, why = accept_site(to_text(raw), row)
+        log.append(f'site from search {root}: {"ACCEPTED, " if ok else "rejected, "}{why}')
+        if ok:
+            pages = [p for p in crawl(final, log) if p['url'] not in have]
+            have.update(p['url'] for p in pages)
+            return final, f'found by search ({why})', pages
+    return None, 'no site found', []
+
+
 def dossier(row):
     log, have = [], set()
     site, how = find_site(row, log)
     pages = crawl(site, log) if site else []
     have.update(p['url'] for p in pages)
     results, spages = search_pages(row, log, have)
+    if not site:
+        site, how, extra = site_from_results(row, results, log, have)
+        pages += extra
     pages += spages
     ex = excerpts(pages, row)
     return {'row': row, 'site': site, 'siteHow': how, 'log': log, 'searchResults': results,

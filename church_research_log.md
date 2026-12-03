@@ -6119,3 +6119,8 @@ Applied by `prisma/_apply-rulings-2026-12-03.ts`.
   its pastors (Senior Pastor Jamie Wellman; Brent Phillips; Matt Flora). Its Book of Faith & Order (2023)
   gives elder/pastor to "qualified men", husband's headship, and marriage as one man and one woman; it has
   women deacons. A "Sanctity of Life" sermon series ("…In An Abortion Rights State"). Still single_issue.
+- **Two more sites found by the fetcher once Tavily search was on (`prisma/_apply-batch65c.ts`):**
+  **#4413 Oxford Baptist** is at **oxfordbaptistchurchohio.com** — "Pastor Rudy Allen" (the petition's name),
+  4111 Trenton Oxford Rd, Oxford OH; it abides by the Baptist Faith & Message 2000, and its covenant affirms the
+  unborn and marriage as one man and one woman. **#4419 Southside Community** is at **southsidewooster.com**;
+  its staff page has Greg Grimwood and no "Eric Fairhurst", confirming batch 16. Stances unchanged.
