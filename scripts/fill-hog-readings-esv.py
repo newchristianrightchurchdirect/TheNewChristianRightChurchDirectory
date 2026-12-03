@@ -3,8 +3,10 @@
 The book's readings are ESV and our filled readings use one verse entry of "N. text" lines, so
 the empty ones get the same: one line per verse, numbered; when a reading crosses into another
 chapter, the later chapter's verses are numbered "C:V." so the numbers stay unambiguous.
-Only readings with NO text are touched. Writes a .bak first.
-usage: python scripts/fill-hog-readings-esv.py [--dry]
+Only readings with NO text are touched, unless listed in --replace (readings holding the WRONG text:
+found 2026-12-03 by scripts/hymnal-health.py, e.g. #49 "Romans 8:31-39" held the Star-Spangled Banner).
+Writes a .bak first.
+usage: python scripts/fill-hog-readings-esv.py [--dry] [--replace 10,12,...]
 """
 import json, os, re, sys, time
 sys.stdout.reconfigure(encoding='utf-8')
@@ -38,7 +40,7 @@ def text_for(ref):
     first = vs[0][0]
     lines = []
     for c, v, t in vs:
-        t = re.sub(r'\b(Lord|God) (?=[,;:.!?])', r'\1', t.strip())
+        t = re.sub(r"\b(Lord|God) (?=[,;:.!?'’])", r'\1', t.strip())  # ESV small caps: "Lord ," / "Lord 's"
         lines.append(f'{v}. {t}' if c == first else f'{c}:{v}. {t}')
     return '\n'.join(lines), vs[0][2]
 
@@ -46,10 +48,13 @@ def text_for(ref):
 def main():
     d = json.load(open(DATA, encoding='utf-8'))
     n = 0
+    force = set(sys.argv[sys.argv.index('--replace') + 1].split(',')) if '--replace' in sys.argv else set()
     for h in d['hymns']:
         ref = h.get('scriptureReference')
-        if not ref or any(str(v.get('text', '')).strip() for v in h.get('verses') or []):
+        if not ref or (h['number'] not in force and any(str(v.get('text', '')).strip() for v in h.get('verses') or [])):
             continue
+        if h['number'] in force:
+            h['firstLine'] = ''  # the old first line came from the wrong text
         text, v1 = text_for(ref)
         h['verses'] = [{'number': '', 'isChorus': False, 'text': text}]
         if not (h.get('firstLine') or '').strip() or h.get('firstLine') == ref:

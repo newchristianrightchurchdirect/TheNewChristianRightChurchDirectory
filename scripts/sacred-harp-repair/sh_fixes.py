@@ -3326,3 +3326,359 @@ The waters rage, the billows roar;
 The Lord has shut them in,
 The waters rage, the billows roar;
 Jehovah shut them in.""")
+
+# ---- batch 39 (2026-12-03): scrambled hymnary-style dumps found by scripts/hymnal-health.py ----
+# 192: the bass line ends "…from shore to shore Till"; the closing words are Watts's and are cut at the page edge.
+add('192', "From all that dwell below the skies",
+"""From all that dwell below the skies,
+Let the Creator's praise arise;
+Let the Redeemer's name be sung,
+Thro' ev'ry land, by ev'ry tongue.""",
+"""Eternal are Thy mercies, Lord,
+Eternal truth attends Thy Word;
+Thy praise shall sound from shore to shore,
+Till suns shall rise and set no more.""")
+
+add('276', "From all that dwell below the skies",
+"""From all that dwell below the skies,
+Let the Redeemer's praise arise:
+Let the Redeemer's name be sung
+Through ev'ry land by ev'ry tongue.""")
+
+add('377', "From all that dwell below the skies",
+"""From all that dwell below the skies,
+Let the Creator's praise arise;
+Let the Redeemer's name be sung
+Thru ev'ry land, by ev'ry tongue.""",
+"""Eternal are Thy mercies, Lord,
+Eternal truth attends Thy word;
+Thy praise shall sound from shore to shore,
+Till suns shall rise and set no more.""")
+
+add('290', "Alas! and did my Savior bleed?",
+"""Alas! and did my Savior bleed?
+Alas! and did my Savior bleed?
+Alas! and did my Savior bleed?
+And did my Sov'reign die?""",
+"""CHORUS:I have but one more river to cross,
+I have but one more river to cross,
+I have but one more river to cross,
+And then I'll be at rest.""",
+"""Would He devote His sacred head,
+Would He devote His sacred head,
+Would He devote His sacred head
+For such a worm as I?""")
+
+add('310', "Alas and did my Savior bleed!",
+"""Alas and did my Savior bleed!
+And did my Sov'reign die!
+Would He devote that sacred head
+For such a worm as I?""",
+"""CHORUS:Oh, come, sinner, you will hear
+The Savior say, "Weep not for me,"
+See the Savior on the cross!
+Oh, sinner, hear Him cry,
+"Eloi, Eloi, Lama Sabacthani!\"""",
+"""Thus might I hide my blushing face,
+While His dear cross appears;
+Dissolve my heart in thankfulness,
+And melt mine eyes to tears.""",
+"""But drops of grief can ne'er repay
+The debt of love I owe;
+Here, Lord, I give myself away,
+'Tis all that I can do.""")
+
+add('375', "Alas and did my Savior bleed",
+"""Alas and did my Savior bleed,
+And did my sov'reign die?
+Would He devote that sacred head
+For such a worm as I?""",
+"""CHORUS:O who is like Jesus?
+Hallelujah, Praise ye the Lord;
+There's none like Jesus, hallelujah,
+Love and serve the Lord.""")
+
+add('309', "Am I a soldier of the cross",
+"""Am I a soldier of the cross,
+A foll'wer of the Lamb?
+And shall I fear to own His cause,
+Or blush to speak His name?""",
+"""CHORUS:Oh, the Lamb, the living Lamb,
+The Lamb of Calvary,
+The Lamb that was slain, but lives again
+To intercede for me.""",
+"""Must I be carried to the skies
+On flow'ry beds of ease,
+While others fought to win the prize,
+And sailed through bloody seas?""",
+"""Are there no foes for me to face?
+Must I not stem the flood?
+Is this vile world a friend to grace
+To help me on to God?""")
+
+add('325', "Am I a soldier of the cross",
+"""Am I a soldier of the cross,
+A foll'wer of the Lamb,
+And shall I fear to own His cause,
+Or blush to speak His name?
+Or blush to speak His name,
+Or blush to speak His name,
+And shall I fear to own His cause,
+Or blush to speak His name?""")
+
+# 513: JOYFUL runs over pp. 513-515; the chorus ends on p. 515 ("JOYFUL. Concluded").
+add('513', "Am I a soldier of the cross",
+"""Am I a soldier of the cross—
+A foll'wer of the Lamb?
+And shall I fear to own His cause,
+Or blush to speak His name?
+Must I be carried to the skies
+On flow'ry beds of ease?
+While others fought to win the prize,
+And sailed through bloody seas.""",
+"""CHORUS:Oh, that will be joyful, joyful, joyful,
+Oh, that will be joyful to meet to part no more.
+To meet to part no more
+On Canaan's happy shore;
+We all shall meet at Jesus' feet
+With those who've gone before.""",
+"""Are there no foes for me to face?
+Must I not stem the flood?
+Is this vile world a friend to grace,
+To help me on to God?
+Sure I must fight if I would reign;
+Increase my courage, Lord;
+I'll bear the toil, endure the pain,
+Supported by Thy Word.""")
+
+# 285b: LAND OF REST, lower half of p. 285.
+add('285b', "O land of rest, for thee I sigh",
+"""O land of rest, for thee I sigh,
+When will the moments come?
+When I shall lay my armor by,
+And dwell with Christ at home?""")
+
+add('390', "O land of rest, for thee I sigh",
+"""O land of rest, for thee I sigh:
+When will the moment come
+When I shall lay my armor by,
+And dwell in peace at home,
+And dwell in peace at home.
+When I shall lay my armor by,
+And dwell in peace at home.""",
+"""No tranquil joy on earth I know,
+No peaceful, sheltering dome;
+This world's a wilderness of woe,
+This world is not my home,
+O this is not my home.
+This world's a wilderness of woe,
+O this is not my home.""",
+"""Our tears shall all be wiped away
+When we have ceased to roam,
+And we shall hear our Father say,
+Come dwell with me at home,
+Come dwell with me at home,
+And we shall hear our Father say,
+Come dwell with me at home.""")
+
+add('336', "Our God, our help in ages past",
+"""Our God, our help in ages past,
+Our hope for years to come;
+Our shelter from the stormy blast,
+And our eternal home!""")
+
+add('405', "Children of the heav'nly King",
+"""Children of the heav'nly King,
+As we journey, sweetly sing:
+Sing your Savior's worthy praise,
+Glor'ous in His works and ways;
+Sing your Savior's worthy praise,
+Glor'ous in His works and ways.""",
+"""Fear not, brethren; joyful stand
+On the borders of your land;
+Jesus Christ, your Father's Son,
+Bids you undismayed go on;
+Jesus Christ, your Father's Son,
+Bids you undismayed go on.""",
+"""Lord, submissive make us go,
+Gladly leaving all below;
+Only Thou our leader be,
+And we still will follow Thee;
+Only Thou our leader be,
+And we still will follow Thee.""")
+
+add('407', "My span of life will soon be gone",
+"""My span of life will soon be gone,
+The passing moments say,
+As length'ning shadows o'er the mead
+Proclaim the close of day.
+O that my heart might dwell aloof
+From all created things,
+And learn that wisdom from above,
+Whence true contentment springs.""",
+"""Ere first I drew this vital breath,
+From nature's prison free,
+Crosses in number, measure, weight,
+Were written, Lord, for me.
+But Thou my Shepherd, Friend, and Guide,
+Hast led me kindly on,
+Taught me to rest my fainting head
+On Christ, "the Corner-stone".""")
+
+# 471: THE SAVIOR'S NAME, lower half of p. 471 (the top is THE MERCY SEAT. Concluded).
+add('471', "There is a name I love to hear",
+"""There is a name I love to hear,
+I love to sing its worth;
+It sounds like music to mine ear,
+The sweetest name on earth.""",
+"""It bids my trembling soul rejoice,
+And dries each rising tear;
+It tells me in a small still voice
+To trust and not to fear.""")
+
+add('512', "When the sun, or the light, or the moon, or the stars",
+"""When the sun, or the light, or the moon, or the stars
+Be not darkened, or the clouds return after the rain,
+or the silver cord be loosed,
+Then shall the dust return to the earth as it was,
+And the spirit shall return unto God who gave it.""")
+
+add('566', "Thus far the Lord hath led me on",
+"""Thus far the Lord hath led me on,
+Thus far His pow'r prolonged my days;
+And ev'ry ev'ning shall make known
+Some fresh memorials of His grace.""",
+"""Much of my time has run to waste,
+And I, perhaps, am near my home.
+But He forgives my follies past,
+And gives me strength for days to come.""",
+"""I lay my body down to sleep,
+Peace is the pillow for my head,
+While well-appointed angels keep
+Their watchful stations 'round my bed.""")
+
+add('370', "Jesus, I my cross have taken",
+"""Jesus, I my cross have taken,
+All to leave and follow Thee;
+Naked, poor, despised, forsaken,
+Thou, from hence, my all shall be.
+Perish, ev'ry fond ambition,
+All I've sought or hoped or known;
+Yet how rich is my condition,
+God and Heav'n is still my own.""",
+"""Let the world despise and leave me;
+They have left my Savior, too;
+Human hearts and looks deceive me;
+Thou art not, like them, untrue.
+And while Thou shall smile upon me,
+God of wisdom, love and might,
+Foes may hate and friends disown me;
+Show Thy face, and all is bright.""",
+"""Man may trouble and distress me,
+'Twill but drive me to Thy breast;
+Life with trials hard may press me;
+Heav'n will bring me sweeter rest.
+O, 'tis not in grief to harm me,
+While Thy love is left to me!
+O 'twere not in joy to charm me,
+Were that joy unmixed with Thee.""")
+
+# 452: MARTIN, lower half of p. 452 (the top is MARY'S GRIEF AND JOY. Concluded).
+add('452', "Jesus, Lover of my soul",
+"""Jesus, Lover of my soul,
+Let me to Thy bosom fly,
+While the nearer waters roll,
+While the tempest still is high!
+Hide me, O my Savior, hide,
+Till the storm of life is past;
+Safe into the haven guide;
+O receive my soul at last.""",
+"""Other refuge have I none,
+Hangs my helpless soul on Thee:
+Leave, ah! leave me not alone,
+Still support and comfort me;
+All my trust on Thee is stayed,
+All my help from Thee I bring,
+Cover my defenseless head
+With the shadow of Thy wing.""",
+"""Wilt Thou not regard my call?
+Wilt Thou not accept my prayer?
+Lo! I faint, I sink, I fall,
+Lo! on Thee I cast my care.
+Reach me out Thy gracious hand,
+While I of Thy strength receive,
+Hoping against hope I stand,
+Dying, and behold I live!""")
+
+add('532', "In the cross of Christ I glory",
+"""In the cross of Christ I glory,
+Tow'ring o'er the wrecks of time;
+All the light of sacred story
+Gathers round its head sublime.
+When the woes of life o'ertake me,
+Hopes deceive and fears annoy;
+Never shall the cross forsake me;
+Lo! it glows with peace and joy.""",
+"""When the sun of bliss is beaming
+Light and love upon my way,
+From the cross the radiance streaming
+Adds more luster to the day.
+Bane and blessing, pain and pleasure,
+By the cross are satisfied;
+Peace is there that knows no measure,
+Joys that from all time abide.""")
+
+add('550', "My God, the spring of all my joys",
+"""My God, the spring of all my joys,
+The life of my delight,
+The glory of my brightest days,
+And comfort of my nights.
+In darkest shades if Thou appear,
+My blissful dawning is begun,
+Thou art my soul's bright morning star,
+And Thou my rising sun.""")
+
+# 271b: RESTORATION (Second), lower half of p. 271. The old entry held a six-stanza text from
+# "The Hartford Selection of Hymns" (hymnary.org); the book prints one stanza.
+add('271b', "How many years has man been driv'n",
+"""How many years has man been driv'n,
+Far off from happiness and heav'n;
+When wilt Thou, gracious Lord, restore
+Thy wand'ring church to roam no more?""")
+
+add('393', "Jesus, my Shepherd, Friend, and Guide",
+"""Jesus, my Shepherd, Friend, and Guide
+Can dry my ev'ry tear;
+Thy grace can raise my comforts high
+And banish ev'ry fear;
+Thy grace, how sweet the sound to me,
+Thou art my all in all.""",
+"""Dear Father, to Thy mercy seat,
+My soul for shelter flies;
+'Tis here I find a safe retreat
+When storms and tempest rise;
+He lives to bless me with His love,
+And plead my cause above.""")
+
+add('459', "Shed not a tear o'er your friend's early bier",
+"""Shed not a tear o'er your friend's early bier,
+When I am gone, When I am gone.
+Smile when the slow tolling bell you shall hear,
+When I am gone, When I am gone.
+Weep not for me when you stand round my grave,
+Think who has died His beloved to save,
+Think of the crown all the ransomed shall wear,
+When I am gone, I am gone.""")
+
+# 507: SERMON ON THE MOUNT runs over pp. 507-509.
+add('507', "And seeing the multitudes, He went",
+"""And seeing, and seeing the multitudes, He went
+Up into a mount; and when He was set,
+His disciples came unto Him.
+He opened His mouth, there blessings poured out
+to the children about, and none were left out.
+Blessed are the pure in heart,
+for they shall see the kingdom of heav'n.
+The meek He blessed with righteousness,
+The weak, the dumb, the blind ones too,
+will sing to His praise When we all reach home.""")
