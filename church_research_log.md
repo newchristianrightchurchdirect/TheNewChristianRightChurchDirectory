@@ -6075,3 +6075,28 @@ Applied by `prisma/_apply-batch64.ts`. **No stance changed.**
 
 **Running total: 73 rows to the full standard, 1 church added, 2 held out of scope, 12 promotions.**
 Queue 240 → 234. Remaining: KY 105 · OH 63 · IN 66.
+
+## 2026-12-03 (batch 16) — Ohio: two petition names that aren't the pastor, and a Piqua member's abolitionist blog
+
+Applied by `prisma/_apply-batch65.ts`. **No stance changed.**
+
+- **#4415 Piqua Baptist** — no website, but a member, **Jay Harrod**, writes for **Things Above Us**
+  (thingsabove.us), a 1689 Reformed Baptist blog with an "Abolition Resources" section and anti-Zionist
+  posts ("National Israel is Not 'God's People'", 2026-11-24). He gave the church's 2025-12-07 members'
+  meeting message on elder rule and congregational autonomy and mentions "Pastor Jamie". **Not promoted**:
+  the blog is a member's, not the pulpit's, and the church's confession wasn't found. Recorded in
+  `notablePeople` as a lead for the abolition and Zionism markers.
+- **#4419 Southside Community, Wooster** — the pastor is **Greg Grimwood** (founded 2018; associate Alex
+  Kacere), not the petition's "Eric W Fairhurst", who appears in no source. Denomination set: **Fellowship
+  of Evangelical Churches** (fully participating since Dec 2018).
+- **#4416 Elevation Community, Blanchester** — **Nick Allen is the teaching pastor**, not shown as lead.
+  Trap: Elevation Church Charlotte (the Furticks).
+- **#4418 Journey Church of Columbus** — website `journeychurchcolumbus.org` attached; **Senior Pastor
+  Brian Pettit** confirmed (Southwestern Baptist Theological Seminary). Thin evangelical beliefs page.
+- **#4417 Bridgewater Community** — **Mark Pitman** confirmed as pastor since about 2009 (Village Reporter,
+  2022); independent since 1974. City corrected from Bryan to **Montpelier**.
+- **#4414 New Covenant Community, Johnstown** — address from directories (8408 Johnstown-Utica Rd); no
+  trace of "Kyle Springer". Gap, not a negative.
+
+**Running total: 79 rows to the full standard, 1 church added, 2 held out of scope, 12 promotions.**
+Queue 234 → 228. Remaining: KY 105 · OH 57 · IN 66.
