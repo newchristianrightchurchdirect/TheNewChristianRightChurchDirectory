@@ -6100,3 +6100,16 @@ Applied by `prisma/_apply-batch65.ts`. **No stance changed.**
 
 **Running total: 79 rows to the full standard, 1 church added, 2 held out of scope, 12 promotions.**
 Queue 234 → 228. Remaining: KY 105 · OH 57 · IN 66.
+
+## 2026-12-03 — Dustin's rulings on the two questions from batch 13
+
+Applied by `prisma/_apply-rulings-2026-12-03.ts`.
+
+1. **A stance resting on one pastor's act does not survive his departure.** **#4222 New Life Fellowship,
+   Grant NE:** its pro_abolition / single_issue rested only on John Goodell's 2024 Nebraska signature, and
+   Goodell left in 2025 (now #4399, Wellston OH). Both stances reverted to **unknown** (StanceChange trail
+   written), flag `stance_reverted`; the signature stays in the record as history. The church's site
+   (Reformed Baptist, 1689, FIRE) and a search for the new pastor David Duval show nothing on any marker.
+2. **Unverified rows that may sit below the floor are hidden until verified.** **#4396 Destiny Church,
+   Huber Heights** (likely Pentecostal, denomination unconfirmed): `approved=false` + `review_nonfit`,
+   never deleted; backed up to `data/hidden-nonfit-2026-12-03.json`.
