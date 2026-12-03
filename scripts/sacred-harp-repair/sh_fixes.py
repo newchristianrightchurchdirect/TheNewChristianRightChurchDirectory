@@ -3200,3 +3200,129 @@ Bind my wand'ring heart to Thee.""",
 Prone to leave the God I love;
 Here's my heart, Lord, take and seal it,
 Seal it for Thy courts above.""")
+
+# ---- batch 38 (2026-12-03): the last 9 ----
+add('154', "Come, Thou Fount of ev'ry blessing",
+"""Come, Thou Fount of ev'ry blessing,
+Tune my heart to sing Thy grace;
+Streams of mercy, never ceasing,
+Call for songs of loudest praise.""",
+"""CHORUS:There is rest for the weary,
+There is rest for the weary,
+There is rest for the weary,
+There is rest for you.""",
+"""Here I'll raise my Ebenezer,
+Hither by Thy help I'm come;
+And I hope, by Thy good pleasure,
+Safely to arrive at home.""")
+
+# 312b: RESTORATION (First), lower half of p. 312.
+add('312b', "Come, thou fount of ev'ry blessing",
+"""Come, thou fount of ev'ry blessing,
+Tune my heart to sing thy grace;
+Streams of mercy never ceasing,
+Call for songs of loudest praise.""",
+"""CHORUS:I will rise and go to Jesus,
+He'll embrace me in His arms;
+In the arms of my dear Savior,
+O there are ten thousand charms.""",
+"""Teach me some melodious sonnet,
+Sung by flaming tongues above;
+Praise the mount—O fix me on it—
+Mount of God's unchanging love.""")
+
+add('333', "Come, thou fount of ev'ry blessing",
+"""Come, thou fount of ev'ry blessing,
+Tune my heart to sing Thy grace;
+Streams of mercy never ceasing,
+Call for songs of loudest praise.""",
+"""CHORUS:Bless the Lord, O my soul!
+Praise the Lord, O my brother!
+Shout and sing, O my sister!
+Give Him glory, O my father!
+And rejoice, O my mother!
+And we'll travel on together,
+And we'll join heart and hands for Canaan.""",
+"""Teach me some melodious sonnet,
+Sung by flaming tongues above;
+Praise the mount, oh, fix me on it,
+Mount of God's unchanging love.""",
+"""O, to grace how great a debtor
+Daily I'm constrained to be!
+Let that grace, Lord, like a fetter,
+Bind my wand'ring heart to Thee.""")
+
+# 378a: HEAVENLY PORT, upper half of p. 378.
+add('378a', "On Jordan's stormy banks I stand",
+"""On Jordan's stormy banks I stand,
+And cast a wishful eye,
+To Canaan's fair and happy land,
+Where my possessions lie.""",
+"""CHORUS:We'll stem the storm, it won't be long,
+The heav'nly port is nigh,
+We'll stem the storm, it won't be long,
+We'll anchor by and by.""",
+"""When shall I reach that happy place,
+And be forever blest?
+When shall I see my Father's face,
+And in His bosom rest?""")
+
+add('439', "On Jordan's stormy banks I stand",
+"""On Jordan's stormy banks I stand,
+And cast a wishful eye
+To Canaan's fair and happy land
+Where my possessions lie.
+O the transporting, rapturous scene
+That rises to my sight!
+Sweet fields arrayed in living green
+And rivers of delight.""")
+
+# 442: NEW JORDAN, runs onto p. 443 ("Concluded").
+add('442', "On Jordan's stormy banks I stand",
+"""On Jordan's stormy banks I stand,
+And cast a wishful eye,
+To Canaan's fair and happy land,
+Where my possessions lie.
+O the transporting, rap'trous scene
+That rises to my sight!
+Sweet fields arrayed in living green,
+And rivers of delight.""",
+"""There gen'rous fruits that never fail,
+On trees immortal grow;
+There rocks and hills and brooks, and vales,
+With milk and honey flow.
+All o'er those wide, extended plains
+Shines one eternal day,
+There God the Son forever reigns,
+And scatters night away.""")
+
+add('291', "The Lord descended from above",
+"""The Lord descended from above,
+And bowed the heav'ns most high;
+And underneath His feet He cast
+The darkness of the sky.
+On cherubs and on cherubims,
+Full royally He rode,
+And on the wings of mighty winds,
+Came flying all abroad.""")
+
+add('180', "In vain we lavish out our lives",
+"""In vain we lavish out our lives,
+To gather empty wind;
+The choicest blessings earth can yield
+Will starve a hungry mind.
+Come, and the Lord shall feed our souls
+With more substantial meat,
+With such as saints in glory love,
+With such as angels eat.""")
+
+add('506', "When Noah with his favored few",
+"""When Noah with his favored few
+Was ordered to embark,
+Eight human souls, a little crew,
+Entered on board his ark.
+Jehovah shut them in,
+The waters rage, the billows roar;
+The Lord has shut them in,
+The waters rage, the billows roar;
+Jehovah shut them in.""")
