@@ -152,6 +152,9 @@ def check(hymnal, h):
             flags['runon'] = ' '.join(ro[:8])
         if BADCHAR.search(full):
             flags['badchar'] = repr(BADCHAR.search(full).group(0))
+        lic = re.search(r'(?i)media is licensed|licensed under|onelicense|ccli|all rights reserved|used by permission|©', full)
+        if lic:
+            flags['licence'] = full[lic.start():lic.start() + 50]  # licence notice pasted into the lyrics (fixed 2026-12-03)
         for va, vb in zip(vs, vs[1:]):
             a, b = str(va.get('text') or ''), str(vb.get('text') or '')
             if va.get('isChorus') or vb.get('isChorus'):
