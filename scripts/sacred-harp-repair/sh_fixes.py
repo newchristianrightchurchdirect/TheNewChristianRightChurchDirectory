@@ -3682,3 +3682,202 @@ for they shall see the kingdom of heav'n.
 The meek He blessed with righteousness,
 The weak, the dumb, the blind ones too,
 will sing to His praise When we all reach home.""")
+
+# ---- batch 40 (2026-12-03): songs whose ending is on a page shared with the next song ----
+# 188: the old text was another book's version ("Harmonia Americana, 1791") with no stanza 2.
+add('188', "The scattered clouds are fled at last",
+"""The scattered clouds are fled at last,
+The rain is gone, the winter's past;
+The lovely vernal flow'rs appear,
+The warbling choirs enchant our ear.
+Now, with sweetly pensive moan,
+Coos the turtle-dove alone,
+Now with sweetly pensive moan;
+Coos the turtle-dove alone.""",
+"""The voice of my beloved sounds,
+While o'er the mountain top he bounds;
+He flies exulting o'er the hills,
+And all my soul with transport fills.
+Gently doth he chide my stay,
+Rise, my soul, and come away,
+Gently doth he chide my stay,
+Rise, my soul, and come away.""")
+
+# ---- batch 41 (2026-12-03): full-book OCR check (scratchpad hym/compare2.py) found missing/other text ----
+add('47a', "Salvation, O the joyful sound!",
+"""Salvation, O the joyful sound!
+'Tis pleasure to our ears;
+A sov'reign balm for ev'ry wound,
+A cordial for our fears.""",
+"""Buried in sorrow and in sin,
+At hell's dark door we lay;
+But we arise by grace divine
+To see a heav'nly day.""",
+"""Salvation! Let the echo fly
+The spacious earth around:
+While all the armies of the sky
+Conspire to raise the sound.""")
+
+# 132: the old entry was Watts's five-stanza hymn from another book; SH prints one stanza with this refrain.
+add('132', "He dies! the friend of sinners dies!",
+"""He dies! the friend of sinners dies!
+And He died on the cross for sinners.
+Lo! Salem's daughters weep around!
+And He died on the cross for sinners.""",
+"""CHORUS:I love my Lord, for He first loved me,
+And He died on the cross for sinners.""")
+
+add('138a', "Lord, when my raptured thought surveys",
+"""Lord, when my raptured thought surveys
+creation's beauties o'er,
+All nature joins to teach Thy praise,
+And bid my soul adore.""")
+
+add('138b', "Frequent the day of God returns",
+"""Frequent the day of God returns
+To shed its quick'ning beams;
+And yet how slow devotion burns,
+How languid are its flames.""",
+"""Increase, O Lord, our faith and hope,
+And fit us to ascend,
+Where the assembly ne'er breaks up,
+And sabbaths never end.""",
+"""There shall we join, and never tire,
+To sing immortal lays;
+And, with the bright seraphic choir,
+Sound forth Immanuel's praise.""")
+
+add('147a', "My God, my life, my love",
+"""My God, my life, my love,
+To Thee, to Thee I call;
+I cannot live if Thou remove,
+For Thou art all in all.""",
+"""Thy shining grace can cheer
+This dungeon where I dwell;
+'Tis paradise when Thou art here,
+If Thou depart, 'tis hell.""",
+"""The smilings of Thy face,
+How amiable they are;
+'Tis heav'n to rest in Thine embrace,
+And nowhere else but there.""",
+"""To Thee, and Thee alone
+The angels owe their bliss;
+They sit around Thy gracious throne,
+And dwell where Jesus is.""",
+"""Not all the harps above
+Can make a heav'nly place;
+If God His residence remove,
+Or but conceal His face.""")
+
+add('163a', "He dies, the friend of sinners dies",
+"""He dies, the friend of sinners dies,
+Lo, Salem's daughters weep around;
+A solemn darkness veils the skies,
+A sudden trembling shakes the ground.""",
+"""Ye saints approach! the anguish view
+Of Him who groans beneath your load,
+He gives His precious life for you,
+For you He sheds His precious blood.""",
+"""Here's love and grief beyond degree;
+The Lord of glory dies for men;
+But lo! what sudden joys we see!
+Jesus, the dead revives again.""",
+"""The rising God forsakes the tomb;
+Up to His Father's court He flies,
+Cherubic legions guard Him home,
+And shout Him welcome to the skies.""")
+
+add('163b', "Why do we mourn departing friends",
+"""Why do we mourn departing friends,
+Or shake at death's alarms?
+'Tis but the voice that Jesus sends,
+To call them to His arms.""",
+"""Why should we tremble to convey
+Their bodies to the tomb?
+There the dear flesh of Jesus lay,
+And vanished all the gloom.""",
+"""Thence He arose, ascended high,
+And showed our feet the way;
+Up to the Lord our souls shall fly,
+At the great rising day.""")
+
+add('173', "Lord, in the morning Thou shalt hear",
+"""Lord, in the morning Thou shalt hear
+My voice ascending high:
+To Thee will I direct my prayer,
+To Thee lift up mine eye;
+Up to the hills where Christ is gone
+To plead for all His saints,
+Presenting at His Father's throne
+Our songs and our complaints.""",
+"""Thou art a God before whose sight
+The wicked shall not stand;
+Sinners shall ne'er be Thy delight,
+Nor dwell at Thy right hand;
+But to Thy house will I resort,
+To taste Thy mercies there;
+Thy word into our minds instill,
+And worship in Thy fear.""")
+
+add('176a', "Farewell, vain world, I'm going home",
+"""Farewell, vain world, I'm going home;
+I belong to this band, hallelujah.
+My Savior smiles and bids me come;
+I belong to this band, hallelujah.""",
+"""CHORUS:Hallelujah, hallelujah,
+I belong to this band, hallelujah.""",
+"""Sweet angels beckon me away;
+I belong to this band, hallelujah.
+To sing God's praise in endless day,
+I belong to this band, hallelujah.""")
+
+add('195', "How beauteous are their feet",
+"""How beauteous are their feet
+Who stand on Zion's hill;
+Who bring salvation on their tongues,
+And words of peace reveal!
+How charming, charming is their voice;
+How sweet the tidings are.
+Zion, behold thy Savior King,
+He reigns and triumphs here!""")
+
+# 275a: the old text had the "loving kindness" refrain of other books; SH sets each line with "Halle, Hallelujah!".
+add('275a', "Awake, my soul, to joyful lays",
+"""Awake, my soul, to joyful lays,
+Halle, Hallelujah!
+And sing the great Redeemer's praise,
+Halle, Hallelujah!
+He justly claims a song from me,
+Halle, Hallelujah!
+His loving kindness, O how free!
+Halle, Hallelujah!""",
+"""He saw me ruined in the fall,
+Halle, Hallelujah!
+Yet loved me, notwithstanding all;
+Halle, Hallelujah!
+He saved me from my lost estate,
+Halle, Hallelujah!
+His loving kindness, O how great!
+Halle, Hallelujah!""",
+"""Tho' num'rous hosts of mighty foes,
+Halle, Hallelujah!
+Tho' earth and hell my way oppose,
+Halle, Hallelujah!
+He safely leads my soul along,
+Halle, Hallelujah!
+His loving kindness, O how strong!
+Halle, Hallelujah!""")
+
+# 278b: the old text was RAGAN's ("bound to die in the army"); TRAVELING PILGRIM has its own refrain.
+add('278b', "Farewell, vain world, I'm going home",
+"""Farewell, vain world, I'm going home,
+Where there's no more stormy clouds to rise.
+My Savior smiles and bids me come,
+Where there's no more stormy clouds to rise.""",
+"""CHORUS:To the land, to the land,
+To the land I am bound,
+Where there's no more stormy clouds to rise.""",
+"""Sweet angels beckon me away,
+Where there's no more stormy clouds to rise.
+To sing God's praise in endless day,
+Where there's no more stormy clouds to rise.""")
