@@ -9,7 +9,8 @@ running 15-20 searches per church. Nothing here decides a stance; the dossiers a
    - website: recorded one, else name-as-domain guesses, accepted only if the page names the
      church's city AND state, or one of its pastors (look-alike churches in other states are rejected)
    - crawls about/beliefs/staff/leadership/ministry/school/sermon pages; strips repeated menus
-   - web search only if `BRAVE_API_KEY` is set (free scrape endpoints block bots)
+   - web search only if `TAVILY_API_KEY` (free: 1,000 searches a month, no card) or `BRAVE_API_KEY` is set;
+     free scrape endpoints (DuckDuckGo, Bing) block bots
 3. Optional: `python scripts/research-fetch/extract.py [--model qwen2.5:7b]` — a local Ollama model
    pulls claims with quotes; every quote is checked word for word against the saved page and
    dropped if absent. Only verified quotes reach the dossier.

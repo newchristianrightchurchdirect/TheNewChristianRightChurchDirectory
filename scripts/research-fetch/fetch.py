@@ -204,9 +204,31 @@ def brave(q, log):
         return []
 
 
+def tavily(q, log):
+    """Tavily free plan: 1,000 credits a month, no card; a basic search costs 1 credit."""
+    key = os.environ.get('TAVILY_API_KEY')
+    if not key:
+        return []
+    try:
+        r = requests.post('https://api.tavily.com/search', json={'query': q, 'max_results': 8, 'search_depth': 'basic'},
+                          headers={'Authorization': f'Bearer {key}'}, timeout=TIMEOUT)
+        if r.status_code != 200:
+            log.append(f'search "{q}": HTTP {r.status_code}')
+            return []
+        res = r.json().get('results', [])
+        return [{'q': q, 'url': x['url'], 'title': x.get('title', ''), 'snippet': (x.get('content') or '')[:300]} for x in res]
+    except requests.RequestException as e:
+        log.append(f'search "{q}": {type(e).__name__}')
+        return []
+
+
+def search(q, log):
+    return tavily(q, log) if os.environ.get('TAVILY_API_KEY') else brave(q, log)
+
+
 def search_pages(row, log, have):
-    if not os.environ.get('BRAVE_API_KEY'):
-        log.append('web search skipped: no BRAVE_API_KEY set')
+    if not (os.environ.get('TAVILY_API_KEY') or os.environ.get('BRAVE_API_KEY')):
+        log.append('web search skipped: no TAVILY_API_KEY or BRAVE_API_KEY set')
         return [], []
     place = f"{row.get('city') or ''} {row.get('state') or ''}".strip()
     qs = [f'"{row["name"]}" {place}', f'"{row["name"]}" {place} pastor']
@@ -215,7 +237,7 @@ def search_pages(row, log, have):
         qs.append(f'"{p}" abolition OR postmillennial OR theonomy OR "Christian nationalism" OR Zionism OR patriarchy')
     results, pages = [], []
     for q in qs:
-        res = brave(q, log)
+        res = search(q, log)
         results += res
         for x in res[:3]:
             u = x['url']
