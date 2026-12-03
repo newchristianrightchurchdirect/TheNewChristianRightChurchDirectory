@@ -6113,3 +6113,9 @@ Applied by `prisma/_apply-rulings-2026-12-03.ts`.
 2. **Unverified rows that may sit below the floor are hidden until verified.** **#4396 Destiny Church,
    Huber Heights** (likely Pentecostal, denomination unconfirmed): `approved=false` + `review_nonfit`,
    never deleted; backed up to `data/hidden-nonfit-2026-12-03.json`.
+
+- **Correction to #4415 Piqua Baptist (same day, `prisma/_apply-batch65b.ts`):** the new research fetcher's
+  name-as-domain check found **piquabaptist.org**, which hand research missed. All three petition names are
+  its pastors (Senior Pastor Jamie Wellman; Brent Phillips; Matt Flora). Its Book of Faith & Order (2023)
+  gives elder/pastor to "qualified men", husband's headship, and marriage as one man and one woman; it has
+  women deacons. A "Sanctity of Life" sermon series ("…In An Abortion Rights State"). Still single_issue.

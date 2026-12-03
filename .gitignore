@@ -33,3 +33,6 @@ prisma/_*.ts
 
 # scratch queue dumps
 single-issue-queue.json
+
+# research-fetch working files (dossiers are local reading material)
+data/research-fetch/
