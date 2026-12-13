@@ -4,14 +4,15 @@ Entry forms: {"num": [[k, text], ...]}  -> printed stanza k, inserted as our k-t
              {"num": {"all": [...], "why": ...}} -> our text was a different hymn/translation; replace all stanzas;
              {"num": "skip: reason"} -> nothing to add.
 "edits": [[num, old, new]] corrections to stanzas we already had.
-usage: python apply_th1990_rest.py [--apply]
+usage: python apply_th1990_rest.py [transcribed.json] [--apply]  (apply each file once)
 """
 import json, os, re, sys, time
 sys.stdout.reconfigure(encoding='utf-8')
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 P = os.path.join(ROOT, 'public', 'hymnal-data', 'trinity_hymnal_1990.json')
-R = json.load(open(os.path.join(ROOT, 'data', 'hymnal-verify', 'th1990-rest-transcribed.json'), encoding='utf-8'))
-REPEATS = {'33', '206', '464'}  # page prints a closing stanza that echoes stanza 1 (checked on the page)
+SRC = next((a for a in sys.argv[1:] if a.endswith('.json')), os.path.join(ROOT, 'data', 'hymnal-verify', 'th1990-rest-transcribed.json'))
+R = json.load(open(SRC, encoding='utf-8'))
+REPEATS = {'33', '206', '464', '604'}  # page prints a closing stanza that echoes stanza 1 (checked on the page)
 W = lambda t: {w for w in re.findall(r'[a-z]+', t.lower()) if len(w) >= 3}
 
 
