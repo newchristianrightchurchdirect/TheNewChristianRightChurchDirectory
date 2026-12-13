@@ -9,10 +9,11 @@ usage: python apply_th1990_rest.py [transcribed.json] [--apply]  (apply each fil
 import json, os, re, sys, time
 sys.stdout.reconfigure(encoding='utf-8')
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
-P = os.path.join(ROOT, 'public', 'hymnal-data', 'trinity_hymnal_1990.json')
+BOOK = next((a.split('=',1)[1] for a in sys.argv if a.startswith('--book=')), 'trinity_hymnal_1990')
+P = os.path.join(ROOT, 'public', 'hymnal-data', BOOK + '.json')
 SRC = next((a for a in sys.argv[1:] if a.endswith('.json')), os.path.join(ROOT, 'data', 'hymnal-verify', 'th1990-rest-transcribed.json'))
 R = json.load(open(SRC, encoding='utf-8'))
-REPEATS = {'33', '206', '464', '604'}  # page prints a closing stanza that echoes stanza 1 (checked on the page)
+REPEATS = {'33', '206', '464', '604'} if BOOK == 'trinity_hymnal_1990' else set(R.get('repeats', []))  # page prints a closing stanza that echoes stanza 1 (checked on the page)
 W = lambda t: {w for w in re.findall(r'[a-z]+', t.lower()) if len(w) >= 3}
 
 
