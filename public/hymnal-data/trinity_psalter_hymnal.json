@@ -2142,8 +2142,7 @@
       ],
       "audioFileName": "tph_GENEVAN_25.mid",
       "sheetMusicFileName": "tph_25A.png",
-      "sheetMusicUrl": "/hymnal-media/tph/tph_25A.png",
-      "audioUrl": "/hymnal-media/tph-audio/tph_GENEVAN_25.mp3"
+      "sheetMusicUrl": "/hymnal-media/tph/tph_25A.png"
     },
     {
       "number": "25B",
@@ -3848,8 +3847,7 @@
       ],
       "audioFileName": "tph_O_WALY_WALY.mid",
       "sheetMusicFileName": "tph_42B.png",
-      "sheetMusicUrl": "/hymnal-media/tph/tph_42B.png",
-      "audioUrl": "/hymnal-media/tph-audio/tph_O_WALY_WALY.mp3"
+      "sheetMusicUrl": "/hymnal-media/tph/tph_42B.png"
     },
     {
       "number": "42C",
@@ -9081,8 +9079,7 @@
       ],
       "audioFileName": "tph_GENEVAN_101.mid",
       "sheetMusicFileName": "tph_101B.png",
-      "sheetMusicUrl": "/hymnal-media/tph/tph_101B.png",
-      "audioUrl": "/hymnal-media/tph-audio/tph_GENEVAN_101.mp3"
+      "sheetMusicUrl": "/hymnal-media/tph/tph_101B.png"
     },
     {
       "number": "102A",
@@ -9693,8 +9690,7 @@
       ],
       "audioFileName": "tph_BUCKLEBURY.mid",
       "sheetMusicFileName": "tph_105A.png",
-      "sheetMusicUrl": "/hymnal-media/tph/tph_105A.png",
-      "audioUrl": "/hymnal-media/tph-audio/tph_BUCKLEBURY.mp3"
+      "sheetMusicUrl": "/hymnal-media/tph/tph_105A.png"
     },
     {
       "number": "105B",
@@ -11054,7 +11050,6 @@
         }
       ],
       "sheetMusicFileName": "tph_118A.png",
-      "audioUrl": "/hymnal-media/tph-audio/tph_GENEVAN_66_RENDEZ_A_DIEU.mp3",
       "sheetMusicUrl": "/hymnal-media/tph/tph_118A.png"
     },
     {
@@ -30674,8 +30669,7 @@
       ],
       "audioFileName": "tph___UNNAMED_1.mid",
       "sheetMusicFileName": "tph_574.png",
-      "sheetMusicUrl": "/hymnal-media/tph/tph_574.png",
-      "audioUrl": "/hymnal-media/tph-audio/tph___UNNAMED_1.mp3"
+      "sheetMusicUrl": "/hymnal-media/tph/tph_574.png"
     },
     {
       "number": "575",

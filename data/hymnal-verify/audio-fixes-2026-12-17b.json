@@ -1,0 +1,4142 @@
+[
+ {
+  "book": "book_of_psalms_for_worship",
+  "number": "24B",
+  "title": "Ye Gates, Lift Up Your Heads",
+  "tune": "ST. GEORGE’S EDINBURGH CMD",
+  "old": "/hymnal-media/bpw-audio/bpw_024B.1.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "book_of_psalms_for_worship",
+  "number": "63C",
+  "title": "And When I Turn My Thoughts to You",
+  "tune": "COOLING CM",
+  "old": "/hymnal-media/bpw-audio/bpw_063C.1.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "book_of_psalms_for_worship",
+  "number": "85B",
+  "title": "I’ll Hear What God the LORD Will Say",
+  "tune": "BRADBURY LM",
+  "old": "/hymnal-media/bpw-audio/bpw_085B.1.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "book_of_psalms_for_worship",
+  "number": "97C",
+  "title": "The LORD Is King!",
+  "tune": "THRONE 11.10.11.6 D",
+  "old": "/hymnal-media/bpw-audio/bpw_097C.1.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "book_of_psalms_for_worship",
+  "number": "109B",
+  "title": "Never Thinking to Show Kindness",
+  "tune": "BATTY 87.87",
+  "old": "/hymnal-media/bpw-audio/bpw_109B.1.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "book_of_psalms_for_worship",
+  "number": "128A",
+  "title": "How Blessed Are All Who Fear the LORD",
+  "tune": "McKEE CM",
+  "old": "/hymnal-media/bpw-audio/bpw_128A.1.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "11",
+  "title": "Chide Me, O Lord, No Longer",
+  "tune": "NE VEUILLES PAS, Ô SIRE",
+  "old": "/hymnal-media/cc-audio/Chide-Me-O-Lord-No-Longer.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [16] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "13",
+  "title": "O Lord My God, In You I Put My Trust",
+  "tune": "SO GIEBST DU",
+  "old": "/hymnal-media/cc-audio/cc_13.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "14",
+  "title": "How Long, O Lord, Will You Forget?",
+  "tune": "HOW LONG, O LORD",
+  "old": "/hymnal-media/cc-audio/cc_14.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "16",
+  "title": "Lord, Our Lord, in All the Earth",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_16.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "21",
+  "title": "I in the Lord Do Put My Trust",
+  "tune": "SALISBURY",
+  "old": "/hymnal-media/cc-audio/I-in-the-Lord-do-put-my-Trust.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "39",
+  "title": "The Lord Hear Thee in Troubled Times",
+  "tune": "DER HERR ERHÖR DICH [BECKER 20]",
+  "old": "/hymnal-media/cc-audio/The-Lord-Hear-Thee-in-Troubled-Times.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "40",
+  "title": "O Lord, Our King Rejoices",
+  "tune": "HOCH FREUET SICH DER KÖNIG",
+  "old": "/hymnal-media/cc-audio/O-Lord-Our-King-Rejoices.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "42",
+  "title": "To All My Brothers I'll Declare",
+  "tune": "CREATION",
+  "old": "/hymnal-media/cc-audio/To-All-my-Brothers.mp3",
+  "new": "/hymnal-media/tph-audio/tph_CREATION.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "45",
+  "title": "The King Of Love My Shepherd Is",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/03-Psalm-23-The-King-Of-Love-My-Sh.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "49 a/b",
+  "title": "Unto Thee, O Lord, My Savior",
+  "tune": "A TOY, MON DIEU [GENEVAN 25]",
+  "old": "/hymnal-media/cc-audio/Unto-Thee-O-Lord-My-Savior-49.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "56-57",
+  "title": "Blest Is The Man Whose Trespass Is Forgiven (Psalm 32)",
+  "tune": "O BIENHEUREUX CELUI DONT LES COMMISES",
+  "old": "/hymnal-media/cc-audio/04-Psalm-32-Blest-Is-The-Man-Whoes.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "58-59",
+  "title": "Rejoice Ye In The Lord, O Righteous (Psalm 33)",
+  "tune": "RESVEILLEZ VOUS, CHACUN FIDELE",
+  "old": "/hymnal-media/cc-audio/05-Psalm-33-Rejoice-Ye-In-The-Lord.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "65 a-b",
+  "title": "In Every Time I'll Always Bless the Lord",
+  "tune": "YORKSHIRE",
+  "old": "/hymnal-media/cc-audio/cc_65_a-b.mp3",
+  "new": "/hymnal-media/tph-audio/tph_YORKSHIRE.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "71",
+  "title": "He Who in Evil Does Rejoice",
+  "tune": "DU MALIN LE MESCHANT VOULOIR",
+  "old": "/hymnal-media/cc-audio/He-Who-in-Evil-Does-Rejoice.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "83",
+  "title": "As the Hart, About to Falter",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/06-Psalm-42-As-The-Hart-About-To.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [18] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "85b",
+  "title": "Judge Me, O God, and Plead My Cause",
+  "tune": "MARTYRS",
+  "old": "/hymnal-media/bpw-audio/bpw_106D.1.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [16] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "87",
+  "title": "O God, We've Heard it With Our Ears",
+  "tune": "OLD 44th",
+  "old": "/hymnal-media/cc-audio/O-God-Weve-heard-it-with-our-Ears.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "91 a-b",
+  "title": "God Is Our Refuge and Our Strength",
+  "tune": "STROUDWATER",
+  "old": "/hymnal-media/cc-audio/God-is-our-Refuge.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "94-97",
+  "title": "Let All The Earth With Loud Rejoicing (Psalm 66)",
+  "tune": "OR SUS, LOUEZ DIEU TOUT LE MONDE",
+  "old": "/hymnal-media/cc-audio/08-Psalm-66-Let-All-The-Earth-With.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "100-103",
+  "title": "God Shall Arise and by His Might",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_100-103.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "107",
+  "title": "Be Gracious Unto Me, O God",
+  "tune": "CONSOLATION [MORNING SONG]",
+  "old": "/hymnal-media/cc-audio/Be-Gracious-unto-me.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "119",
+  "title": "O Lord, My God, Most Earnestly",
+  "tune": "THIRD MODE MELODY",
+  "old": "/hymnal-media/cc-audio/O-Lord-My-God-Most-Earnestly.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "144",
+  "title": "God the Lord is Known in Judah",
+  "tune": "NEANDER",
+  "old": "/hymnal-media/cc-audio/cc_144.mp3",
+  "new": "/hymnal-media/th-audio/Th1_304.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "162",
+  "title": "Let Israel Now Say in Thankfulness",
+  "tune": "OLD 124TH",
+  "old": "/hymnal-media/cc-audio/Psalm-124.mp3",
+  "new": "/hymnal-media/bpw-audio/bpw_068E.1.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "168",
+  "title": "Out Of The Depths Of Sadness (Psalm 130)",
+  "tune": "DU FONS DE MA PENSEE",
+  "old": "/hymnal-media/cc-audio/16-Psalm-130-Out-Of-The-Depths-Of.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "169",
+  "title": "It's Good to Thank the Lord",
+  "tune": "DARWALL'S 148TH",
+  "old": "/hymnal-media/cc-audio/Its-Good-to-Thank-the-Lord-169-1.mp3",
+  "new": "/hymnal-media/th-audio/Th1_302.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "172",
+  "title": "Come, Bless The Lord With One Accord (Psalm 134)",
+  "tune": "OR SUS, SERVITEURS DU SEIGNEUR",
+  "old": "/hymnal-media/cc-audio/17-Psalm-134-Come-Bless-The-Lord.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "173-174",
+  "title": "Hallelujah! Praise the Lord (Psalm 135)",
+  "tune": "CHANTEZ DE DIEU LE RENOM",
+  "old": "/hymnal-media/cc-audio/cc_173-174.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "174",
+  "title": "O Come Let Us Sing unto the Lord (Psalm 95)",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Psalm-95.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [19] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "181 a-b",
+  "title": "Oh, Sing a New Song to the Lord",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/10-Psalm-98-O-Sing-A-New-Song-To-T.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [18] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "183",
+  "title": "God the Lord is King",
+  "tune": "OR EST MAINTENANT",
+  "old": "/hymnal-media/cc-audio/God-the-Lord-is-King.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "185",
+  "title": "All People That On Earth Do Dwell",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/11-Psalm-100-All-People-That-On-Ea.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [11] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "192",
+  "title": "From Heav’n O Praise The Lord (Psalm 148)",
+  "tune": "ST. CATHERINE'S",
+  "old": "/hymnal-media/cc-audio/18-Psalm-148-From-Heavn-O-Praise.mp3",
+  "new": "/hymnal-media/bpw-audio/bpw_148A.1.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "196",
+  "title": "Hallelujah! Praise the Lord (Psalm 150)",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/19-Psalm-150-Hallelujah-Praise-Th.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [16] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "198-201",
+  "title": "To Jordan Came Our Lord the Christ",
+  "tune": "CHRIST UNSER HERR ZUM JORDAN KAM",
+  "old": "/hymnal-media/cc-audio/cc_198-201.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "201",
+  "title": "Give Thanks to God, Rejoicing",
+  "tune": "DONNEZ AU SEIGNEUR GLOIRE [GENEVAN 107]",
+  "old": "/hymnal-media/cc-audio/Give-thanks-to-God-Rejoicing.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "204",
+  "title": "O God of My Praise",
+  "tune": "CRAIG Y TYLE",
+  "old": "/hymnal-media/cc-audio/cc_204.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [13] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "207",
+  "title": "Jehovah to My Lord Has Said",
+  "tune": "ALL SAINTS NEW",
+  "old": "/hymnal-media/cc-audio/Jehovah-to-my-Lord-has-Said-CC.mp3",
+  "new": "/hymnal-media/tph-audio/tph_ALL_SAINTS_NEW.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "211a",
+  "title": "Jesus, Thou Joy of Loving Hearts",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_211a.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "213",
+  "title": "O Food of Men Wayfaring",
+  "tune": "NE VEUILLES PAS, Ô SIRE [O ESCA VIATORUM]",
+  "old": "/hymnal-media/cc-audio/cc_213.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "217",
+  "title": "Thee We Adore O Hidden Savior",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_217.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "218",
+  "title": "Behold the Bridegroom Cometh",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_218.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [17] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "221",
+  "title": "I Love the Lord, the Fount of Life and Grace",
+  "tune": "J'AIME MON DIEU",
+  "old": "/hymnal-media/cc-audio/cc_221.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "226b",
+  "title": "O Come with Thanks, God's Goodness Praising",
+  "tune": "RENDEZ À DIEU [GENEVAN 118]",
+  "old": "/hymnal-media/cc-audio/O-Come-with-Thanks-226.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "229",
+  "title": "Before Thee Let My Cry Come Near (Psalm 119)",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/13-Psalm-119-Before-Thee-Let-My-Cr.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [17] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "231",
+  "title": "From East to West",
+  "tune": "CHRISTUM WIR SOLLEN LOBEN SCHON",
+  "old": "/hymnal-media/cc-audio/cc_231.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "235",
+  "title": "Oh, 'Twas A Joyful Sound to Hear",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/15-Psalm-122-Twas-A-Joyful-Sound-.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [16] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "241b",
+  "title": "Like Zion's Mountain Shall They Be",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_241b.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [17] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "248-249",
+  "title": "The First Noel",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_248_249.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "250a",
+  "title": "Blest the Man That Fears Jehovah",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_250a.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "252",
+  "title": "From My Youth Up, May Israel Say",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_252.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [24] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "252-253",
+  "title": "Arise and Shine in Splendor",
+  "tune": "O WELT, ICH MUSS DICH LASSEN",
+  "old": "/hymnal-media/cc-audio/cc_252-253.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "254",
+  "title": "Let All the Stars in the Skies Give Praise",
+  "tune": "RAMAH WEEPING",
+  "old": "/hymnal-media/cc-audio/cc_254.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "258",
+  "title": "Lord, From the Depths to Thee I Cried",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_258.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "262",
+  "title": "O Lamb of God Most Holy!",
+  "tune": "O LAMM GOTTES UNSCHULDIG",
+  "old": "/hymnal-media/cc-audio/cc_262.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "271",
+  "title": "Praise the Savior, Praise Him",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_271.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [17] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "272a-c",
+  "title": "Praise God for He is Kind",
+  "tune": "CROFT'S 136TH",
+  "old": "/hymnal-media/cc-audio/cc_272a-c.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "275",
+  "title": "Along the Streams of Babylon, in Sadness",
+  "tune": "ESTANS ASSIS AUX RIVES [GENEVAN 137]",
+  "old": "/hymnal-media/cc-audio/Along-the-Streams-of-Babylon-275.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "279a",
+  "title": "LORD, Thou Hast Searched Me",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_279a.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [14] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "283",
+  "title": "Now Thank We All Our God",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_283.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [25] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "290",
+  "title": "All Glory Be to God Alone",
+  "tune": "ALL EHR UND LOB",
+  "old": "/hymnal-media/cc-audio/cc_290a.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "301b",
+  "title": "Praise to the Lord the Almighty",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Praise-To-the-Lord-KC.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "306a",
+  "title": "Great God of Wonders!",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Great-God-of-Wonders.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "308-309",
+  "title": "I Will Sing My Maker's Praises",
+  "tune": "SOLLT ICH MEINEM GOTT",
+  "old": "/hymnal-media/cc-audio/cc_308_309.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "317",
+  "title": "Holy, Holy, Holy!",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_317.m4a",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "329",
+  "title": "O Worship the King",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_329.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "342",
+  "title": "O Day of Rest and Gladness",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/O-Day-of-Rest-and-Gladness.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "355",
+  "title": "In God, My Faithful God",
+  "tune": "AUF MEINEN LIEBEN GOTT",
+  "old": "/hymnal-media/cc-audio/cc_355.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "362-363",
+  "title": "Lord, Thee I Love with All My Heart",
+  "tune": "HERZLICH LIEB HAB ICH DICH, O HERR",
+  "old": "/hymnal-media/cc-audio/cc_362-363.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [13] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "368",
+  "title": "Lord, Keep Us Steadfast in Thy Word",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Lord-Keep-us-Steadfast-386.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "372a",
+  "title": "Lord, Teach Us How to Pray Aright",
+  "tune": "FIRST MODE MELODY",
+  "old": "/hymnal-media/cc-audio/cc_372a.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "376",
+  "title": "Thou Hidden Source of Calm Repose",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_376.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "378b",
+  "title": "Love Divine, All Loves Excelling",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_378b.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "380-381",
+  "title": "Now Rest Beneath Night's Shadow",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_380-381.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [13] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "392",
+  "title": "How Firm A Foundation",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_392.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [13] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "410",
+  "title": "On Christ, the Solid Rock",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/On-Christ-the-Solid-Rock.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [11] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "411",
+  "title": "The Lord's Prayer",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/13-The-Lords-Prayer.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [11] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "412",
+  "title": "O the Deep, Deep Love of Jesus",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/O-the-Deep-Deep-Love-of-Jesus-KC.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "422",
+  "title": "Who Shall the Lord's Elect Condemn?",
+  "tune": "BRIDGEWATER",
+  "old": "/hymnal-media/cc-audio/Who-Shall-the-Lord_s-Elect-Condemn-422.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "435",
+  "title": "I Know That my Redeemer Lives",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_435.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "443",
+  "title": "Now Shall My Inward Joys Arise",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Now-Shall-my-Inward-Joys-Arise.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [12] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "475",
+  "title": "Behold the Glories of the Lamb",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Behold-the-Glories.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [15] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "476",
+  "title": "Arise, My Soul, Arise",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Arise-my-Soul-Arise-476.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "479a-b",
+  "title": "Soul Adorn Thyself with Gladness",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Soul-Adorn-Thyself.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "482",
+  "title": "At the Lamb's High Feast We Sing",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_482.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [23] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "484",
+  "title": "Glorious Things of Thee Are Spoken",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_484.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "485",
+  "title": "Hail, Thou Once-Despised Jesus",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Hail-Thou-Once-despised.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "488",
+  "title": "My Song Is Love Unknown",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_488.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "498",
+  "title": "Author of Life Divine",
+  "tune": "RHOSYMEDRE [LOVELY]",
+  "old": "/hymnal-media/cc-audio/Author-of-Life.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "510",
+  "title": "Who Would True Valor See",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_510.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "518",
+  "title": "I Bind unto Myself Today",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/St.-Patricks-Breastplate.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [11] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "522",
+  "title": "Lo! He Comes",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Lo-He-Comes-522.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "575",
+  "title": "Songs of Praise the Angels Sang",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_575.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "578",
+  "title": "This Little Babe",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_578.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "592",
+  "title": "Lo, God, Our God, Has Come!",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_592.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "601",
+  "title": "Gabriel's Message",
+  "tune": "ANGELUS EMITTITUR",
+  "old": "/hymnal-media/cc-audio/cc_601.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [19] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "609",
+  "title": "O Wondrous Type! O Vision Fair!",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/O-Wondrous-Type.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "611",
+  "title": "O Love, How Deep, How Broad, How High!",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_611.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [23] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "620",
+  "title": "Stricken Smitten and Afflicted",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_620.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [21] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "650",
+  "title": "Come, Holy Ghost, Our Souls Inspire",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Come-Holy-Ghost-Our-Souls-Inspire-650.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "678",
+  "title": "We Plow the Fields and Scatter",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_678.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "695",
+  "title": "The Day Is Past and Gone",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_695.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [16] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "702",
+  "title": "All Praise to Thee, My God",
+  "tune": "EIGHTH MODE MELODY",
+  "old": "/hymnal-media/cc-audio/14-Tallis-Canon.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "705",
+  "title": "The Sacrifices of God are a Broken Spirit",
+  "tune": "Litany in the Phrygian Mode",
+  "old": "/hymnal-media/cc-audio/The-Sacrifices-of-God-are-a-Broken-Spirit.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [11] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "710",
+  "title": "We All Believe in One True God",
+  "tune": "WIR GLAUBEN ALL AN EINEN GOTT",
+  "old": "/hymnal-media/cc-audio/We-All-Believe-in-One-True-God-KC.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [7, 23] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "713",
+  "title": "He Which Soweth Sparingly (2 Corinthians 9:6-7)",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/He-Which-Soweth.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "714",
+  "title": "Bring Ye All the Tithes into the Storehouse",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Bring-Ye-All-the-Tithes-714.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "724",
+  "title": "Isaiah, Mighty Seer, in Days of Old",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_724.m4a",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "734",
+  "title": "Doxology",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Doxology.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [18] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "742",
+  "title": "He Will Rejoice Over You with Singing",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/15-He-Will-Rejoice-Zephaniah-317.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S5",
+  "title": "Elect of God (Colossians 3:12-17)",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Elect-of-God.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S9",
+  "title": "Gilead",
+  "tune": "GILEAD",
+  "old": "/hymnal-media/cc-audio/cc_S9.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S10",
+  "title": "Give unto God, You Mighty Ones (Ps. 29)",
+  "tune": "DAVIS",
+  "old": "/hymnal-media/cc-audio/Give-unto-God-you-Mighty-Ones-56.mp3",
+  "new": "/hymnal-media/bpw-audio/bpw_119T.1.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S12",
+  "title": "O Sons and Daughters of the King",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_S12.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [11] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S30",
+  "title": "Psalm 100",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Psalm100.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S31",
+  "title": "Psalm 111",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Psalm_111.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [21] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S32",
+  "title": "Psalm 114",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Psalm114.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S41",
+  "title": "Psalm 127",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Psalm127.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S45",
+  "title": "Psalm 131",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Psalm131.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S47",
+  "title": "Psalm 133",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Psalm133.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S48",
+  "title": "Psalm 134",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Psalm134.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [25] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S17",
+  "title": "Psalm 15",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/01-Psalm-15.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S18",
+  "title": "Psalm 19",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/Psalm019.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S25",
+  "title": "Psalm 63",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/psalm63.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S52",
+  "title": "Rejoice All Ye Believers",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/cc_S52.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [25] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "cantus_christi",
+  "number": "S58",
+  "title": "The Lord Bless You and Keep You",
+  "tune": null,
+  "old": "/hymnal-media/cc-audio/12-The-Lord-Bless-You-Keep-You.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [12] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "9",
+  "title": "Stand Up and Bless the Lord",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_9.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "14",
+  "title": "Give to Our God Immortal Praise",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_14.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "24",
+  "title": "O My Soul, Bless God the Father",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_24.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "25",
+  "title": "The Perfect Wisdom of Our God",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_25.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "29",
+  "title": "Creation Sings",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_29.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "31",
+  "title": "This Is My Father's World",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_31.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "32",
+  "title": "These Great Things",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_32.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "33",
+  "title": "Our Sovereign God",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_33.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "35",
+  "title": "O Great God",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_35.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "37",
+  "title": "How Great Our God's Majestic Name",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_37.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "39",
+  "title": "Eternal Light! Eternal Light!",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_39.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "40",
+  "title": "Let the Earth Resound",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_40.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "42",
+  "title": "Our Great God",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_42.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "44",
+  "title": "Come Praise and Glorify",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_44.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "50",
+  "title": "Adoration",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_50.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "51",
+  "title": "The Secret Place",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_51.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "52",
+  "title": "Dear Refuge of My Weary Soul",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_52.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "54",
+  "title": "My Lord, I Did Not Choose You",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_54.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "63",
+  "title": "I Asked the Lord That I Might Grow",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_63.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "66",
+  "title": "Whate'er My God Ordains Is Right",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_66.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "67",
+  "title": "Still, My Soul, Be Still",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_67.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "75",
+  "title": "O Love That Will Not Let Me Go",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_75.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "77",
+  "title": "God of Grace",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_77.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "79",
+  "title": "When Trials Come",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_79.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "80",
+  "title": "How Deep the Father's Love for Us",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_80.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "83",
+  "title": "By Grace Alone",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_83.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "84",
+  "title": "Mercies Anew",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_84.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "87",
+  "title": "Love of God",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_87.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "88",
+  "title": "God Moves in a Mysterious Way",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_88.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "92",
+  "title": "God of Grace and God of Glory",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_92.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "97",
+  "title": "We Will Glorify",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_97.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "98",
+  "title": "My Worth Is Not in What I Own",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_98.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "100",
+  "title": "O God, My Joy",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_100.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "101",
+  "title": "My Heart Is Full of Christ",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_101.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "102",
+  "title": "Jesus Is Lord",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_102.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "105",
+  "title": "My Savior's Love",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_105.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "112",
+  "title": "Complete in Thee",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_112.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "117",
+  "title": "King of the Ages",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_117.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "119",
+  "title": "There Is a Higher Throne",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_119.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "121",
+  "title": "Christ Triumphant, Ever Reigning",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_121.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "126",
+  "title": "Behold Our God",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_126.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "127",
+  "title": "Look, Ye Saints! The Sight Is Glorious",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_127.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "128",
+  "title": "Onward March, All-Conquering Jesus",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_128.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "134",
+  "title": "Begin, My Tongue, Some Heavenly Theme",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_134.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "141",
+  "title": "Lift High the Name of Jesus",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_141.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "144",
+  "title": "Glorious Is Thy Name",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_144.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "146",
+  "title": "How Sweet the Name of Jesus Sounds",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_146.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "148",
+  "title": "Relentless Love",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_148.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "149",
+  "title": "Jesus, Thy Boundless Love to Me",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_149.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "153",
+  "title": "Beloved and Blessed",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_153.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "154",
+  "title": "Oh the Deep, Deep Love",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_154.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "156",
+  "title": "His Forever",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_156.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "157",
+  "title": "Oh, How He Loves You and Me",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_157.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "162",
+  "title": "Wonderful, Merciful Savior",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_162.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "163",
+  "title": "Compassion Hymn",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_163.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "165",
+  "title": "Jesus, Draw Me Ever Nearer",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_165.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "166",
+  "title": "I Run to Christ",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_166.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "167",
+  "title": "Good Shepherd of My Soul",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_167.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "168",
+  "title": "Psalm 23",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_168.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "171",
+  "title": "The King of Love My Shepherd Is",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_171.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "174",
+  "title": "Give Me Jesus",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_174.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "175",
+  "title": "My Shepherd, You Supply My Need",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_175.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "181",
+  "title": "His Robes for Mine",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_181.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "184",
+  "title": "Come, Behold the Wondrous Mystery",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_184.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "185",
+  "title": "Here Is Love",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_185.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "186",
+  "title": "A Debtor to Mercy",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_186.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "187",
+  "title": "Before the Throne of God Above",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_187.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "191",
+  "title": "My Hiding Place",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_191.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "193",
+  "title": "Beautiful Savior",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_193.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "194",
+  "title": "O Love Divine",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_194.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "196",
+  "title": "I Will Glory in My Redeemer",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_196.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "198",
+  "title": "Across the Lands",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_198.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "200",
+  "title": "Hallelu Jah! My Redeemer",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_200.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "201",
+  "title": "There Is a Redeemer",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_201.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "204",
+  "title": "Free from Guilt and Free from Sin",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_204.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "207",
+  "title": "O the Love of My Redeemer",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_207.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "208",
+  "title": "My Ransom",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_208.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "212",
+  "title": "Glorious Day",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_212.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "214",
+  "title": "Of the Father's Love Begotten",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_214.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "221",
+  "title": "Fullness of Grace",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_221.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "223",
+  "title": "The First Noel",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_223.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "225",
+  "title": "Go, Tell It on the Mountain",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_225.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "228",
+  "title": "We Three Kings of Orient Are",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_228.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "229",
+  "title": "Sing We Now of Christmas",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_229.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "234",
+  "title": "All Is Well",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_234.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "237",
+  "title": "Joy Has Dawned",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_237.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "240",
+  "title": "O Holy Night!",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_240.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "245",
+  "title": "Exult in the Savior's Birth",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_245.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "249",
+  "title": "I Heard the Bells on Christmas Day",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_249.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "250",
+  "title": "Infant Holy, Infant Lowly",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_250.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "251",
+  "title": "The Birthday of a King",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_251.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "252",
+  "title": "I Wonder As I Wander",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_252.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "255",
+  "title": "O Hearken Ye",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_255.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "257",
+  "title": "Love Incarnate",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_257.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "259",
+  "title": "Thou Didst Leave Thy Throne",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_259.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "263",
+  "title": "Worthy Is the Lamb",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_263.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "264",
+  "title": "Lamb of Glory",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_264.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "265",
+  "title": "Lamb of God",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_265.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "268",
+  "title": "Gaze on the Christ",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_268.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "269",
+  "title": "I Lay My Sins on Jesus",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_269.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "272",
+  "title": "The Power of the Cross",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_272.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "275",
+  "title": "The Old Rugged Cross",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_275.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "276",
+  "title": "Go to Dark Gethsemane",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_276.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "279",
+  "title": "The Wonderful Cross",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_279.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "280",
+  "title": "O Mighty Cross",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_280.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "282",
+  "title": "Alas, and Did My Savior Bleed? (IRISH)",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_282.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "286",
+  "title": "Beneath the Cross",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_286.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "287",
+  "title": "Hallelujah for the Cross",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_287.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "288",
+  "title": "What Sacred Fountain Freely Springs",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_288.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "289",
+  "title": "In the Cross Alone I Glory",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_289.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "291",
+  "title": "Arise, My Soul, Arise",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_291.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "292",
+  "title": "How Rich a Treasure We Possess",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_292.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "293",
+  "title": "Alas, and Did My Savior Bleed? (AVON)",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_293.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "294",
+  "title": "O Fount of Love",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_294.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "308",
+  "title": "Christ Is Risen, He Is Risen Indeed!",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_308.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "310",
+  "title": "Resurrection Hymn",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_310.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "313",
+  "title": "Hail the Day That Christ Arose",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_313.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "317",
+  "title": "Light of God",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_317.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "318",
+  "title": "Holy Spirit, Living Breath of God",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_318.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "324",
+  "title": "God, Our Father, We Adore Thee",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_324.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "325",
+  "title": "O Sing, My Soul",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_325.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "327",
+  "title": "Holy God, We Praise Thy Name",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_327.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "329",
+  "title": "You Are the Lord!",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_329.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "330",
+  "title": "A Triune Prayer",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_330.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "332",
+  "title": "Oh, How Good It Is",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_332.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "337",
+  "title": "Jehovah's Bride",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_337.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "338",
+  "title": "O Church of Christ, Invincible",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_338.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "339",
+  "title": "Rise Up, O Men of God!",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_339.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "341",
+  "title": "Never Cease to Praise",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_341.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "343",
+  "title": "The Communion Hymn",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_343.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "348",
+  "title": "Facing a Task Unfinished",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_348.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "349",
+  "title": "Salvation's Song",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_349.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "350",
+  "title": "How Sweet and Aweful Is the Place",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_350.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "353",
+  "title": "O Church, Arise",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_353.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "355",
+  "title": "Christ Is Made the Sure Foundation",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_355.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "357",
+  "title": "Great Is the Gospel of Our Glorious God",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_357.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "359",
+  "title": "My Soul Finds Rest",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_359.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "361",
+  "title": "By Faith",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_361.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "363",
+  "title": "Every Promise of Your Word",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_363.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "364",
+  "title": "How Firm a Foundation",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_364.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "365",
+  "title": "Ancient Words",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_365.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "366",
+  "title": "My Soul Longs for the Lord",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_366.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "371",
+  "title": "O Word of God Incarnate",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_371.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "374",
+  "title": "My Heart Is Filled with Thankfulness",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_374.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "375",
+  "title": "Take My Life and Let It Be (BRANDENSTEIN)",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_375.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "376",
+  "title": "What Grace Is Mine",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_376.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "379",
+  "title": "I'd Rather Have Jesus",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_379.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "382",
+  "title": "Dear Lord and Father of Mankind",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_382.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "383",
+  "title": "God Almighty, Strong, Secure",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_383.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "386",
+  "title": "I Gave My Life for Thee",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_386.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "388",
+  "title": "He Will Hold Me Fast",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_388.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "389",
+  "title": "All I Have Is Christ",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_389.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "391",
+  "title": "Come, Ye Sinners, Poor and Needy",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_391.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "392",
+  "title": "Today Thy Mercy Calls Us",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_392.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "394",
+  "title": "Jesus, I My Cross Have Taken",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_394.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "395",
+  "title": "Come, Lonely Heart",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_395.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "397",
+  "title": "I Plead for Grace",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_397.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "398",
+  "title": "God, Be Merciful to Me (MINER)",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_398.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "399",
+  "title": "The Master Has Come",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_399.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "402",
+  "title": "Rejoice! Rejoice, Believers!",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_402.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "405",
+  "title": "Not in Me",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_405.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "406",
+  "title": "Christ, the Sure and Steady Anchor",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_406.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "409",
+  "title": "Come, My Soul, Your Plea Prepare",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_409.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "410",
+  "title": "The Lord's Prayer",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_410.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "411",
+  "title": "All Your Anxiety",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_411.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "413",
+  "title": "Merciful God",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_413.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "414",
+  "title": "Approach, My Soul, the Mercy Seat",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_414.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "415",
+  "title": "Come to Me",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_415.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "417",
+  "title": "Fill Thou My Life",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_417.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "419",
+  "title": "Hear the Call of the Kingdom",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_419.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "420",
+  "title": "A Charge to Keep I Have",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_420.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "421",
+  "title": "Am I a Soldier of the Cross?",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_421.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "422",
+  "title": "See, He Comes",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_422.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "423",
+  "title": "On Jordan's Stormy Banks I Stand",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_423.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "424",
+  "title": "Come Quickly, Lord",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_424.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "426",
+  "title": "He Shall Come Again in Glory",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_426.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "427",
+  "title": "The Sands of Time Are Sinking",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_427.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "437",
+  "title": "Now unto Him",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_437.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "438",
+  "title": "Benediction",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_438.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "439",
+  "title": "Doxology (OWENS)",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_439.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "hymns_of_grace",
+  "number": "442",
+  "title": "O Breath of God",
+  "tune": null,
+  "old": "/hymnal-media/hog-audio/hog_442.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "26b",
+  "title": "Our God, our Help in ages past",
+  "tune": "LAFAYETTE",
+  "old": "/hymnal-media/th-audio/Th1_026s.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [20] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "31",
+  "title": "My God, how wonderful thou art",
+  "tune": "ST. ETHELDREDA",
+  "old": "/hymnal-media/th-audio/Th1_031.mp3",
+  "new": "/hymnal-media/th-mp3/Th2_583.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "33",
+  "title": "Lord, thou hast searched me, and dost know",
+  "tune": "SOLDAU",
+  "old": "/hymnal-media/th-audio/Th1_033.mp3",
+  "new": "/hymnal-media/th-audio/Th1_255.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "38",
+  "title": "The praises of thy wonders, Lord",
+  "tune": "SHEFFIELD",
+  "old": "/hymnal-media/th-audio/Th1_038.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "48",
+  "title": "My trust is in the Lord",
+  "tune": "AYLESBURY",
+  "old": "/hymnal-media/th-audio/Th1_048.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [25, 25] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "51",
+  "title": "When all thy mercies, O my God",
+  "tune": "ST. PETER",
+  "old": "/hymnal-media/th-audio/Th1_051.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [25, 23, 25, 22, 24, 24] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "57",
+  "title": "O God, no longer hold thy peace",
+  "tune": "ST. MATTHEW",
+  "old": "/hymnal-media/th-audio/Th1_057.mp3",
+  "new": "/hymnal-media/th-mp3/Th2_519.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "68",
+  "title": "Not unto us, O Lord of heav'n",
+  "tune": "GAIRNEY BRIDGE",
+  "old": "/hymnal-media/th-audio/Th1_068.mp3",
+  "new": "/hymnal-media/tph-audio/tph_GAIRNEY_BRIDGE.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "69",
+  "title": "Lord, with glowing heart I'd praise thee",
+  "tune": "RIPLEY",
+  "old": "/hymnal-media/th-audio/Th1_069.mp3",
+  "new": "/hymnal-media/th-audio/Th1_053.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "77b",
+  "title": "The Lord's my Shepherd, I'll not want",
+  "tune": "BALLERMA",
+  "old": "/hymnal-media/th-audio/Th1_077s.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "130",
+  "title": "Crown his head with endless blessing",
+  "tune": "MARTHA",
+  "old": "/hymnal-media/th-audio/Th1_130.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "185",
+  "title": "By the cross of Jesus standing",
+  "tune": "STABAT MATER",
+  "old": "/hymnal-media/th-audio/Th1_185.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "208",
+  "title": "Jesus, Lord, Redeemer",
+  "tune": "KIRKLAND",
+  "old": "/hymnal-media/th-audio/Th1_208.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [7, 17] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "210",
+  "title": "Lo, God to heav'n ascendeth!",
+  "tune": "AUS MEINES HERZENS GRUNDE",
+  "old": "/hymnal-media/th-audio/Th1_210.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "232",
+  "title": "Light of the lonely pilgrim's heart",
+  "tune": "EAGLEY",
+  "old": "/hymnal-media/th-audio/Th1_232.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "244",
+  "title": "Spirit, strength of all the weak",
+  "tune": "GOWER'S LITANY",
+  "old": "/hymnal-media/th-audio/Th1_244.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [25, 22, 20, 23, 21] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "248",
+  "title": "Come to our poor nature's night",
+  "tune": "IRENE",
+  "old": "/hymnal-media/th-audio/Th1_248.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [21, 16] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "280b",
+  "title": "I love thy Kingdom, Lord",
+  "tune": "SHIRLAND",
+  "old": "/hymnal-media/th-audio/Th1_280s.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "281",
+  "title": "For all the saints who from their labors rest",
+  "tune": "SARUM",
+  "old": "/hymnal-media/th-audio/Th1_281.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [23] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "291",
+  "title": "Unless the Lord the house shall build",
+  "tune": "ROSE HILL",
+  "old": "/hymnal-media/th-audio/Th1_291.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "297",
+  "title": "Revive thy work, O Lord",
+  "tune": "HOLY ROOD",
+  "old": "/hymnal-media/th-audio/Th1_297.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [10, 20] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "301",
+  "title": "My people, give ear, attend to my word",
+  "tune": "HANOVER (CROFT)",
+  "old": "/hymnal-media/th-audio/Th1_301.mp3",
+  "new": "/hymnal-media/th-mp3/Th2_366.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "332",
+  "title": "Lord, in the morning thou shalt hear",
+  "tune": "WARWICK",
+  "old": "/hymnal-media/th-audio/Th1_332.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "337",
+  "title": "Ere I sleep, for every favor",
+  "tune": "THANET",
+  "old": "/hymnal-media/th-audio/Th1_337.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "344",
+  "title": "God, that madest earth and heaven",
+  "tune": "WYNNSTAY",
+  "old": "/hymnal-media/th-audio/Th1_344.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "351",
+  "title": "Our children, Lord, in faith and pray'r",
+  "tune": "ABERGELE",
+  "old": "/hymnal-media/th-audio/Th1_351.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [19] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "388",
+  "title": "Today the Saviour calls",
+  "tune": "NAIN",
+  "old": "/hymnal-media/th-audio/Th1_388.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "397b",
+  "title": "I sought the Lord, and afterward I knew",
+  "tune": "ARTAVIA",
+  "old": "/hymnal-media/th-audio/Th1_397s.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [23] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "399",
+  "title": "By grace I'm saved, grace free and boundless",
+  "tune": "AUS GNADEN SOLL ICH SELIG WERDEN",
+  "old": "/hymnal-media/th-audio/Th1_399.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "411",
+  "title": "No, not despairingly",
+  "tune": "KEDRON",
+  "old": "/hymnal-media/th-audio/Th1_411.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [23, 24, 20] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "416",
+  "title": "With broken heart and contrite sigh",
+  "tune": "ST. LUKE",
+  "old": "/hymnal-media/th-audio/Th1_416.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "427c",
+  "title": "Jesus, Lover of my soul",
+  "tune": "REFUGE",
+  "old": "/hymnal-media/th-audio/Th1_427t.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "431b",
+  "title": "Just as I am, without one plea",
+  "tune": "GWYNETH",
+  "old": "/hymnal-media/th-audio/Th1_431s.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [16] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "435",
+  "title": "What, ye ask me, is my prize?",
+  "tune": "WOLLT IHR WISSEN, WAS MEIN PREIS",
+  "old": "/hymnal-media/th-audio/Th1_435.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "449",
+  "title": "The law of God is good and wise",
+  "tune": "ERHALT UNS, HERR",
+  "old": "/hymnal-media/th-audio/Th1_449.mp3",
+  "new": "/hymnal-media/th-mp3/Th2_150.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "458",
+  "title": "For ever here my rest shall be",
+  "tune": "I DO BELIEVE",
+  "old": "/hymnal-media/th-audio/Th1_458.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [25, 25, 25, 25, 25] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "460a",
+  "title": "Love Divine, all loves excelling",
+  "tune": "LOVE DIVINE (LE JEUNE)",
+  "old": "/hymnal-media/th-audio/Th1_460.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [17] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "473",
+  "title": "Lord of our life, and God of our salvation",
+  "tune": "CLOISTERS",
+  "old": "/hymnal-media/th-audio/Th1_473.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "474",
+  "title": "From heav'n the Lord with searching eye",
+  "tune": "EISENACH",
+  "old": "/hymnal-media/th-audio/Th1_474.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "486",
+  "title": "When thy soldiers take their swords",
+  "tune": "RELIANCE",
+  "old": "/hymnal-media/th-audio/Th1_486.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "494",
+  "title": "Jesus, Master, whose I am",
+  "tune": "WELLS",
+  "old": "/hymnal-media/th-audio/Th1_494.mp3",
+  "new": "/hymnal-media/tph-audio/tph_WELLS.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "498",
+  "title": "O God of Bethel, by whose hand",
+  "tune": "GREEN HILL",
+  "old": "/hymnal-media/th-audio/Th1_498.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "499",
+  "title": "Children of the heav'nly King",
+  "tune": "PLEYEL'S HYMN",
+  "old": "/hymnal-media/th-audio/Th1_499.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "508",
+  "title": "Why dost thou stand afar",
+  "tune": "CLIFTON",
+  "old": "/hymnal-media/th-audio/Th1_508.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [22, 7] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "517",
+  "title": "There is no sorrow, Lord, too light",
+  "tune": "HOLY TRINITY",
+  "old": "/hymnal-media/th-audio/Th1_517.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "529",
+  "title": "My God, is any hour so sweet",
+  "tune": "EUDORA",
+  "old": "/hymnal-media/th-audio/Th1_529.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "545",
+  "title": "Jesus, these eyes have never seen",
+  "tune": "SAWLEY",
+  "old": "/hymnal-media/th-audio/Th1_545.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "547",
+  "title": "My Jesus, I love thee, I know thou art mine",
+  "tune": "CARITAS",
+  "old": "/hymnal-media/th-audio/Th1_547.mp3",
+  "new": "/hymnal-media/tph-audio/tph_CARITAS.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "551",
+  "title": "O safe to the Rock that is higher than I",
+  "tune": "HIDING IN THEE",
+  "old": "/hymnal-media/th-audio/Th1_551.mp3",
+  "new": "/hymnal-media/th-mp3/Th2_655.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "555",
+  "title": "Teach me, my God and King",
+  "tune": "RHIW",
+  "old": "/hymnal-media/th-audio/Th1_555.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [3, 11] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "559",
+  "title": "Cast thy burden on the Lord",
+  "tune": "MERCY",
+  "old": "/hymnal-media/th-audio/Th1_559.mp3",
+  "new": "/hymnal-media/th-mp3/Th2_333.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "560",
+  "title": "Commit thou all thy griefs",
+  "tune": "ST. GEORGE",
+  "old": "/hymnal-media/th-audio/Th1_560.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "572",
+  "title": "My Jesus, as thou wilt!",
+  "tune": "JEWETT",
+  "old": "/hymnal-media/th-audio/Th1_572.mp3",
+  "new": "/hymnal-media/th-mp3/Th2_685.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "582",
+  "title": "My hope is built on nothing less",
+  "tune": "ST. PETERSBURG",
+  "old": "/hymnal-media/th-audio/Th1_582.mp3",
+  "new": "/hymnal-media/tph-audio/tph_ST._PETERSBURG.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "638",
+  "title": "Holy Spirit, hear us",
+  "tune": "ERNSTEIN",
+  "old": "/hymnal-media/th-audio/Th1_638.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [17, 16] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "661",
+  "title": "Jesus, high in glory",
+  "tune": "GOTT EIN VATER",
+  "old": "/hymnal-media/th-audio/Th1_661.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "662",
+  "title": "There is a city bright",
+  "tune": "CITY BRIGHT",
+  "old": "/hymnal-media/th-audio/Th1_662.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [16, 19] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "673",
+  "title": "Who hath believed after hearing the message",
+  "tune": "[WHO HATH BELIEVED AFTER HEARING THE MESSAGE]",
+  "old": "/hymnal-media/th-audio/Th1_673.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "679",
+  "title": "The whole world was lost in the darkness of sin",
+  "tune": "[THE WHOLE WORLD WAS LOST IN THE DARKNESS OF SIN]",
+  "old": "/hymnal-media/th-audio/Th1_679.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [23] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "695",
+  "title": "I am a stranger here, within a foreign land",
+  "tune": "[I AM A STRANGER HERE, WITHIN A FOREIGN LAND]",
+  "old": "/hymnal-media/th-audio/Th1_695.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "711",
+  "title": "The Name of Jesus is so sweet",
+  "tune": "[THE NAME OF JESUS IS SO SWEET]",
+  "old": "/hymnal-media/th-audio/Th1_711.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [24] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1961",
+  "number": "717",
+  "title": "Though the angry surges roll",
+  "tune": "[THOUGH THE ANGRY SURGES ROLL]",
+  "old": "/hymnal-media/th-audio/Th1_717.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [13] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "43",
+  "title": "You Righteous, in the Lord Rejoice",
+  "tune": "OLD 113TH",
+  "old": "/hymnal-media/th-mp3/Th2_043.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [5, 22, 15, 14, 24, 8, 18, 11, 6, 6] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "52",
+  "title": "O Praise the Lord! O Thank the Lord!",
+  "tune": "EXETER",
+  "old": "/hymnal-media/th-mp3/Th2_052.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "68",
+  "title": "The Earth, with All That Dwell Therein",
+  "tune": "LONDON NEW",
+  "old": "/hymnal-media/th-mp3/Th2_068.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "94",
+  "title": "How Firm a Foundation",
+  "tune": "FOUNDATION",
+  "old": "/hymnal-media/th-mp3/Th2_094.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "106",
+  "title": "Father, Father of All Things",
+  "tune": "FATHER OF ALL THINGS",
+  "old": "/hymnal-media/th-mp3/Th2_106.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [10] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "121",
+  "title": "Praise Him, Praise Him, Praise Him",
+  "tune": "ST. HELENS",
+  "old": "/hymnal-media/th-mp3/Th2_121.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "124",
+  "title": "Praise the Lord Our God",
+  "tune": "KUM BA YA",
+  "old": "/hymnal-media/th-mp3/Th2_124.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "171",
+  "title": "Fairest Lord Jesus",
+  "tune": "SCHÖNSTER HERR JESU",
+  "old": "/hymnal-media/th-mp3/Th2_171.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [5, 24, 15] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "231",
+  "title": "Lovely Child, Holy Child",
+  "tune": "BETHLEHEM",
+  "old": "/hymnal-media/th-mp3/Th2_231.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "245",
+  "title": "As Jacob with Travel Was Weary One Day",
+  "tune": "JACOB'S LADDER",
+  "old": "/hymnal-media/th-mp3/Th2_245.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "287",
+  "title": "Morning Sun",
+  "tune": "MUSIC ANNO DOMINI",
+  "old": "/hymnal-media/th-mp3/Th2_287.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "288",
+  "title": "Jesus Christ Has Triumphed Now",
+  "tune": "RESURRECTION (WILSON)",
+  "old": "/hymnal-media/th-mp3/Th2_288.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "328",
+  "title": "My Lord, What a Mourning",
+  "tune": "MOURNING",
+  "old": "/hymnal-media/th-mp3/Th2_328.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "354",
+  "title": "Jesus Christ, Our Sure Foundation",
+  "tune": "OAKBROOK",
+  "old": "/hymnal-media/th-mp3/Th2_354.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "481",
+  "title": "Turn Your Eyes upon Jesus",
+  "tune": "LEMMEL",
+  "old": "/hymnal-media/th-mp3/Th2_481.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "483",
+  "title": "We Sing the Glorious Conquest",
+  "tune": "WOODBIRD",
+  "old": "/hymnal-media/th-mp3/Th2_483.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "488",
+  "title": "Remember Not, O God",
+  "tune": "STEEPLE ASHTON",
+  "old": "/hymnal-media/th-mp3/Th2_488.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "494",
+  "title": "Forgive Our Sins As We Forgive",
+  "tune": "DOVE OF PEACE",
+  "old": "/hymnal-media/th-mp3/Th2_494.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "563",
+  "title": "What Kind of Man Can Live in the World",
+  "tune": "WHAT KIND OF MAN",
+  "old": "/hymnal-media/th-mp3/Th2_563.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "564",
+  "title": "Blessed Is the Man",
+  "tune": "BLESSED IS THE MAN",
+  "old": "/hymnal-media/th-mp3/Th2_564.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "593",
+  "title": "Take Thou Our Minds, Dear Lord",
+  "tune": "SURSUM CORDA",
+  "old": "/hymnal-media/th-mp3/Th2_593.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "612",
+  "title": "O Lord, Be Gracious to Me",
+  "tune": "O LORD, BE GRACIOUS",
+  "old": "/hymnal-media/th-mp3/Th2_612.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "617",
+  "title": "My Anchor Holds",
+  "tune": "ANCHOR",
+  "old": "/hymnal-media/th-mp3/Th2_617.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "664",
+  "title": "Call Jehovah Your Salvation",
+  "tune": "CHRIST CHURCH (OR SYDNOR)",
+  "old": "/hymnal-media/th-mp3/Th2_664.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "677",
+  "title": "Praise the Savior, Ye Who Know Him",
+  "tune": "ACCLAIM",
+  "old": "/hymnal-media/th-mp3/Th2_677.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "680",
+  "title": "Consider the Lilies",
+  "tune": "CONSIDER THE LILIES",
+  "old": "/hymnal-media/th-mp3/Th2_680.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "682",
+  "title": "In Thee, O Lord, I Put My Trust",
+  "tune": "IN THEE, O LORD",
+  "old": "/hymnal-media/th-mp3/Th2_682.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "687",
+  "title": "Make Me a Captive, Lord",
+  "tune": "PARADOXY",
+  "old": "/hymnal-media/th-mp3/Th2_687.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "704",
+  "title": "Thou Wilt Keep Him in Perfect Peace",
+  "tune": "FÜRCHTE DICH NICHT",
+  "old": "/hymnal-media/th-mp3/Th2_704.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [14] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "709",
+  "title": "Now I Belong to Jesus",
+  "tune": "ELLSWORTH",
+  "old": "/hymnal-media/th-mp3/Th2_709.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [13] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "738",
+  "title": "Twofold Amen",
+  "tune": "DRESDEN",
+  "old": "/hymnal-media/th-mp3/Th2_738.mp3",
+  "new": "/hymnal-media/tph-audio/tph_DRESDEN.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_1990",
+  "number": "739",
+  "title": "Twofold Amen",
+  "tune": "[Amen, amen]",
+  "old": "/hymnal-media/th-mp3/Th2_739.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "31",
+  "title": "My God, How Wonderful Thou Art",
+  "tune": "ST. ETHELDREDA",
+  "old": "/hymnal-media/th-audio/Th1_031.mp3",
+  "new": "/hymnal-media/th-mp3/Th2_583.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "33",
+  "title": "Lord, Thou Hast Searched Me",
+  "tune": "SOLDAU",
+  "old": "/hymnal-media/th-audio/Th1_033.mp3",
+  "new": "/hymnal-media/th-audio/Th1_255.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "48",
+  "title": "My Trust Is in the Lord",
+  "tune": "AYLESBURY",
+  "old": "/hymnal-media/th-audio/Th1_048.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [25, 24] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "51",
+  "title": "When All Thy Mercies, O My God",
+  "tune": "ST. PETER",
+  "old": "/hymnal-media/th-audio/Th1_051.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [25, 25, 21, 22, 23, 25] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "57",
+  "title": "O God, No Longer Hold Thy Peace",
+  "tune": "ST. MATTHEW",
+  "old": "/hymnal-media/th-audio/Th1_057.mp3",
+  "new": "/hymnal-media/th-mp3/Th2_519.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "68",
+  "title": "Not unto Us, O Lord of Heaven",
+  "tune": "GAIRNEY BRIDGE",
+  "old": "/hymnal-media/th-audio/Th1_068.mp3",
+  "new": "/hymnal-media/tph-audio/tph_GAIRNEY_BRIDGE.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "69",
+  "title": "Lord, with Glowing Heart I'd Praise Thee",
+  "tune": "RIPLEY",
+  "old": "/hymnal-media/th-audio/Th1_069.mp3",
+  "new": "/hymnal-media/th-audio/Th1_053.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "124",
+  "title": "At the Name of Jesus",
+  "tune": "ST. CEPHAS",
+  "old": "/hymnal-media/th-audio/Th1_124.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "208",
+  "title": "Jesus, Lord, Redeemer",
+  "tune": "KIRKLAND",
+  "old": "/hymnal-media/th-audio/Th1_208.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [21, 4] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "244",
+  "title": "Spirit, Strength of All the Weak",
+  "tune": "GOWER'S LITANY",
+  "old": "/hymnal-media/th-audio/Th1_244.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [25, 21, 21, 18, 23] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "248",
+  "title": "Come to our poor nature's night",
+  "tune": "IRENE",
+  "old": "/hymnal-media/th-audio/Th1_248.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [17, 25] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "255",
+  "title": "Spirit of God, That Moved of Old",
+  "tune": "SOLDAU",
+  "old": "/hymnal-media/th-audio/Th1_033.mp3",
+  "new": "/hymnal-media/th-audio/Th1_255.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "297",
+  "title": "Revive thy work, O Lord",
+  "tune": "HOLY ROOD",
+  "old": "/hymnal-media/th-audio/Th1_297.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [16, 14] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "301",
+  "title": "My People, Give Ear",
+  "tune": "HANOVER (CROFT)",
+  "old": "/hymnal-media/th-audio/Th1_301.mp3",
+  "new": "/hymnal-media/th-mp3/Th2_366.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "328",
+  "title": "Every morning mercies new",
+  "tune": "EVERY MORNING",
+  "old": "/hymnal-media/th-audio/Th1_328.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "399",
+  "title": "By grace I'm saved, grace free and boundless",
+  "tune": "AUS GNADEN SOLL ICH SELIG WERDEN",
+  "old": "/hymnal-media/th-audio/Th1_399.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "411",
+  "title": "No, Not Despairingly",
+  "tune": "KEDRON",
+  "old": "/hymnal-media/th-audio/Th1_411.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [24, 24, 19] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "416",
+  "title": "With broken heart and contrite sigh",
+  "tune": "ST. LUKE",
+  "old": "/hymnal-media/th-audio/Th1_416.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "449",
+  "title": "The Law of God Is Good and Wise",
+  "tune": "ERHALT UNS, HERR",
+  "old": "/hymnal-media/th-audio/Th1_449.mp3",
+  "new": "/hymnal-media/th-mp3/Th2_150.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "458",
+  "title": "For Ever Here My Rest Shall Be",
+  "tune": "I DO BELIEVE",
+  "old": "/hymnal-media/th-audio/Th1_458.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [25, 25, 25, 25, 25] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "494",
+  "title": "Jesus, Master, Whose I Am",
+  "tune": "WELLS",
+  "old": "/hymnal-media/th-audio/Th1_494.mp3",
+  "new": "/hymnal-media/tph-audio/tph_WELLS.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "499",
+  "title": "Children of the heav'nly King",
+  "tune": "PLEYEL'S HYMN",
+  "old": "/hymnal-media/th-audio/Th1_499.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "508",
+  "title": "Why dost thou stand afar",
+  "tune": "CLIFTON",
+  "old": "/hymnal-media/th-audio/Th1_508.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [4, 22] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "517",
+  "title": "There Is No Sorrow, Lord, Too Light",
+  "tune": "HOLY TRINITY",
+  "old": "/hymnal-media/th-audio/Th1_517.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "547",
+  "title": "My Jesus, I Love Thee",
+  "tune": "CARITAS",
+  "old": "/hymnal-media/th-audio/Th1_547.mp3",
+  "new": "/hymnal-media/tph-audio/tph_CARITAS.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "551",
+  "title": "O Safe to the Rock That Is Higher Than I",
+  "tune": "HIDING IN THEE",
+  "old": "/hymnal-media/th-audio/Th1_551.mp3",
+  "new": "/hymnal-media/th-mp3/Th2_655.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "555",
+  "title": "Teach me, my God and King",
+  "tune": "RHIW",
+  "old": "/hymnal-media/th-audio/Th1_555.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [12, 5] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "559",
+  "title": "Cast Thy Burden on the Lord",
+  "tune": "MERCY",
+  "old": "/hymnal-media/th-audio/Th1_559.mp3",
+  "new": "/hymnal-media/th-mp3/Th2_333.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "572",
+  "title": "My Jesus, as Thou Wilt!",
+  "tune": "JEWETT",
+  "old": "/hymnal-media/th-audio/Th1_572.mp3",
+  "new": "/hymnal-media/th-mp3/Th2_685.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "582",
+  "title": "My Hope Is Built on Nothing Less",
+  "tune": "ST. PETERSBURG",
+  "old": "/hymnal-media/th-audio/Th1_582.mp3",
+  "new": "/hymnal-media/tph-audio/tph_ST._PETERSBURG.mp3",
+  "why": "recording does not match the printed tune; replacement is the top match for this page and is itself verified"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "638",
+  "title": "Holy Spirit, hear us",
+  "tune": "ERNSTEIN",
+  "old": "/hymnal-media/th-audio/Th1_638.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [12, 22] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "661",
+  "title": "Jesus, high in glory",
+  "tune": "GOTT EIN VATER",
+  "old": "/hymnal-media/th-audio/Th1_661.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "662",
+  "title": "There is a city bright",
+  "tune": "CITY BRIGHT",
+  "old": "/hymnal-media/th-audio/Th1_662.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [16, 11] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "679",
+  "title": "The Light of the World Is Jesus",
+  "tune": null,
+  "old": "/hymnal-media/th-audio/Th1_679.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [17] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "711",
+  "title": "The Name of Jesus",
+  "tune": null,
+  "old": "/hymnal-media/th-audio/Th1_711.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [24] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "717",
+  "title": "My Anchor Holds",
+  "tune": null,
+  "old": "/hymnal-media/th-audio/Th1_717.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [19] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "721",
+  "title": "Nor Silver Nor Gold",
+  "tune": null,
+  "old": "/hymnal-media/th-audio/Th1_721.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [17] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "726",
+  "title": "Saved by Grace",
+  "tune": "[SOME DAY THE SILVER CORD WILL BREAK]",
+  "old": "/hymnal-media/th-audio/Th1_726.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "732",
+  "title": "I Asked the Lord That I Might Grow",
+  "tune": "EARNESTNESS",
+  "old": "/hymnal-media/th-audio/Th1_732.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [24] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "734",
+  "title": "Jehovah, my God, on Thy help",
+  "tune": null,
+  "old": "/hymnal-media/th-audio/Th1_734.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [14] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "741",
+  "title": "Teach me the measure of my days",
+  "tune": null,
+  "old": "/hymnal-media/th-audio/Th1_741.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "748",
+  "title": "O God, be merciful to me",
+  "tune": null,
+  "old": "/hymnal-media/tph-audio/tph_OTTAWA.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [10] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "758",
+  "title": "Now to God Our King",
+  "tune": "TRUMPET",
+  "old": "/hymnal-media/th-audio/Th1_758.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [25] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "760",
+  "title": "Lord, Thou hast greatly blessed",
+  "tune": null,
+  "old": "/hymnal-media/th-audio/Th1_760.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [22] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "761",
+  "title": "Lord, the God of my salvation",
+  "tune": null,
+  "old": "/hymnal-media/th-audio/Th1_761.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [23] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "762",
+  "title": "Of mercy and of justice",
+  "tune": null,
+  "old": "/hymnal-media/th-audio/Th1_762.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [19] of 26); no verified recording of this tune available"
+ },
+ {
+  "book": "trinity_hymnal_baptist",
+  "number": "763",
+  "title": "Unto the Lord lift thankful voices",
+  "tune": null,
+  "old": "/hymnal-media/th-audio/Th1_763.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_psalter_hymnal",
+  "number": "25A",
+  "title": "LORD, to You My Soul Is Lifted",
+  "tune": "GENEVAN 25",
+  "old": "/hymnal-media/tph-audio/tph_GENEVAN_25.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_psalter_hymnal",
+  "number": "42B",
+  "title": "As Pants the Deer for Flowing Streams",
+  "tune": "O WALY WALY",
+  "old": "/hymnal-media/tph-audio/tph_O_WALY_WALY.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_psalter_hymnal",
+  "number": "101B",
+  "title": "LORD, I Will Worship You",
+  "tune": "GENEVAN 101",
+  "old": "/hymnal-media/tph-audio/tph_GENEVAN_101.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_psalter_hymnal",
+  "number": "105A",
+  "title": "O Thank the LORD, Declare His Name",
+  "tune": "BUCKLEBURY",
+  "old": "/hymnal-media/tph-audio/tph_BUCKLEBURY.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_psalter_hymnal",
+  "number": "118A",
+  "title": "O Thank the LORD for All His Goodness",
+  "tune": "GENEVAN 66 (RENDEZ À DIEU)",
+  "old": "/hymnal-media/tph-audio/tph_GENEVAN_66_RENDEZ_A_DIEU.mp3",
+  "new": null,
+  "why": "could not be verified (page match inconclusive, no matching recording elsewhere, instrumental); removed pending listening check"
+ },
+ {
+  "book": "trinity_psalter_hymnal",
+  "number": "574",
+  "title": "Amen, amen*",
+  "tune": "AMEN",
+  "old": "/hymnal-media/tph-audio/tph___UNNAMED_1.mp3",
+  "new": null,
+  "why": "recording does not match the printed tune (page ranks [16] of 26); no verified recording of this tune available"
+ }
+]
