@@ -1,0 +1,1286 @@
+{
+ "date": "2026-12-17",
+ "method": "ffmpeg decode check; exact-duplicate audio hashing; ID3 titles; chroma-CENS melody comparison vs other books' recordings of the same tune",
+ "changes": [
+  [
+   "trinity_hymnal_1961",
+   "117",
+   "Shepherd of tender youth",
+   "/hymnal-media/th-audio/Th1_117.mp3",
+   "/hymnal-media/th-audio/Th1_371.mp3",
+   "Th1_117 is Baptist #117 (ID3 title \"Glory to God on High!\", not BRAUN); BRAUN = Th1_249/Th1_371 (match 0.008)"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "119",
+   "O Lord, How Shall I Meet Thee",
+   "/hymnal-media/th-mp3/Th2_650.mp3",
+   "/hymnal-media/th-audio/Th1_119.mp3",
+   "Baptist entry pointed at another hymn's recording; replaced with a recording of its own tune (melody-verified) or removed when none exists"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "272",
+   "Behold! the mountain of the Lord",
+   "/hymnal-media/th-audio/Th1_273.mp3",
+   "/hymnal-media/th-audio/Th1_272.mp3",
+   "Baptist entry pointed at another hymn's recording; replaced with a recording of its own tune (melody-verified) or removed when none exists"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "281",
+   "For All the Saints",
+   "/hymnal-media/th-audio/Th1_281.mp3",
+   "/hymnal-media/th-mp3/Th2_358.mp3",
+   "Baptist entry pointed at another hymn's recording; replaced with a recording of its own tune (melody-verified) or removed when none exists"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "355",
+   "Lord, in Humble, Sweet Submission",
+   "/hymnal-media/th-audio/Th1_355.mp3",
+   null,
+   "Baptist entry pointed at another hymn's recording; replaced with a recording of its own tune (melody-verified) or removed when none exists"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "371",
+   "Christ for the World We Sing",
+   "/hymnal-media/th-audio/Th1_117.mp3",
+   "/hymnal-media/th-audio/Th1_371.mp3",
+   "Baptist entry pointed at another hymn's recording; replaced with a recording of its own tune (melody-verified) or removed when none exists"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "774",
+   "When Morning Lights the Eastern Skies",
+   "/hymnal-media/th-mp3/Th2_328.mp3",
+   null,
+   "Baptist entry pointed at another hymn's recording; replaced with a recording of its own tune (melody-verified) or removed when none exists"
+  ],
+  [
+   "cantus_christi",
+   "4",
+   "Psalm 3",
+   "/hymnal-media/cc-audio/cc_4.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "20",
+   "Psalm 11",
+   "/hymnal-media/cc-audio/cc_20.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "22",
+   "Psalm 12",
+   "/hymnal-media/cc-audio/cc_22.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "28",
+   "Psalm 14",
+   "/hymnal-media/cc-audio/cc_28.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "50",
+   "Psalm 113",
+   "/hymnal-media/cc-audio/cc_50.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "84",
+   "Psalm 43",
+   "/hymnal-media/cc-audio/cc_84.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "85a",
+   "Beatitudes",
+   "/hymnal-media/cc-audio/cc_85a.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "85b",
+   "Judge Me, O God, and Plead My Cause",
+   "/hymnal-media/cc-audio/cc_85b.mp3",
+   "/hymnal-media/bpw-audio/bpw_106D.1.mp3",
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "93",
+   "All Peoples, Clap Your Hands for Joy",
+   "/hymnal-media/cc-audio/cc_93.mp3",
+   "/hymnal-media/tph-audio/tph_PETERSHAM.mp3",
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "99",
+   "Why Boast in Evil, Mighty Man?",
+   "/hymnal-media/cc-audio/cc_99.mp3",
+   null,
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "100",
+   "Psalm 53",
+   "/hymnal-media/cc-audio/cc_100.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "116a",
+   "Psalm 61",
+   "/hymnal-media/cc-audio/cc_116a.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "116b",
+   "Psalm 82",
+   "/hymnal-media/cc-audio/cc_116b.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "206-207",
+   "Father, We Thank Thee Who Hast Planted",
+   "/hymnal-media/cc-audio/cc_206_207.mp3",
+   "/hymnal-media/th-mp3/Th2_613.mp3",
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "208",
+   "Praise to the Lord! I will Extol Him",
+   "/hymnal-media/cc-audio/cc_208.mp3",
+   "/hymnal-media/th-mp3/Th2_341.mp3",
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "211b",
+   "Psalm 112",
+   "/hymnal-media/cc-audio/cc_211b.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "227",
+   "O Come, O Come, Emmanuel",
+   "/hymnal-media/cc-audio/cc_227.mp3",
+   "/hymnal-media/tph-audio/tph_VENI_EMMANUEL.mp3",
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "232-233",
+   "From Heaven Above to Earth I Come",
+   "/hymnal-media/cc-audio/cc_232-233.mp3",
+   "/hymnal-media/th-audio/Th1_166.mp3",
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "241a",
+   "Let All Mortal Flesh Keep Silence",
+   "/hymnal-media/cc-audio/cc_241a.mp3",
+   "/hymnal-media/th-mp3/Th2_193.mp3",
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "246-247",
+   "Of the Father's Love Begotten",
+   "/hymnal-media/cc-audio/cc_246_247.mp3",
+   "/hymnal-media/tph-audio/tph_DIVINUM_MYSTERIUM.mp3",
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "276",
+   "Psalm 137",
+   "/hymnal-media/cc-audio/cc_276.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "291",
+   "All Glory Be to God on High",
+   "/hymnal-media/cc-audio/cc_291.mp3",
+   "/hymnal-media/tph-audio/tph_ALLEIN_GOTT_IN_DER_HOH.mp3",
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "306b",
+   "How Bright These Glorious Spirits Shine!",
+   "/hymnal-media/cc-audio/cc_306b.mp3",
+   "/hymnal-media/tph-audio/tph_PETERSHAM.mp3",
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "316",
+   "O God of Bethel! by Whose Hand",
+   "/hymnal-media/cc-audio/cc_316.mp3",
+   "/hymnal-media/tph-audio/tph_SALZBURG_Hintze.mp3",
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "375",
+   "The Law of God is Good and Wise",
+   "/hymnal-media/cc-audio/cc_375.mp3",
+   "/hymnal-media/th-audio/Th1_091.mp3",
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "396-397",
+   "Gloria in Excelsis",
+   "/hymnal-media/cc-audio/cc_396-397.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "416-419",
+   "Magnificat",
+   "/hymnal-media/cc-audio/cc_416-419.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "491",
+   "Only-Begotten, Word of God Eternal",
+   "/hymnal-media/cc-audio/cc_491.mp3",
+   "/hymnal-media/th-audio/Th1_179.mp3",
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "635",
+   "Now Let the Vault of Heaven Resound",
+   "/hymnal-media/cc-audio/cc_635.mp3",
+   "/hymnal-media/tph-audio/tph_LASST_UNS_ERFREUEN.mp3",
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "722",
+   "Sanctus",
+   "/hymnal-media/cc-audio/cc_722.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S1",
+   "A Boy is Born",
+   "/hymnal-media/cc-audio/cc_S1.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S3",
+   "As Water Falls",
+   "/hymnal-media/cc-audio/cc_S3.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S4",
+   "Credo in Unum Deum",
+   "/hymnal-media/cc-audio/cc_S4.bin",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S7",
+   "From All Thy Saints in Warfare",
+   "/hymnal-media/cc-audio/cc_S7.mp3",
+   null,
+   "hymnary title-search fill-in was a different tune from the one printed in CC (tag / identical-file / melody evidence); replaced with a verified recording of the printed tune from another of our books, or removed"
+  ],
+  [
+   "cantus_christi",
+   "S13",
+   "Open to Me the Gates of Righteousness (Psalm 118:19-20)",
+   "/hymnal-media/cc-audio/cc_S13.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S14",
+   "Psalm 1",
+   "/hymnal-media/cc-audio/cc_S14.webm",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S34",
+   "Psalm 120",
+   "/hymnal-media/cc-audio/cc_S34.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S35",
+   "Psalm 121",
+   "/hymnal-media/cc-audio/cc_S35.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S36",
+   "Psalm 122",
+   "/hymnal-media/cc-audio/cc_S36.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S37",
+   "Psalm 123",
+   "/hymnal-media/cc-audio/cc_S37.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S38",
+   "Psalm 124",
+   "/hymnal-media/cc-audio/cc_S38.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S39",
+   "Psalm 125",
+   "/hymnal-media/cc-audio/cc_S39.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S40",
+   "Psalm 126",
+   "/hymnal-media/cc-audio/cc_S40.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S42",
+   "Psalm 128",
+   "/hymnal-media/cc-audio/cc_S42.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S16",
+   "Psalm 13",
+   "/hymnal-media/cc-audio/cc_S16.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S44",
+   "Psalm 130",
+   "/hymnal-media/cc-audio/cc_S44.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S46",
+   "Psalm 132",
+   "/hymnal-media/cc-audio/cc_S46.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S50",
+   "Psalm 149",
+   "/hymnal-media/cc-audio/cc_S50.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S51",
+   "Psalm 150",
+   "/hymnal-media/cc-audio/cc_S51.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S19",
+   "Psalm 23",
+   "/hymnal-media/cc-audio/cc_S19.webm",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S21",
+   "Psalm 29",
+   "/hymnal-media/cc-audio/cc_S21.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S22",
+   "Psalm 46",
+   "/hymnal-media/cc-audio/cc_S22.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S23",
+   "Psalm 47",
+   "/hymnal-media/cc-audio/cc_S23.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S24",
+   "Psalm 54",
+   "/hymnal-media/cc-audio/ext-S24-Psalm-54.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S15",
+   "Psalm 6",
+   "/hymnal-media/cc-audio/cc_S15.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S26",
+   "Psalm 67",
+   "/hymnal-media/cc-audio/cc_S26.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S27",
+   "Psalm 70",
+   "/hymnal-media/cc-audio/cc_S27.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S28",
+   "Psalm 87",
+   "/hymnal-media/cc-audio/cc_S28.m4a",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S53",
+   "The Angels Asked",
+   "/hymnal-media/cc-audio/cc_S53.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S57",
+   "The Fruit of the Spirit (Galatians 5:22–23)",
+   "/hymnal-media/cc-audio/cc_S57.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "Handoutb",
+   "The Lord, The Only God, Is Great",
+   "/hymnal-media/cc-audio/cc_Handoutb.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S59",
+   "The Song of Deborah (Judges 5:2–31)",
+   "/hymnal-media/cc-audio/cc_S59.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S61",
+   "The Ten Commandments",
+   "/hymnal-media/cc-audio/cc_S61.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "cantus_christi",
+   "S62",
+   "To the Word",
+   "/hymnal-media/cc-audio/cc_S62.mp3",
+   null,
+   "CC's own setting; the hymnary fill-in cannot be a recording of it"
+  ],
+  [
+   "hymns_of_grace",
+   "10",
+   "Psalm 84:1-12",
+   "/hymnal-media/hog-audio/hog_10.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "10",
+   "Psalm 84:1-12",
+   "/hymnal-media/hog-sheet/hog_10.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "12",
+   "Psalm 8:1-9",
+   "/hymnal-media/hog-audio/hog_12.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "12",
+   "Psalm 8:1-9",
+   "/hymnal-media/hog-sheet/hog_12.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "13",
+   "Hebrews 1:1-14, 2:1-4",
+   "/hymnal-media/hog-audio/hog_13.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "13",
+   "Hebrews 1:1-14, 2:1-4",
+   "/hymnal-media/hog-sheet/hog_13.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "15",
+   "Psalm 19:1-14",
+   "/hymnal-media/hog-audio/hog_15.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "15",
+   "Psalm 19:1-14",
+   "/hymnal-media/hog-sheet/hog_15.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "16",
+   "Psalm 63:1-8",
+   "/hymnal-media/hog-audio/hog_16.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "16",
+   "Psalm 63:1-8",
+   "/hymnal-media/hog-sheet/hog_16.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "20",
+   "Psalm 24:1-10",
+   "/hymnal-media/hog-audio/hog_20.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "20",
+   "Psalm 24:1-10",
+   "/hymnal-media/hog-sheet/hog_20.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "22",
+   "Deuteronomy 6:1-9",
+   "/hymnal-media/hog-audio/hog_22.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "22",
+   "Deuteronomy 6:1-9",
+   "/hymnal-media/hog-sheet/hog_22.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "27",
+   "Joshua 1:1-9",
+   "/hymnal-media/hog-audio/hog_27.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "27",
+   "Joshua 1:1-9",
+   "/hymnal-media/hog-sheet/hog_27.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "28",
+   "Psalm 86:1-13",
+   "/hymnal-media/hog-audio/hog_28.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "29",
+   "Creation Sings",
+   "/hymnal-media/hog-sheet/hog_29.pdf",
+   null,
+   "sheet was a different song (lyrics on sheet do not match)"
+  ],
+  [
+   "hymns_of_grace",
+   "30",
+   "Psalm 25:1-14",
+   "/hymnal-media/hog-audio/hog_30.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "30",
+   "Psalm 25:1-14",
+   "/hymnal-media/hog-sheet/hog_30.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "34",
+   "Psalm 103:1-22",
+   "/hymnal-media/hog-audio/hog_34.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "34",
+   "Psalm 103:1-22",
+   "/hymnal-media/hog-sheet/hog_34.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "38",
+   "Psalm 121:1-8",
+   "/hymnal-media/hog-audio/hog_38.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "41",
+   "Psalm 96:1-13",
+   "/hymnal-media/hog-audio/hog_41.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "41",
+   "Psalm 96:1-13",
+   "/hymnal-media/hog-sheet/hog_41.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "43",
+   "Psalm 42:1-11",
+   "/hymnal-media/hog-audio/hog_43.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "43",
+   "Psalm 42:1-11",
+   "/hymnal-media/hog-sheet/hog_43.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "44",
+   "Come Praise and Glorify",
+   "/hymnal-media/hog-sheet/hog_44.pdf",
+   null,
+   "sheet was a different song (lyrics on sheet do not match)"
+  ],
+  [
+   "hymns_of_grace",
+   "45",
+   "1 Chronicles 29:10-20",
+   "/hymnal-media/hog-audio/hog_45.mid",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "45",
+   "1 Chronicles 29:10-20",
+   "/hymnal-media/hog-sheet/hog_45.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "46",
+   "Ephesians 2:1-22",
+   "/hymnal-media/hog-audio/hog_46.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "49",
+   "Romans 8:31-39",
+   "/hymnal-media/hog-audio/hog_49.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "56",
+   "Ephesians 1:1-14",
+   "/hymnal-media/hog-audio/hog_56.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "56",
+   "Ephesians 1:1-14",
+   "/hymnal-media/hog-sheet/hog_56.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "62",
+   "Psalm 34:1-22",
+   "/hymnal-media/hog-audio/hog_62.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "63",
+   "I Asked the Lord That I Might Grow",
+   "/hymnal-media/hog-sheet/hog_63.pdf",
+   null,
+   "sheet was a different song (lyrics on sheet do not match)"
+  ],
+  [
+   "hymns_of_grace",
+   "65",
+   "Luke 12:22-34",
+   "/hymnal-media/hog-audio/hog_65.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "70",
+   "Psalm 91:1-16",
+   "/hymnal-media/hog-audio/hog_70.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "70",
+   "Psalm 91:1-16",
+   "/hymnal-media/hog-sheet/hog_70.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "72",
+   "Psalm 23:1-6",
+   "/hymnal-media/hog-audio/hog_72.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "72",
+   "Psalm 23:1-6",
+   "/hymnal-media/hog-sheet/hog_72.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "74",
+   "2 Corinthians 1:1-11",
+   "/hymnal-media/hog-audio/hog_74.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "74",
+   "2 Corinthians 1:1-11",
+   "/hymnal-media/hog-sheet/hog_74.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "82",
+   "John 15:1-17",
+   "/hymnal-media/hog-audio/hog_82.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "90",
+   "Psalm 32:1-7",
+   "/hymnal-media/hog-audio/hog_90.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "93",
+   "Psalm 40:1-17",
+   "/hymnal-media/hog-audio/hog_93.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "93",
+   "Psalm 40:1-17",
+   "/hymnal-media/hog-sheet/hog_93.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "95",
+   "1 Corinthians 1:18-31",
+   "/hymnal-media/hog-audio/hog_95.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "97",
+   "We Will Glorify",
+   "/hymnal-media/hog-sheet/hog_97.pdf",
+   null,
+   "sheet was a different song (lyrics on sheet do not match)"
+  ],
+  [
+   "hymns_of_grace",
+   "99",
+   "John 3:9-21",
+   "/hymnal-media/hog-audio/hog_99.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "99",
+   "John 3:9-21",
+   "/hymnal-media/hog-sheet/hog_99.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "114",
+   "1 Peter 1:3-9",
+   "/hymnal-media/hog-audio/hog_114.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "132",
+   "1 Peter 2:18-25",
+   "/hymnal-media/hog-audio/hog_132.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "137",
+   "Romans 5:1-11",
+   "/hymnal-media/hog-audio/hog_137.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "142",
+   "1 John 4:7-21",
+   "/hymnal-media/hog-audio/hog_142.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "145",
+   "1 Corinthians 15:12-28",
+   "/hymnal-media/hog-audio/hog_145.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "156",
+   "His Forever",
+   "/hymnal-media/hog-sheet/hog_156.pdf",
+   null,
+   "sheet was a different song (lyrics on sheet do not match)"
+  ],
+  [
+   "hymns_of_grace",
+   "158",
+   "Ephesians 3:14-21",
+   "/hymnal-media/hog-audio/hog_158.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "169",
+   "Psalm 27:1-14",
+   "/hymnal-media/hog-audio/hog_169.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "178",
+   "Ephesians 1:15-23",
+   "/hymnal-media/hog-audio/hog_178.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "182",
+   "Isaiah 53:1-12",
+   "/hymnal-media/hog-audio/hog_182.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "198",
+   "Across the Lands",
+   "/hymnal-media/hog-sheet/hog_198.pdf",
+   null,
+   "sheet was a different song (lyrics on sheet do not match)"
+  ],
+  [
+   "hymns_of_grace",
+   "199",
+   "John 1:1-18",
+   "/hymnal-media/hog-audio/hog_199.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "199",
+   "John 1:1-18",
+   "/hymnal-media/hog-sheet/hog_199.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "211",
+   "Romans 10:1-17",
+   "/hymnal-media/hog-sheet/hog_211.pdf",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "211",
+   "Romans 10:1-17",
+   "/hymnal-media/hog-sheet/hog_211.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "233",
+   "Matthew 1:18-25, 2:1-2",
+   "/hymnal-media/hog-audio/hog_233.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "243",
+   "Isaiah 9:6-7",
+   "/hymnal-media/hog-audio/hog_243.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "243",
+   "Isaiah 9:6-7",
+   "/hymnal-media/hog-sheet/hog_243.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "244",
+   "Isaiah 40:1-11",
+   "/hymnal-media/hog-audio/hog_244.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "244",
+   "Isaiah 40:1-11",
+   "/hymnal-media/hog-sheet/hog_244.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "248",
+   "Micah 5:2-5a",
+   "/hymnal-media/hog-audio/hog_248.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "258",
+   "1 Corinthians 13:1-13",
+   "/hymnal-media/hog-audio/hog_258.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "258",
+   "1 Corinthians 13:1-13",
+   "/hymnal-media/hog-sheet/hog_258.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "262",
+   "Revelation 22:1-5",
+   "/hymnal-media/hog-audio/hog_262.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "270",
+   "Mark 15:16-39",
+   "/hymnal-media/hog-audio/hog_270.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "280",
+   "O Mighty Cross",
+   "/hymnal-media/hog-sheet/hog_280.pdf",
+   null,
+   "sheet was a different song (lyrics on sheet do not match)"
+  ],
+  [
+   "hymns_of_grace",
+   "287",
+   "Hallelujah for the Cross",
+   "/hymnal-media/hog-sheet/hog_287.pdf",
+   null,
+   "sheet was a different song (lyrics on sheet do not match)"
+  ],
+  [
+   "hymns_of_grace",
+   "295",
+   "Acts 4:5-12",
+   "/hymnal-media/hog-audio/hog_295.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "297",
+   "John 19:16-30",
+   "/hymnal-media/hog-audio/hog_297.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "297",
+   "John 19:16-30",
+   "/hymnal-media/hog-sheet/hog_297.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "306",
+   "John 20:1-23",
+   "/hymnal-media/hog-audio/hog_306.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "306",
+   "John 20:1-23",
+   "/hymnal-media/hog-sheet/hog_306.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "311",
+   "2 Timothy 2:1-13",
+   "/hymnal-media/hog-audio/hog_311.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "313",
+   "Hail the Day That Christ Arose",
+   "/hymnal-media/hog-sheet/hog_313.pdf",
+   null,
+   "sheet was a different song (lyrics on sheet do not match)"
+  ],
+  [
+   "hymns_of_grace",
+   "314",
+   "Romans 8:1-17",
+   "/hymnal-media/hog-audio/hog_314.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "314",
+   "Romans 8:1-17",
+   "/hymnal-media/hog-sheet/hog_314.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "320",
+   "Galatians 5:16-25",
+   "/hymnal-media/hog-audio/hog_320.mp3",
+   null,
+   "Scripture reading: audioUrl was an unrelated tune (readings are text only in the book)"
+  ],
+  [
+   "hymns_of_grace",
+   "320",
+   "Galatians 5:16-25",
+   "/hymnal-media/hog-sheet/hog_320.pdf",
+   null,
+   "Scripture reading: sheetMusicUrl was an unrelated tune (readings are text only in the book)"
+  ]
+ ]
+}
