@@ -1,0 +1,560 @@
+[
+ {
+  "book": "sacred_harp_1991",
+  "number": "29b",
+  "title": "Death, 'tis a melancholy day",
+  "tune": "TRIBULATION",
+  "old": "/hymnal-media/sh-audio/29b.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 40)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "37b",
+  "title": "Young people all, attention give",
+  "tune": "LIVERPOOL",
+  "old": "/hymnal-media/sh-audio/37b.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "43",
+  "title": "When I can read my title clear",
+  "tune": "PRIMROSE HILL",
+  "old": "/hymnal-media/sh-audio/43.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 330)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "56b",
+  "title": "Mercy, O Thou Son of David",
+  "tune": "VILLULIA",
+  "old": "/hymnal-media/sh-audio/56b.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "57",
+  "title": "Am I a soldier of the cross",
+  "tune": "CHRISTIAN SOLDIER",
+  "old": "/hymnal-media/sh-audio/57.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "68a",
+  "title": "He dies, the Friend of sinners dies!",
+  "tune": "SALEM",
+  "old": "/hymnal-media/sh-audio/68a.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 302)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "78",
+  "title": "See what a living stone",
+  "tune": "STAFFORD",
+  "old": "/hymnal-media/sh-audio/78.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "103",
+  "title": "And let this feeble body fail",
+  "tune": "ANIMATION",
+  "old": "/hymnal-media/sh-audio/103.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "120",
+  "title": "The Lord Jehovah reigns",
+  "tune": "CHAMBERS",
+  "old": "/hymnal-media/sh-audio/120.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "132",
+  "title": "He dies! the friend of sinners dies!",
+  "tune": "SINNER'S FRIEND",
+  "old": "/hymnal-media/sh-audio/132.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 207)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "136",
+  "title": "While beauty and youth are in their full prime",
+  "tune": "MORALITY",
+  "old": "/hymnal-media/sh-audio/136.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "147b",
+  "title": "My soul, be on thy guard",
+  "tune": "LABAN",
+  "old": "/hymnal-media/sh-audio/147b.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 38)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "160a",
+  "title": "No more shall the sound of the war-whoop be heard",
+  "tune": "WAR DEPARTMENT",
+  "old": "/hymnal-media/sh-audio/160a.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "163a",
+  "title": "He dies, the friend of sinners dies",
+  "tune": "MORNING",
+  "old": "/hymnal-media/sh-audio/163a.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 35)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "164",
+  "title": "A poor wayfaring man of grief",
+  "tune": "DUANE STREET",
+  "old": "/hymnal-media/sh-audio/164.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "167",
+  "title": "Pray, brethren, pray, the prayer of faith availeth",
+  "tune": "PRAY, BRETHREN, PRAY",
+  "old": "/hymnal-media/sh-audio/167.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "172",
+  "title": "Wake, all ye soaring throngs, and sing",
+  "tune": "HARMONY",
+  "old": "/hymnal-media/sh-audio/172.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 140)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "181",
+  "title": "Death, like an overflowing stream",
+  "tune": "EXIT",
+  "old": "/hymnal-media/sh-audio/181.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 62)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "183",
+  "title": "Lord, what a thoughtless wretch was I",
+  "tune": "GREENWICH",
+  "old": "/hymnal-media/sh-audio/183.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 44)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "208",
+  "title": "Farewell, my loving friends, farewell",
+  "tune": "TRAVELING ON",
+  "old": "/hymnal-media/sh-audio/208.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "217",
+  "title": "Great God, attend, while Zion sings",
+  "tune": "BALLSTOWN",
+  "old": "/hymnal-media/sh-audio/217.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "222",
+  "title": "Thy works of glory, mighty Lord",
+  "tune": "OCEAN",
+  "old": "/hymnal-media/sh-audio/222.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 37)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "223",
+  "title": "Hither, ye faithful, haste with songs of triumph",
+  "tune": "PORTUGUESE HYMN",
+  "old": "/hymnal-media/sh-audio/223.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "224",
+  "title": "When thro' the torn sail the wild tempest is streaming",
+  "tune": "SAVE, LORD, OR WE PERISH",
+  "old": "/hymnal-media/sh-audio/224.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 183)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "229",
+  "title": "What poor, despised company",
+  "tune": "IRWINTON",
+  "old": "/hymnal-media/sh-audio/229.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 142)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "250",
+  "title": "I beheld, and lo, a great multitude",
+  "tune": "HEAVENLY VISION",
+  "old": "/hymnal-media/sh-audio/250.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 234)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "263",
+  "title": "Why, O sinner, me profaning",
+  "tune": "DODDRIDGE",
+  "old": "/hymnal-media/sh-audio/263.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 46)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "273",
+  "title": "If angels sung a Savior's birth",
+  "tune": "MILFORD",
+  "old": "/hymnal-media/sh-audio/273.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "274b",
+  "title": "He comes! He comes! the Judge severe",
+  "tune": "ROLL JORDAN",
+  "old": "/hymnal-media/sh-audio/274b.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 286)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "275b",
+  "title": "Why should we start and fear to die?",
+  "tune": "ROLL ON",
+  "old": "/hymnal-media/sh-audio/275b.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "293",
+  "title": "When I can read my title clear",
+  "tune": "AKERS",
+  "old": "/hymnal-media/sh-audio/293.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "300",
+  "title": "My thoughts that often mount the skies",
+  "tune": "CALVARY",
+  "old": "/hymnal-media/sh-audio/300.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "303",
+  "title": "There is a land of pure delight",
+  "tune": "HEAVENLY LAND",
+  "old": "/hymnal-media/sh-audio/303.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "304",
+  "title": "With songs and honors sounding loud",
+  "tune": "MORGAN",
+  "old": "/hymnal-media/sh-audio/304.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "327",
+  "title": "Hark! the Redeemer from on high",
+  "tune": "INVITATION",
+  "old": "/hymnal-media/sh-audio/327.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 50)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "352",
+  "title": "The voice of my beloved sounds",
+  "tune": "SWANTON",
+  "old": "/hymnal-media/sh-audio/352.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "355",
+  "title": "My friends, come listen awhile",
+  "tune": "ANTHEM ON THE SAVIOR",
+  "old": "/hymnal-media/sh-audio/355.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 12)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "359",
+  "title": "Farewell, Mother, tears are streaming",
+  "tune": "THE BRIDE'S FAREWELL",
+  "old": "/hymnal-media/sh-audio/359.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 74)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "360",
+  "title": "Hosanna to Jesus, my soul's fill'd with praises",
+  "tune": "THE ROYAL BAND",
+  "old": "/hymnal-media/sh-audio/360.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 150)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "365",
+  "title": "'Tis finished, 'tis finished",
+  "tune": "SOUTHWELL",
+  "old": "/hymnal-media/sh-audio/365.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 279)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "371",
+  "title": "Come, Holy Spirit, heav'nly Dove",
+  "tune": "HEAVENLY DOVE",
+  "old": "/hymnal-media/sh-audio/371.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "385a",
+  "title": "Fight on, my soul, till death",
+  "tune": "FIGHT ON",
+  "old": "/hymnal-media/sh-audio/385a.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 36)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "397",
+  "title": "There is a fountain filled with blood",
+  "tune": "THE FOUNTAIN",
+  "old": "/hymnal-media/sh-audio/397.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 33)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "419",
+  "title": "Death, 'tis a melancholy day",
+  "tune": "MELANCHOLY DAY",
+  "old": "/hymnal-media/sh-audio/419.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 51)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "422",
+  "title": "Oh, for a heart to praise my God",
+  "tune": "BURDETTE",
+  "old": "/hymnal-media/sh-audio/422.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "426a",
+  "title": "My Christian friends, to whom I speak",
+  "tune": "KELLEY",
+  "old": "/hymnal-media/sh-audio/426a.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 231)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "433",
+  "title": "O the transporting, rapturous scene",
+  "tune": "MCKAY",
+  "old": "/hymnal-media/sh-audio/433.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "434",
+  "title": "Great God, let all my tuneful pow'rs",
+  "tune": "FILLMORE",
+  "old": "/hymnal-media/sh-audio/434.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "437",
+  "title": "My Shepherd will supply my need",
+  "tune": "SIDNEY",
+  "old": "/hymnal-media/sh-audio/437.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "444",
+  "title": "Oh, if my Lord would come and meet",
+  "tune": "ALL SAINTS NEW",
+  "old": "/hymnal-media/sh-audio/444.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "455",
+  "title": "I want a sober mind",
+  "tune": "SOAR AWAY",
+  "old": "/hymnal-media/sh-audio/455.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "465",
+  "title": "I have my troubles here below",
+  "tune": "WHERE THERE'S NO TROUBLE AND SORROW",
+  "old": "/hymnal-media/sh-audio/465.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "506",
+  "title": "When Noah with his favored few",
+  "tune": "THE ARK",
+  "old": "/hymnal-media/sh-audio/506.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "507",
+  "title": "And seeing the multitudes, He went",
+  "tune": "SERMON ON THE MOUNT",
+  "old": "/hymnal-media/sh-audio/507.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 119)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "513",
+  "title": "Am I a soldier of the cross",
+  "tune": "JOYFUL",
+  "old": "/hymnal-media/sh-audio/513.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 265)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "527",
+  "title": "He saw me sinking in distress",
+  "tune": "MY LIFE AND BREATH",
+  "old": "/hymnal-media/sh-audio/527.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 50)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "532",
+  "title": "In the cross of Christ I glory",
+  "tune": "PEACE AND JOY",
+  "old": "/hymnal-media/sh-audio/532.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "541",
+  "title": "Why should our tears in sorrow flow",
+  "tune": "HOME OF THE BLEST",
+  "old": "/hymnal-media/sh-audio/541.mp3",
+  "new": null,
+  "why": "sung words match other hymns better than this one (rank 4)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "542",
+  "title": "My hope is in the Lord",
+  "tune": "I'LL SEEK HIS BLESSINGS",
+  "old": "/hymnal-media/sh-audio/542.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "562",
+  "title": "O may our humble spirits stand",
+  "tune": "INFINITE DELIGHT",
+  "old": "/hymnal-media/sh-audio/562.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "572",
+  "title": "In those days came John the Baptist",
+  "tune": "THE LAMB OF GOD",
+  "old": "/hymnal-media/sh-audio/572.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "573",
+  "title": "Where prophet's word and martyr's blood",
+  "tune": "HARPETH VALLEY",
+  "old": "/hymnal-media/sh-audio/573.mp3",
+  "new": null,
+  "why": "sung words could not be matched to this hymn; removed pending listening check"
+ }
+]
