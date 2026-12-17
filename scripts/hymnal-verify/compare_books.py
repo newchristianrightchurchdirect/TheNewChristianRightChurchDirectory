@@ -9,7 +9,7 @@ usage: python compare_books.py hymnal [hymnal...]   -> cmp_<hymnal>.json + flagg
 import glob, json, os, re, sys, unicodedata
 from wordfreq import zipf_frequency as z
 sys.stdout.reconfigure(encoding='utf-8')
-WEB = 'C:/Users/Dustina/Websites/church-directory/public'
+WEB = '/home/dustin/Websites/church-directory/public'
 L = lambda t: re.sub(r'[^a-z]', '', unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode().lower())
 CREDIT = set('major minor copyright company publishing music words text tune harm arr alt public domain used permission '
              'reserved rights trinity hymnal psalter psalm hymn meter refrain amen chorus unison harmony descant '

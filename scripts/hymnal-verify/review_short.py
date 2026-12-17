@@ -6,8 +6,8 @@ usage (work dir): python review_short.py <book> <img-folder-under-hymnal-media> 
 import glob, json, os, re, sys, textwrap, unicodedata
 sys.stdout.reconfigure(encoding='utf-8')
 from PIL import Image, ImageDraw, ImageFont
-WEB = 'C:/Users/Dustina/Websites/church-directory/public'
-F = ImageFont.truetype('C:/Windows/Fonts/arial.ttf', 16); FB = ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf', 17)
+WEB = '/home/dustin/Websites/church-directory/public'
+F = ImageFont.truetype('/usr/share/fonts/liberation-sans-fonts/LiberationSans-Regular.ttf', 16); FB = ImageFont.truetype('/usr/share/fonts/liberation-sans-fonts/LiberationSans-Bold.ttf', 17)
 W = 1100
 book = sys.argv[1]
 done = set(json.load(open(sys.argv[3], encoding='utf-8'))['final']) if len(sys.argv) > 3 and sys.argv[3] != '-' else set()

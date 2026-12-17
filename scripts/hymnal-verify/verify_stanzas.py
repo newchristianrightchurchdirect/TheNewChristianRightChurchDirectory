@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.stdout.reconfigure(encoding='utf-8')
 from wordfreq import zipf_frequency as z
 from stanzas import candidates, align, _n
-WEB = 'C:/Users/Dustina/Websites/church-directory/public'
+WEB = '/home/dustin/Websites/church-directory/public'
 CREDIT = set('words music tune text arranged arr harmonized harm alt altered copyright public domain used permission '
              'reserved rights psalm psalter hymnal trinity meter refrain amen'.split())
 

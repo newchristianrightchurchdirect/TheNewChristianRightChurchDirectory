@@ -6,9 +6,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.stdout.reconfigure(encoding='utf-8')
 from PIL import Image, ImageDraw, ImageFont
 from stanzas import candidates, _n
-IMG = 'C:/Users/Dustina/Websites/church-directory/public/hymnal-media/th2-sheet/'
-F = ImageFont.truetype('C:/Windows/Fonts/arial.ttf', 17)
-FB = ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf', 18)
+IMG = '/home/dustin/Websites/church-directory/public/hymnal-media/th2-sheet/'
+F = ImageFont.truetype('/usr/share/fonts/liberation-sans-fonts/LiberationSans-Regular.ttf', 17)
+FB = ImageFont.truetype('/usr/share/fonts/liberation-sans-fonts/LiberationSans-Bold.ttf', 18)
 W = 1100
 os.makedirs('review', exist_ok=True)
 R = json.load(open('th_fill2_report.json', encoding='utf-8'))['added']

@@ -1,6 +1,6 @@
 import json,re,sys
 sys.stdout.reconfigure(encoding='utf-8')
-H=json.load(open('C:/Users/Dustina/Websites/church-directory/public/hymnal-data/book_of_psalms_for_worship.json',encoding='utf-8'))['hymns']
+H=json.load(open('/home/dustin/Websites/church-directory/public/hymnal-data/book_of_psalms_for_worship.json',encoding='utf-8'))['hymns']
 def rows_of(o):
     it=sorted(json.load(open(o,encoding='utf-8'))); rows=[];cur=[];y0=None
     for y,x,t in it:

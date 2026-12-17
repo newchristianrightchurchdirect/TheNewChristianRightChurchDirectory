@@ -3,7 +3,7 @@ import json, os, sys, glob
 from PIL import Image
 from rapidocr_onnxruntime import RapidOCR
 book, listfile = sys.argv[1], sys.argv[2]
-WEB = 'C:/Users/Dustina/Websites/church-directory/public'
+WEB = '/home/dustin/Websites/church-directory/public'
 H = {h['number']: h for h in json.load(open(f'{WEB}/hymnal-data/{book}.json', encoding='utf-8'))['hymns']}
 nums = json.load(open(listfile))
 eng = RapidOCR(); os.makedirs(f'ocr2/{book}', exist_ok=True)

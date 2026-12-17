@@ -3,8 +3,8 @@ usage (work dir): python show_hymn.py <book> <out.png> <number> [number ...]
 """
 import glob, json, sys, textwrap
 from PIL import Image, ImageDraw, ImageFont
-WEB = 'C:/Users/Dustina/Websites/church-directory/public'
-F = ImageFont.truetype('C:/Windows/Fonts/arial.ttf', 15); FB = ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf', 16)
+WEB = '/home/dustin/Websites/church-directory/public'
+F = ImageFont.truetype('/usr/share/fonts/liberation-sans-fonts/LiberationSans-Regular.ttf', 15); FB = ImageFont.truetype('/usr/share/fonts/liberation-sans-fonts/LiberationSans-Bold.ttf', 16)
 W = 1100
 book, out, nums = sys.argv[1], sys.argv[2], sys.argv[3:]
 H = {h['number']: h for h in json.load(open(f'{WEB}/hymnal-data/{book}.json', encoding='utf-8'))['hymns']}

@@ -3,7 +3,7 @@ usage (in the work dir): python stanza_count.py <book>  -> count_<book>.json [[n
 """
 import glob, json, os, re, sys
 sys.stdout.reconfigure(encoding='utf-8')
-WEB = 'C:/Users/Dustina/Websites/church-directory/public'
+WEB = '/home/dustin/Websites/church-directory/public'
 
 
 def page_max(book, h):

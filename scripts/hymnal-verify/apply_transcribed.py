@@ -35,9 +35,9 @@ def main():
         if isinstance(entry, str):
             skipped += 1; continue
         if isinstance(entry, dict):
-            h['verses'] = [{'isChorus': False, 'text': t} for t in entry['all']]
+            h['verses'] = [{'isChorus': t.startswith('[C]'), 'text': t.removeprefix('[C]')} for t in entry['all']]
             h['notes'] = (h.get('notes') + ' ' if h.get('notes') else '') + \
-                f"Text replaced 2026-12-12 with the page's own ({entry['why']})."
+                f"Text replaced 2026-12 with the page's own ({entry['why']})."
             renumber(h['verses']); replaced += 1; continue
         for k, text in entry:
             tw = W(text)

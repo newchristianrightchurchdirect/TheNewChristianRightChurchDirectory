@@ -2,8 +2,8 @@
 import json, os, sys, textwrap
 sys.stdout.reconfigure(encoding='utf-8')
 from PIL import Image, ImageDraw, ImageFont
-IMG = 'C:/Users/Dustina/Websites/church-directory/public/hymnal-media/th2-sheet/'
-F = ImageFont.truetype('C:/Windows/Fonts/arial.ttf', 17); FB = ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf', 18)
+IMG = '/home/dustin/Websites/church-directory/public/hymnal-media/th2-sheet/'
+F = ImageFont.truetype('/usr/share/fonts/liberation-sans-fonts/LiberationSans-Regular.ttf', 17); FB = ImageFont.truetype('/usr/share/fonts/liberation-sans-fonts/LiberationSans-Bold.ttf', 18)
 W = 1100
 R = json.load(open('th_fill2_report.json', encoding='utf-8'))['added']
 C = json.load(open('review/corrections.json'))

@@ -2,7 +2,7 @@
 import glob, json, os, sys
 from rapidocr_onnxruntime import RapidOCR
 eng = RapidOCR()
-WEB = 'C:/Users/Dustina/Websites/church-directory/public'
+WEB = '/home/dustin/Websites/church-directory/public'
 for f in sys.argv[1:]:
     hs = json.load(open(f'{WEB}/hymnal-data/{f}.json', encoding='utf-8'))['hymns']
     os.makedirs(f'ocr/{f}', exist_ok=True)

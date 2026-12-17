@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.stdout.reconfigure(encoding='utf-8')
 from stanzas import candidates, _n, _close
 from verify_stanzas import imgs, realword
-WEB = 'C:/Users/Dustina/Websites/church-directory/public'
+WEB = '/home/dustin/Websites/church-directory/public'
 P = f'{WEB}/hymnal-data/trinity_hymnal_1990.json'
 T = lambda t: re.sub(r'[^a-z]', '', unicodedata.normalize('NFKD', re.sub(r'\(.*?\)', '', t or '')).encode('ascii', 'ignore').decode().lower())
 
