@@ -1,0 +1,5 @@
+{"why": "1961 printing (and the Baptist edition for hymns it shares with 1961) spells 'Saviour'; checked against page OCR. Baptist 739-772 print 'Savior' and were left alone.",
+ "trinity_hymnal_1961": ["132","196","397a","397b","634","710","721"],
+ "trinity_hymnal_baptist": ["132","196","397","634","710"],
+ "trinity_hymnal_1990": {"159": "Saviour -> Savior (page)"},
+ "cantus_christi": {"556": "Saviour -> Savior (page)"}}
