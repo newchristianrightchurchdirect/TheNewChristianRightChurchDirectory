@@ -1,0 +1,623 @@
+{
+ "why": "hyphen used where the page prints a dash (line end, or spaced ' - ' mid-line); books whose own style is em dash",
+ "changes": [
+  [
+   "trinity_hymnal_1961",
+   "177",
+   "Beneath the cross of Jesus\nI fain would take my stand,-\nThe shadow of a mighty Rock\nWithin a weary land;\nA home within the wilderness,\nA rest upon the way,\nFrom the burning of the noontide heat,\nAnd the burden of the day.",
+   "Beneath the cross of Jesus\nI fain would take my stand,—\nThe shadow of a mighty Rock\nWithin a weary land;\nA home within the wilderness,\nA rest upon the way,\nFrom the burning of the noontide heat,\nAnd the burden of the day."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "177",
+   "Upon the cross of Jesus\nMine eye at times can see\nThe very dying form of One\nWho suffered there for me:\nAnd from my stricken heart with tears\nTwo wonders I confess,-\nThe wonders of redeeming love\nAnd my own worthlessness.",
+   "Upon the cross of Jesus\nMine eye at times can see\nThe very dying form of One\nWho suffered there for me:\nAnd from my stricken heart with tears\nTwo wonders I confess,—\nThe wonders of redeeming love\nAnd my own worthlessness."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "181",
+   "The sinless Son of God must die in sadness;\nThe sinful child of man may live in gladness;\nMan forfeited his life and is acquitted,-\nGod is committed.\nAmen.",
+   "The sinless Son of God must die in sadness;\nThe sinful child of man may live in gladness;\nMan forfeited his life and is acquitted,—\nGod is committed.\nAmen."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "183",
+   "Hark, that cry that peals aloud\nUpward through the whelming cloud!\nThou, the Father's only Son,\nThou, his own Anointed One,\nThou dost ask him - can it be -\n\"Why hast thou forsaken Me?\"",
+   "Hark, that cry that peals aloud\nUpward through the whelming cloud!\nThou, the Father's only Son,\nThou, his own Anointed One,\nThou dost ask him—can it be -\n\"Why hast thou forsaken Me?\""
+  ],
+  [
+   "trinity_hymnal_1961",
+   "194",
+   "Thirty years fulfilled among us-\nPerfect life in low estate-\nBorn for this, and self-surrendered,\nTo his passion dedicate,\nOn the cross the Lamb is lifted,\nFor his people immolate.",
+   "Thirty years fulfilled among us—\nPerfect life in low estate—\nBorn for this, and self-surrendered,\nTo his passion dedicate,\nOn the cross the Lamb is lifted,\nFor his people immolate."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "194",
+   "Unto God be laud and honor:\nTo the Father, to the Son,\nTo the mighty Spirit, glory-\nEver Three and ever One:\nPow'r and glory in the highest\nWhile eternal ages run.\nAmen.",
+   "Unto God be laud and honor:\nTo the Father, to the Son,\nTo the mighty Spirit, glory—\nEver Three and ever One:\nPow'r and glory in the highest\nWhile eternal ages run.\nAmen."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "207",
+   "Here the true Paschal Lamb we see,\nWhom God so freely gave us;\nHe died on the accursed tree-\nSo strong his love! to save us.\nSee, his blood doth mark our door;\nFaith points to it, death passes o'er,\nAnd Satan cannot harm us.\nHallelujah!",
+   "Here the true Paschal Lamb we see,\nWhom God so freely gave us;\nHe died on the accursed tree—\nSo strong his love! to save us.\nSee, his blood doth mark our door;\nFaith points to it, death passes o'er,\nAnd Satan cannot harm us.\nHallelujah!"
+  ],
+  [
+   "trinity_hymnal_1961",
+   "248",
+   "We are sinful - cleanse us, Lord;\nSick and fain -thy strength afford;\nLost - until by thee restored,\nComforter Divine.",
+   "We are sinful—cleanse us, Lord;\nSick and fain -thy strength afford;\nLost—until by thee restored,\nComforter Divine."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "249",
+   "Come, tend'rest Friend and best,\nOur most delightful Guest,\nWith soothing pow'r:\nRest, which thy weary know;\nShade, 'mid the noontide glow;\nPeace, when deep griefs o'erflow-\nCheer us this hour.",
+   "Come, tend'rest Friend and best,\nOur most delightful Guest,\nWith soothing pow'r:\nRest, which thy weary know;\nShade, 'mid the noontide glow;\nPeace, when deep griefs o'erflow—\nCheer us this hour."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "567",
+   "Sing, pray, and keep his ways unswerving,\nSo do thine own part faithfully,\nAnd trust his Word, - though undeserving,\nThou yet shalt find it true for thee;\nGod never yet forsook at need\nThe soul that trusted him indeed.\nAmen.",
+   "Sing, pray, and keep his ways unswerving,\nSo do thine own part faithfully,\nAnd trust his Word,—though undeserving,\nThou yet shalt find it true for thee;\nGod never yet forsook at need\nThe soul that trusted him indeed.\nAmen."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "580",
+   "My sin - O the bliss of this glorious thought! -\nMy sin, not in part, but the whole,\nIs nailed to the cross and I bear it no more;\nPraise the Lord, praise the Lord, oh, my soul! [Refrain]",
+   "My sin—O the bliss of this glorious thought! -\nMy sin, not in part, but the whole,\nIs nailed to the cross and I bear it no more;\nPraise the Lord, praise the Lord, oh, my soul! [Refrain]"
+  ],
+  [
+   "trinity_hymnal_1961",
+   "580",
+   "O Lord, haste the day when the faith shall be sight,\nThe clouds be rolled back as a scroll,\nThe trump shall resound, and the Lord shall descend;\n\"Even so\" - it is well with my soul. [Refrain]\nAmen.",
+   "O Lord, haste the day when the faith shall be sight,\nThe clouds be rolled back as a scroll,\nThe trump shall resound, and the Lord shall descend;\n\"Even so\"—it is well with my soul. [Refrain]\nAmen."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "634",
+   "We praise thee, O God!\nFor the days of our youth,\nFor the bright lamp that shineth-\nThe Word of thy truth.",
+   "We praise thee, O God!\nFor the days of our youth,\nFor the bright lamp that shineth—\nThe Word of thy truth."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "654",
+   "Saviour, teach me, day by day,\nLove's sweet lesson, - to obey;\nSweeter lesson cannot be,\nLoving him who first loved me.",
+   "Saviour, teach me, day by day,\nLove's sweet lesson,—to obey;\nSweeter lesson cannot be,\nLoving him who first loved me."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "670",
+   "Trembling soul, beset by fears,\n\"Thy God reigneth!\"\nLook above and dry thy tears:\n\"Thy God reigneth!\"\nThough thy foes with pow'r assail,\nNaught against thee shall prevail;\nTrust in him - he'll never fail:\n\"Thy God reigneth, Thy God reigneth!\"",
+   "Trembling soul, beset by fears,\n\"Thy God reigneth!\"\nLook above and dry thy tears:\n\"Thy God reigneth!\"\nThough thy foes with pow'r assail,\nNaught against thee shall prevail;\nTrust in him—he'll never fail:\n\"Thy God reigneth, Thy God reigneth!\""
+  ],
+  [
+   "trinity_hymnal_1961",
+   "689",
+   "One day when heaven was filled with his praises,\nOne day when sin was as black as could be,\nJesus came forth to be born of a virgin-\nDwelt amongst men, my example is he!",
+   "One day when heaven was filled with his praises,\nOne day when sin was as black as could be,\nJesus came forth to be born of a virgin—\nDwelt amongst men, my example is he!"
+  ],
+  [
+   "trinity_hymnal_1961",
+   "689",
+   "Living, he loved me; dying, he saved me;\nBuried, he carried my sins far away;\nRising he justified freely, for ever,\nOne day He's coming - O, glorious day!",
+   "Living, he loved me; dying, he saved me;\nBuried, he carried my sins far away;\nRising he justified freely, for ever,\nOne day He's coming—O, glorious day!"
+  ],
+  [
+   "trinity_hymnal_1961",
+   "697",
+   "Jesus is tenderly calling thee home-\nCalling today, calling today;\nWhy from the sunshine of love wilt thou roam\nFarther and farther away?",
+   "Jesus is tenderly calling thee home—\nCalling today, calling today;\nWhy from the sunshine of love wilt thou roam\nFarther and farther away?"
+  ],
+  [
+   "trinity_hymnal_1961",
+   "697",
+   "Jesus is calling the weary to rest-\nCalling today, calling today;\nBring him thy burden and thou shalt be blest;\nHe will not turn thee away. [Refrain]",
+   "Jesus is calling the weary to rest—\nCalling today, calling today;\nBring him thy burden and thou shalt be blest;\nHe will not turn thee away. [Refrain]"
+  ],
+  [
+   "trinity_hymnal_1961",
+   "697",
+   "Jesus is waiting, O come to Him now-\nWaiting today, waiting today;\nCome with thy sins; at his feet lowly bow;\nCome, and no longer delay. [Refrain]",
+   "Jesus is waiting, O come to Him now—\nWaiting today, waiting today;\nCome with thy sins; at his feet lowly bow;\nCome, and no longer delay. [Refrain]"
+  ],
+  [
+   "trinity_hymnal_1961",
+   "698",
+   "Only a sinner saved by grace!\nOnly a sinner saved by grace!\nThis is my story, to God be the glory,-\nI'm only a sinner saved by grace!",
+   "Only a sinner saved by grace!\nOnly a sinner saved by grace!\nThis is my story, to God be the glory,—\nI'm only a sinner saved by grace!"
+  ],
+  [
+   "trinity_hymnal_1961",
+   "698",
+   "Suffer a sinner whose heart overflows,\nLoving his Saviour to tell what he knows,\nOnce more to tell it, would I embrace-\nI'm only a sinner saved by grace! [Refrain]",
+   "Suffer a sinner whose heart overflows,\nLoving his Saviour to tell what he knows,\nOnce more to tell it, would I embrace—\nI'm only a sinner saved by grace! [Refrain]"
+  ],
+  [
+   "trinity_hymnal_1961",
+   "701",
+   "The winds and the waves shall obey thy will\"\n\"Peace, be still!\"\nWhether the wrath of the storm-tossed sea,\nOr demons, or men or whatever it be,\nNo water can swallow the ship where lies\nthe Master of ocean and earth and skies;\nThey all shall sweetly obey thy will -\n\"Peace, be still! Peace, be still!\"\nThey all shall sweetly obey thy will-\n\"Peace, peace, be still!\"",
+   "The winds and the waves shall obey thy will\"\n\"Peace, be still!\"\nWhether the wrath of the storm-tossed sea,\nOr demons, or men or whatever it be,\nNo water can swallow the ship where lies\nthe Master of ocean and earth and skies;\nThey all shall sweetly obey thy will -\n\"Peace, be still! Peace, be still!\"\nThey all shall sweetly obey thy will—\n\"Peace, peace, be still!\""
+  ],
+  [
+   "trinity_hymnal_1961",
+   "711",
+   "I love the Name of him whose heart\nKnows all my griefs and bears a part;\nWho bids all anxious fears depart-\nI love the Name of Jesus! [Refrain]",
+   "I love the Name of him whose heart\nKnows all my griefs and bears a part;\nWho bids all anxious fears depart—\nI love the Name of Jesus! [Refrain]"
+  ],
+  [
+   "trinity_hymnal_1961",
+   "721",
+   "I am redeemed, but not with silver;\nI am bought, but not with gold;\nBought with a price - the blood of Jesus,\nPrecious price of love untold.",
+   "I am redeemed, but not with silver;\nI am bought, but not with gold;\nBought with a price—the blood of Jesus,\nPrecious price of love untold."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "726",
+   "And I shall see him face to face,\nAnd tell the story - Saved by grace;\nAnd I shall see him face to face,\nAnd tell the story - Saved by grace.",
+   "And I shall see him face to face,\nAnd tell the story—Saved by grace;\nAnd I shall see him face to face,\nAnd tell the story—Saved by grace."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "726",
+   "Some day my earthly house will fall,\nI cannot tell how soon 'twill be;\nBut this I know - my All in All\nHas now a place in heav'n for me. [Refrain]",
+   "Some day my earthly house will fall,\nI cannot tell how soon 'twill be;\nBut this I know—my All in All\nHas now a place in heav'n for me. [Refrain]"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "177",
+   "Beneath the cross of Jesus\nI fain would take my stand,-\nThe shadow of a mighty Rock\nWithin a weary land;\nA home within the wilderness,\nA rest upon the way,\nFrom the burning of the noontide heat,\nAnd the burden of the day.",
+   "Beneath the cross of Jesus\nI fain would take my stand,—\nThe shadow of a mighty Rock\nWithin a weary land;\nA home within the wilderness,\nA rest upon the way,\nFrom the burning of the noontide heat,\nAnd the burden of the day."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "177",
+   "Upon the cross of Jesus\nMine eye at times can see\nThe very dying form of One\nWho suffered there for me:\nAnd from my stricken heart with tears\nTwo wonders I confess,-\nThe wonders of redeeming love\nAnd my own worthlessness.",
+   "Upon the cross of Jesus\nMine eye at times can see\nThe very dying form of One\nWho suffered there for me:\nAnd from my stricken heart with tears\nTwo wonders I confess,—\nThe wonders of redeeming love\nAnd my own worthlessness."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "181",
+   "The sinless Son of God must die in sadness;\nThe sinful child of man may live in gladness;\nMan forfeited his life and is acquitted,-\nGod is committed.\nAmen.",
+   "The sinless Son of God must die in sadness;\nThe sinful child of man may live in gladness;\nMan forfeited his life and is acquitted,—\nGod is committed.\nAmen."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "183",
+   "Hark, that cry that peals aloud\nUpward through the whelming cloud!\nThou, the Father's only Son,\nThou, his own Anointed One,\nThou dost ask him - can it be -\n\"Why hast thou forsaken Me?\"",
+   "Hark, that cry that peals aloud\nUpward through the whelming cloud!\nThou, the Father's only Son,\nThou, his own Anointed One,\nThou dost ask him—can it be -\n\"Why hast thou forsaken Me?\""
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "194",
+   "Thirty years fulfilled among us-\nPerfect life in low estate-\nBorn for this, and self-surrendered,\nTo his passion dedicate,\nOn the cross the Lamb is lifted,\nFor his people immolate.",
+   "Thirty years fulfilled among us—\nPerfect life in low estate—\nBorn for this, and self-surrendered,\nTo his passion dedicate,\nOn the cross the Lamb is lifted,\nFor his people immolate."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "194",
+   "Unto God be laud and honor:\nTo the Father, to the Son,\nTo the mighty Spirit, glory-\nEver Three and ever One:\nPow'r and glory in the highest\nWhile eternal ages run.\nAmen.",
+   "Unto God be laud and honor:\nTo the Father, to the Son,\nTo the mighty Spirit, glory—\nEver Three and ever One:\nPow'r and glory in the highest\nWhile eternal ages run.\nAmen."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "207",
+   "Here the true Paschal Lamb we see,\nWhom God so freely gave us;\nHe died on the accursed tree-\nSo strong his love! to save us.\nSee, his blood doth mark our door;\nFaith points to it, death passes o'er,\nAnd Satan cannot harm us.\nHallelujah!",
+   "Here the true Paschal Lamb we see,\nWhom God so freely gave us;\nHe died on the accursed tree—\nSo strong his love! to save us.\nSee, his blood doth mark our door;\nFaith points to it, death passes o'er,\nAnd Satan cannot harm us.\nHallelujah!"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "248",
+   "We are sinful - cleanse us, Lord;\nSick and fain -thy strength afford;\nLost - until by thee restored,\nComforter Divine.",
+   "We are sinful—cleanse us, Lord;\nSick and fain -thy strength afford;\nLost—until by thee restored,\nComforter Divine."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "249",
+   "Come, tend'rest Friend and best,\nOur most delightful Guest,\nWith soothing pow'r:\nRest, which thy weary know;\nShade, 'mid the noontide glow;\nPeace, when deep griefs o'erflow-\nCheer us this hour.",
+   "Come, tend'rest Friend and best,\nOur most delightful Guest,\nWith soothing pow'r:\nRest, which thy weary know;\nShade, 'mid the noontide glow;\nPeace, when deep griefs o'erflow—\nCheer us this hour."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "567",
+   "Sing, pray, and keep his ways unswerving,\nSo do thine own part faithfully,\nAnd trust his Word, - though undeserving,\nThou yet shalt find it true for thee;\nGod never yet forsook at need\nThe soul that trusted him indeed.\nAmen.",
+   "Sing, pray, and keep his ways unswerving,\nSo do thine own part faithfully,\nAnd trust his Word,—though undeserving,\nThou yet shalt find it true for thee;\nGod never yet forsook at need\nThe soul that trusted him indeed.\nAmen."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "580",
+   "My sin - O the bliss of this glorious thought! -\nMy sin, not in part, but the whole,\nIs nailed to the cross and I bear it no more;\nPraise the Lord, praise the Lord, oh, my soul! [Refrain]",
+   "My sin—O the bliss of this glorious thought! -\nMy sin, not in part, but the whole,\nIs nailed to the cross and I bear it no more;\nPraise the Lord, praise the Lord, oh, my soul! [Refrain]"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "580",
+   "O Lord, haste the day when the faith shall be sight,\nThe clouds be rolled back as a scroll,\nThe trump shall resound, and the Lord shall descend;\n\"Even so\" - it is well with my soul. [Refrain]\nAmen.",
+   "O Lord, haste the day when the faith shall be sight,\nThe clouds be rolled back as a scroll,\nThe trump shall resound, and the Lord shall descend;\n\"Even so\"—it is well with my soul. [Refrain]\nAmen."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "634",
+   "We praise thee, O God!\nFor the days of our youth,\nFor the bright lamp that shineth-\nThe Word of thy truth.",
+   "We praise thee, O God!\nFor the days of our youth,\nFor the bright lamp that shineth—\nThe Word of thy truth."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "654",
+   "Saviour, teach me, day by day,\nLove's sweet lesson, - to obey;\nSweeter lesson cannot be,\nLoving him who first loved me.",
+   "Saviour, teach me, day by day,\nLove's sweet lesson,—to obey;\nSweeter lesson cannot be,\nLoving him who first loved me."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "670",
+   "Trembling soul, beset by fears,\n\"Thy God reigneth!\"\nLook above and dry thy tears:\n\"Thy God reigneth!\"\nThough thy foes with pow'r assail,\nNaught against thee shall prevail;\nTrust in him - he'll never fail:\n\"Thy God reigneth, Thy God reigneth!\"",
+   "Trembling soul, beset by fears,\n\"Thy God reigneth!\"\nLook above and dry thy tears:\n\"Thy God reigneth!\"\nThough thy foes with pow'r assail,\nNaught against thee shall prevail;\nTrust in him—he'll never fail:\n\"Thy God reigneth, Thy God reigneth!\""
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "689",
+   "One day when heaven was filled with his praises,\nOne day when sin was as black as could be,\nJesus came forth to be born of a virgin-\nDwelt amongst men, my example is he!",
+   "One day when heaven was filled with his praises,\nOne day when sin was as black as could be,\nJesus came forth to be born of a virgin—\nDwelt amongst men, my example is he!"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "689",
+   "Living, he loved me; dying, he saved me;\nBuried, he carried my sins far away;\nRising he justified freely, for ever,\nOne day He's coming - O, glorious day!",
+   "Living, he loved me; dying, he saved me;\nBuried, he carried my sins far away;\nRising he justified freely, for ever,\nOne day He's coming—O, glorious day!"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "697",
+   "Jesus is tenderly calling thee home-\nCalling today, calling today;\nWhy from the sunshine of love wilt thou roam\nFarther and farther away?",
+   "Jesus is tenderly calling thee home—\nCalling today, calling today;\nWhy from the sunshine of love wilt thou roam\nFarther and farther away?"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "697",
+   "Jesus is calling the weary to rest-\nCalling today, calling today;\nBring him thy burden and thou shalt be blest;\nHe will not turn thee away. [Refrain]",
+   "Jesus is calling the weary to rest—\nCalling today, calling today;\nBring him thy burden and thou shalt be blest;\nHe will not turn thee away. [Refrain]"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "697",
+   "Jesus is waiting, O come to Him now-\nWaiting today, waiting today;\nCome with thy sins; at his feet lowly bow;\nCome, and no longer delay. [Refrain]",
+   "Jesus is waiting, O come to Him now—\nWaiting today, waiting today;\nCome with thy sins; at his feet lowly bow;\nCome, and no longer delay. [Refrain]"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "698",
+   "Only a sinner saved by grace!\nOnly a sinner saved by grace!\nThis is my story, to God be the glory,-\nI'm only a sinner saved by grace!",
+   "Only a sinner saved by grace!\nOnly a sinner saved by grace!\nThis is my story, to God be the glory,—\nI'm only a sinner saved by grace!"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "698",
+   "Suffer a sinner whose heart overflows,\nLoving his Saviour to tell what he knows,\nOnce more to tell it, would I embrace-\nI'm only a sinner saved by grace! [Refrain]",
+   "Suffer a sinner whose heart overflows,\nLoving his Saviour to tell what he knows,\nOnce more to tell it, would I embrace—\nI'm only a sinner saved by grace! [Refrain]"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "701",
+   "The winds and the waves shall obey thy will\"\n\"Peace, be still!\"\nWhether the wrath of the storm-tossed sea,\nOr demons, or men or whatever it be,\nNo water can swallow the ship where lies\nthe Master of ocean and earth and skies;\nThey all shall sweetly obey thy will -\n\"Peace, be still! Peace, be still!\"\nThey all shall sweetly obey thy will-\n\"Peace, peace, be still!\"",
+   "The winds and the waves shall obey thy will\"\n\"Peace, be still!\"\nWhether the wrath of the storm-tossed sea,\nOr demons, or men or whatever it be,\nNo water can swallow the ship where lies\nthe Master of ocean and earth and skies;\nThey all shall sweetly obey thy will -\n\"Peace, be still! Peace, be still!\"\nThey all shall sweetly obey thy will—\n\"Peace, peace, be still!\""
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "711",
+   "I love the Name of him whose heart\nKnows all my griefs and bears a part;\nWho bids all anxious fears depart-\nI love the Name of Jesus! [Refrain]",
+   "I love the Name of him whose heart\nKnows all my griefs and bears a part;\nWho bids all anxious fears depart—\nI love the Name of Jesus! [Refrain]"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "726",
+   "And I shall see him face to face,\nAnd tell the story - Saved by grace;\nAnd I shall see him face to face,\nAnd tell the story - Saved by grace.",
+   "And I shall see him face to face,\nAnd tell the story—Saved by grace;\nAnd I shall see him face to face,\nAnd tell the story—Saved by grace."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "726",
+   "Some day my earthly house will fall,\nI cannot tell how soon 'twill be;\nBut this I know - my All in All\nHas now a place in heav'n for me. [Refrain]",
+   "Some day my earthly house will fall,\nI cannot tell how soon 'twill be;\nBut this I know—my All in All\nHas now a place in heav'n for me. [Refrain]"
+  ],
+  [
+   "trinity_hymnal_1990",
+   "36",
+   "Where can I go apart from thee,\nor whither from thy presence flee?\nIn heav'n? - it is thy dwelling fair;\nin death's abode? - lo, thou art there.",
+   "Where can I go apart from thee,\nor whither from thy presence flee?\nIn heav'n?—it is thy dwelling fair;\nin death's abode?—lo, thou art there."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "69",
+   "Trembling soul, beset by fears,\n\"Thy God reigneth!\"\nLook above and dry thy tears:\n\"Thy God reigneth!\"\nThough thy foes with pow'r assail,\nnaught against thee shall prevail;\ntrust in him - he'll never fail:\n\"Thy God reigneth, thy God reigneth!\"",
+   "Trembling soul, beset by fears,\n\"Thy God reigneth!\"\nLook above and dry thy tears:\n\"Thy God reigneth!\"\nThough thy foes with pow'r assail,\nnaught against thee shall prevail;\ntrust in him—he'll never fail:\n\"Thy God reigneth, thy God reigneth!\""
+  ],
+  [
+   "trinity_hymnal_1990",
+   "327",
+   "Living, he loved me; dying, he saved me;\nburied, he carried my sins far away;\nrising, he justified freely, forever:\none day he's coming - O, glorious day!",
+   "Living, he loved me; dying, he saved me;\nburied, he carried my sins far away;\nrising, he justified freely, forever:\none day he's coming—O, glorious day!"
+  ],
+  [
+   "trinity_hymnal_1990",
+   "350",
+   "In the furnace God may prove thee,\nthence to bring thee forth more bright,\nbut can never cease to love thee;\nthou art precious in his sight.\nGod is with thee - God, thine everlasting light,\nGod is with thee - God, thine everlasting light.",
+   "In the furnace God may prove thee,\nthence to bring thee forth more bright,\nbut can never cease to love thee;\nthou art precious in his sight.\nGod is with thee—God, thine everlasting light,\nGod is with thee—God, thine everlasting light."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "449",
+   "We rest on thee - our shield and our defender!\nWe go not forth alone against the foe;\nstrong in thy strength, safe in thy keeping tender,\n\"We rest on thee, and in thy name we go.\"\nstrong in thy strength, safe in thy keeping tender,\n\"We rest on thee, and in thy name we go.\"",
+   "We rest on thee—our shield and our defender!\nWe go not forth alone against the foe;\nstrong in thy strength, safe in thy keeping tender,\n\"We rest on thee, and in thy name we go.\"\nstrong in thy strength, safe in thy keeping tender,\n\"We rest on thee, and in thy name we go.\""
+  ],
+  [
+   "trinity_hymnal_1990",
+   "449",
+   "\"We rest on thee\" - our shield and our defender!\nThine is the battle, thine shall be the praise;\nwhen passing through the gates of pearly splendor,\nvictors - we rest with thee, through endless days.\nWhen passing through the gates of pearly splendor,\nvictors - we rest with thee, through endless days.",
+   "\"We rest on thee\"—our shield and our defender!\nThine is the battle, thine shall be the praise;\nwhen passing through the gates of pearly splendor,\nvictors—we rest with thee, through endless days.\nWhen passing through the gates of pearly splendor,\nvictors—we rest with thee, through endless days."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "481",
+   "Through death into life everlasting\nhe passed, and we follow him there;\nover us sin no more hath dominion-\nfor more than conqu'rors we are! [Refrain]",
+   "Through death into life everlasting\nhe passed, and we follow him there;\nover us sin no more hath dominion—\nfor more than conqu'rors we are! [Refrain]"
+  ],
+  [
+   "trinity_hymnal_1990",
+   "536",
+   "Giver of all - for ev'ry good\nin the Redeemer came -\nfor raiment, shelter, and for food,\nI thank thee in his name.",
+   "Giver of all—for ev'ry good\nin the Redeemer came -\nfor raiment, shelter, and for food,\nI thank thee in his name."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "584",
+   "Go, labor on: 'tis not for naught;\nyour earthly loss is heav'nly gain;\nmen heed you, love you, praise you not;\nthe Master praises - what are men?",
+   "Go, labor on: 'tis not for naught;\nyour earthly loss is heav'nly gain;\nmen heed you, love you, praise you not;\nthe Master praises—what are men?"
+  ],
+  [
+   "hymns_of_grace",
+   "150",
+   "Wonderful grace of Jesus, greater than all my sin-\nhow shall my tongue describe it?\nWhere shall His praise begin?\nTaking away my burden, setting my spirit free;\nfor the wonderful grace of Jesus reaches me.\nRefrain:\nWonderful the matchless grace of Jesus,\ndeeper than the mighty rolling sea,\nHigher than the mountain, sparkling like a fountain,\nall sufficient grace for even me!\nBroader than the scope of my transgressions,\ngreater far than all my sin and shame!\nO magnify the precious name of Jesus!\nPraise His name!",
+   "Wonderful grace of Jesus, greater than all my sin—\nhow shall my tongue describe it?\nWhere shall His praise begin?\nTaking away my burden, setting my spirit free;\nfor the wonderful grace of Jesus reaches me.\nRefrain:\nWonderful the matchless grace of Jesus,\ndeeper than the mighty rolling sea,\nHigher than the mountain, sparkling like a fountain,\nall sufficient grace for even me!\nBroader than the scope of my transgressions,\ngreater far than all my sin and shame!\nO magnify the precious name of Jesus!\nPraise His name!"
+  ],
+  [
+   "hymns_of_grace",
+   "150",
+   "Wonderful grace of Jesus, reaching to all the lost-\nby it I have been pardoned, saved to the uttermost.\nChains have been torn asunder, giving me liberty;\nfor the wonderful grace of Jesus reaches me. [Refrain]",
+   "Wonderful grace of Jesus, reaching to all the lost—\nby it I have been pardoned, saved to the uttermost.\nChains have been torn asunder, giving me liberty;\nfor the wonderful grace of Jesus reaches me. [Refrain]"
+  ],
+  [
+   "hymns_of_grace",
+   "150",
+   "Wonderful grace of Jesus, reaching the most defiled-\nby its transforming power\nmaking us God's dear child.\nPruchasing peace and heaven for all eternity;\nand the wonderful grace of Jesus reaches me. [Refrain]",
+   "Wonderful grace of Jesus, reaching the most defiled—\nby its transforming power\nmaking us God's dear child.\nPruchasing peace and heaven for all eternity;\nand the wonderful grace of Jesus reaches me. [Refrain]"
+  ],
+  [
+   "hymns_of_grace",
+   "407",
+   "My sin - O the bliss of this glorious thought! -\nMy sin, not in part, but the whole,\nIs nailed to the cross and I bear it no more;\nPraise the Lord, praise the Lord, oh, my soul! [Refrain]",
+   "My sin—O the bliss of this glorious thought! -\nMy sin, not in part, but the whole,\nIs nailed to the cross and I bear it no more;\nPraise the Lord, praise the Lord, oh, my soul! [Refrain]"
+  ],
+  [
+   "hymns_of_grace",
+   "407",
+   "O Lord, haste the day when the faith shall be sight,\nThe clouds be rolled back as a scroll,\nThe trump shall resound, and the Lord shall descend;\n\"Even so\" - it is well with my soul. [Refrain]\nAmen.",
+   "O Lord, haste the day when the faith shall be sight,\nThe clouds be rolled back as a scroll,\nThe trump shall resound, and the Lord shall descend;\n\"Even so\"—it is well with my soul. [Refrain]\nAmen."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "28",
+   "On eagles' wings they mount, they soar -\nTheir wings are faith and love -\nTill, past the cloudy regions here,\nThey rise to heav'n above.\nAmen.",
+   "On eagles' wings they mount, they soar—\nTheir wings are faith and love—\nTill, past the cloudy regions here,\nThey rise to heav'n above.\nAmen."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "183",
+   "Hark, that cry that peals aloud\nUpward through the whelming cloud!\nThou, the Father's only Son,\nThou, his own Anointed One,\nThou dost ask him—can it be -\n\"Why hast thou forsaken Me?\"",
+   "Hark, that cry that peals aloud\nUpward through the whelming cloud!\nThou, the Father's only Son,\nThou, his own Anointed One,\nThou dost ask him—can it be—\n\"Why hast thou forsaken Me?\""
+  ],
+  [
+   "trinity_hymnal_1961",
+   "551",
+   "Hiding in thee, hiding in thee -\nThou blest Rock of Ages, I'm hiding in thee.",
+   "Hiding in thee, hiding in thee—\nThou blest Rock of Ages, I'm hiding in thee."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "636",
+   "The cold wind in the winter,\nThe pleasant summer sun,\nThe ripe fruits in the garden -\nGod made them ev’ry one. [Refrain]",
+   "The cold wind in the winter,\nThe pleasant summer sun,\nThe ripe fruits in the garden—\nGod made them ev’ry one. [Refrain]"
+  ],
+  [
+   "trinity_hymnal_1961",
+   "669",
+   "Jesus, the Saviour, this gospel to tell\nJoyfully came, joyfully came -\nCame with the helpless and hopeless to dwell\nSharing their sorrow and shame:\nSeeking the lost, seeking the lost;\nSaving, redeeming at measureless cost.",
+   "Jesus, the Saviour, this gospel to tell\nJoyfully came, joyfully came—\nCame with the helpless and hopeless to dwell\nSharing their sorrow and shame:\nSeeking the lost, seeking the lost;\nSaving, redeeming at measureless cost."
+  ],
+  [
+   "trinity_hymnal_1961",
+   "701",
+   "The winds and the waves shall obey thy will\"\n\"Peace, be still!\"\nWhether the wrath of the storm-tossed sea,\nOr demons, or men or whatever it be,\nNo water can swallow the ship where lies\nthe Master of ocean and earth and skies;\nThey all shall sweetly obey thy will -\n\"Peace, be still! Peace, be still!\"\nThey all shall sweetly obey thy will—\n\"Peace, peace, be still!\"",
+   "The winds and the waves shall obey thy will\"\n\"Peace, be still!\"\nWhether the wrath of the storm-tossed sea,\nOr demons, or men or whatever it be,\nNo water can swallow the ship where lies\nthe Master of ocean and earth and skies;\nThey all shall sweetly obey thy will—\n\"Peace, be still! Peace, be still!\"\nThey all shall sweetly obey thy will—\n\"Peace, peace, be still!\""
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "28",
+   "On eagles' wings they mount, they soar -\nTheir wings are faith and love -\nTill, past the cloudy regions here,\nThey rise to heav'n above.\nAmen.",
+   "On eagles' wings they mount, they soar—\nTheir wings are faith and love—\nTill, past the cloudy regions here,\nThey rise to heav'n above.\nAmen."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "183",
+   "Hark, that cry that peals aloud\nUpward through the whelming cloud!\nThou, the Father's only Son,\nThou, his own Anointed One,\nThou dost ask him—can it be -\n\"Why hast thou forsaken Me?\"",
+   "Hark, that cry that peals aloud\nUpward through the whelming cloud!\nThou, the Father's only Son,\nThou, his own Anointed One,\nThou dost ask him—can it be—\n\"Why hast thou forsaken Me?\""
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "551",
+   "Hiding in thee, hiding in thee -\nThou blest Rock of Ages, I'm hiding in thee.",
+   "Hiding in thee, hiding in thee—\nThou blest Rock of Ages, I'm hiding in thee."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "636",
+   "The cold wind in the winter,\nThe pleasant summer sun,\nThe ripe fruits in the garden -\nGod made them ev’ry one. [Refrain]",
+   "The cold wind in the winter,\nThe pleasant summer sun,\nThe ripe fruits in the garden—\nGod made them ev’ry one. [Refrain]"
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "669",
+   "Jesus, the Saviour, this gospel to tell\nJoyfully came, joyfully came -\nCame with the helpless and hopeless to dwell\nSharing their sorrow and shame:\nSeeking the lost, seeking the lost;\nSaving, redeeming at measureless cost.",
+   "Jesus, the Saviour, this gospel to tell\nJoyfully came, joyfully came—\nCame with the helpless and hopeless to dwell\nSharing their sorrow and shame:\nSeeking the lost, seeking the lost;\nSaving, redeeming at measureless cost."
+  ],
+  [
+   "trinity_hymnal_baptist",
+   "701",
+   "The winds and the waves shall obey thy will\"\n\"Peace, be still!\"\nWhether the wrath of the storm-tossed sea,\nOr demons, or men or whatever it be,\nNo water can swallow the ship where lies\nthe Master of ocean and earth and skies;\nThey all shall sweetly obey thy will -\n\"Peace, be still! Peace, be still!\"\nThey all shall sweetly obey thy will—\n\"Peace, peace, be still!\"",
+   "The winds and the waves shall obey thy will\"\n\"Peace, be still!\"\nWhether the wrath of the storm-tossed sea,\nOr demons, or men or whatever it be,\nNo water can swallow the ship where lies\nthe Master of ocean and earth and skies;\nThey all shall sweetly obey thy will—\n\"Peace, be still! Peace, be still!\"\nThey all shall sweetly obey thy will—\n\"Peace, peace, be still!\""
+  ],
+  [
+   "trinity_hymnal_1990",
+   "32",
+   "Great is thy faithfulness! \nGreat is thy faithfulness! \nMorning by morning new mercies I see:\nall I have needed thy hand hath provided -\nGreat is thy faithfulness, Lord, unto me!",
+   "Great is thy faithfulness! \nGreat is thy faithfulness! \nMorning by morning new mercies I see:\nall I have needed thy hand hath provided—\nGreat is thy faithfulness, Lord, unto me!"
+  ],
+  [
+   "trinity_hymnal_1990",
+   "65",
+   "Before Jehovah's awesome throne,\nall nations, bow with sacred joy;\nknow that the Lord is God alone,\nhe can create, and he destroy -\nhe can create, and he destroy.",
+   "Before Jehovah's awesome throne,\nall nations, bow with sacred joy;\nknow that the Lord is God alone,\nhe can create, and he destroy—\nhe can create, and he destroy."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "65",
+   "His sovereign pow'r without our aid,\nmade us of dust and formed us men;\nand when like wand'ring sheep we strayed,\nhe brought us to his fold again -\nhe brought us to his fold again.",
+   "His sovereign pow'r without our aid,\nmade us of dust and formed us men;\nand when like wand'ring sheep we strayed,\nhe brought us to his fold again—\nhe brought us to his fold again."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "65",
+   "We'll crowd your gates with thankful songs,\nhigh as the heav'ns our voices raise;\nand earth, with her ten thousand tongues,\nshall fill your courts with sounding praise -\nshall fill your courts with sounding praise.",
+   "We'll crowd your gates with thankful songs,\nhigh as the heav'ns our voices raise;\nand earth, with her ten thousand tongues,\nshall fill your courts with sounding praise—\nshall fill your courts with sounding praise."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "65",
+   "Wide as the world is your command,\nvast as eternity your love;\nfirm as a rock your truth must stand,\nwhen rolling years shall cease to move -\nwhen rolling years shall cease to move.",
+   "Wide as the world is your command,\nvast as eternity your love;\nfirm as a rock your truth must stand,\nwhen rolling years shall cease to move—\nwhen rolling years shall cease to move."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "109",
+   "When doubts disturb my troubled breast,\nand all is dark as night to me,\nhere, as on solid rock, I rest -\nthat so it seemeth good to thee.",
+   "When doubts disturb my troubled breast,\nand all is dark as night to me,\nhere, as on solid rock, I rest—\nthat so it seemeth good to thee."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "123",
+   "God of everlasting glory, \nfilling earth and sky,\neverywhere your wonders open\nto our searching eye:\nin our telescopic probing -\nlight-years from our world,\nin the atom's theoried structure\nscience has unfurled.",
+   "God of everlasting glory, \nfilling earth and sky,\neverywhere your wonders open\nto our searching eye:\nin our telescopic probing—\nlight-years from our world,\nin the atom's theoried structure\nscience has unfurled."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "123",
+   "In the open book of nature\nfaith remains unmoved -\npatterns of the Master Builder\nby each fact are proved;\nso with rev'rent hearts we ponder\nall the grand design\nof the universe around us,\nwrought by hands divine.",
+   "In the open book of nature\nfaith remains unmoved—\npatterns of the Master Builder\nby each fact are proved;\nso with rev'rent hearts we ponder\nall the grand design\nof the universe around us,\nwrought by hands divine."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "123",
+   "Through the course of human hist'ry\nhas your purpose run,\nand in substance have we seen you\nin your glorious Son:\nhe it was who came to save us\nand our hopes to raise -\nGod of everlasting glory,\nyour great name we praise!",
+   "Through the course of human hist'ry\nhas your purpose run,\nand in substance have we seen you\nin your glorious Son:\nhe it was who came to save us\nand our hopes to raise—\nGod of everlasting glory,\nyour great name we praise!"
+  ],
+  [
+   "trinity_hymnal_1990",
+   "279",
+   "Here the true Paschal Lamb we see,\nwhom God so freely gave us;\nhe died on the accursed tree -\nSo strong his love! — to save us.\nSee, his blood doth mark our door;\nfaith points to it, death passes o'er,\nand Satan cannot harm us. Hallelujah!",
+   "Here the true Paschal Lamb we see,\nwhom God so freely gave us;\nhe died on the accursed tree—\nSo strong his love! — to save us.\nSee, his blood doth mark our door;\nfaith points to it, death passes o'er,\nand Satan cannot harm us. Hallelujah!"
+  ],
+  [
+   "trinity_hymnal_1990",
+   "382",
+   "God himself is with us:\nlet us now adore him,\nand with awe appear before him.\nGod is in his temple -\nall within keep silence,\nprostrate lie with deepest rev'rence.\nHim alone God we own,\nhim, our God and Savior;\npraise his name forever.",
+   "God himself is with us:\nlet us now adore him,\nand with awe appear before him.\nGod is in his temple—\nall within keep silence,\nprostrate lie with deepest rev'rence.\nHim alone God we own,\nhim, our God and Savior;\npraise his name forever."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "466",
+   "Thou didst reach forth thy hand and mine enfold;\nI walked and sank not on the storm-vexed sea -\n'twas not so much that I on thee took hold,\nas thou, dear Lord, on me.",
+   "Thou didst reach forth thy hand and mine enfold;\nI walked and sank not on the storm-vexed sea—\n'twas not so much that I on thee took hold,\nas thou, dear Lord, on me."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "473",
+   "Now my conscience is at peace,\nfrom the Law I stand acquitted;\nChrist hath purchased my release\nand my every sin remitted.\nNaught remains my soul to grieve -\n\"Jesus sinners doth receive.\"",
+   "Now my conscience is at peace,\nfrom the Law I stand acquitted;\nChrist hath purchased my release\nand my every sin remitted.\nNaught remains my soul to grieve—\n\"Jesus sinners doth receive.\""
+  ],
+  [
+   "trinity_hymnal_1990",
+   "520",
+   "Jesus, be endless praise to thee,\nwhose boundless mercy hath for me -\nfor me a full atonement made,\nan everlasting ransom paid.",
+   "Jesus, be endless praise to thee,\nwhose boundless mercy hath for me—\nfor me a full atonement made,\nan everlasting ransom paid."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "536",
+   "Giver of all—for ev'ry good\nin the Redeemer came -\nfor raiment, shelter, and for food,\nI thank thee in his name.",
+   "Giver of all—for ev'ry good\nin the Redeemer came—\nfor raiment, shelter, and for food,\nI thank thee in his name."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "592",
+   "Jesus bids us shine \nwith a pure, clear light,\nlike a little candle \nburning in the night.\nIn this world of darkness \nso let us shine -\nyou in your small corner, \nand I in mine.",
+   "Jesus bids us shine \nwith a pure, clear light,\nlike a little candle \nburning in the night.\nIn this world of darkness \nso let us shine—\nyou in your small corner, \nand I in mine."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "592",
+   "Jesus bids us shine, \nfirst of all for him;\nwell he sees and knows it, \nif our light grows dim.\nHe looks down from heaven \nto see us shine -\nyou in your small corner, \nand I in mine.",
+   "Jesus bids us shine, \nfirst of all for him;\nwell he sees and knows it, \nif our light grows dim.\nHe looks down from heaven \nto see us shine—\nyou in your small corner, \nand I in mine."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "613",
+   "In a large place the Lord has set me;\nin my distress he heard my cry.\nI will not fear; the Lord is with me -\nwhat can man do, when God is nigh?\nThe Lord is chief among my helpers;\nand I shall see my foes o'erthrown:\nfar better than in man or princes,\nmy trust I place in God alone.",
+   "In a large place the Lord has set me;\nin my distress he heard my cry.\nI will not fear; the Lord is with me—\nwhat can man do, when God is nigh?\nThe Lord is chief among my helpers;\nand I shall see my foes o'erthrown:\nfar better than in man or princes,\nmy trust I place in God alone."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "636",
+   "For the sunshine warm and bright,\nfor the day and for the night,\nfor the lessons of our youth -\nhonor, gratitude, and truth -\nfor the love that met us here,\nfor the home and for the cheer. [Refrain]",
+   "For the sunshine warm and bright,\nfor the day and for the night,\nfor the lessons of our youth—\nhonor, gratitude, and truth—\nfor the love that met us here,\nfor the home and for the cheer. [Refrain]"
+  ],
+  [
+   "trinity_hymnal_1990",
+   "642",
+   "Be thou my vision, O Lord of my heart;\nnaught be all else to me, save that thou art -\nthou my best thought, by day or by night,\nwaking or sleeping, thy presence my light.",
+   "Be thou my vision, O Lord of my heart;\nnaught be all else to me, save that thou art—\nthou my best thought, by day or by night,\nwaking or sleeping, thy presence my light."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "655",
+   "Hiding in thee, hiding in thee -\nthou blest Rock of Ages, I'm hiding in thee.",
+   "Hiding in thee, hiding in thee—\nthou blest Rock of Ages, I'm hiding in thee."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "687",
+   "My heart is weak and poor\nuntil it master find;\nit has no spring of action sure -\nit varies with the wind;\nit cannot freely move \ntill thou hast wrought its chain;\nenslave it with thy matchless love,\nand deathless it shall reign.",
+   "My heart is weak and poor\nuntil it master find;\nit has no spring of action sure—\nit varies with the wind;\nit cannot freely move \ntill thou hast wrought its chain;\nenslave it with thy matchless love,\nand deathless it shall reign."
+  ],
+  [
+   "trinity_hymnal_1990",
+   "718",
+   "O happy home, where thou art not forgotten\nwhen joy is overflowing, full and free,\nO happy home, where ev'ry wounded spirit\nis brought, Physician, Comforter, to thee -",
+   "O happy home, where thou art not forgotten\nwhen joy is overflowing, full and free,\nO happy home, where ev'ry wounded spirit\nis brought, Physician, Comforter, to thee—"
+  ],
+  [
+   "hymns_of_grace",
+   "401",
+   "Hiding in thee, hiding in thee -\nThou blest Rock of Ages, I'm hiding in thee.",
+   "Hiding in thee, hiding in thee—\nThou blest Rock of Ages, I'm hiding in thee."
+  ]
+ ]
+}
