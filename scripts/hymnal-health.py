@@ -93,6 +93,7 @@ KNOWN_OK = {
     ('book_of_psalms_for_worship', '117C', 'garble'): 'Spanish stanza (Alabad a Jehová)',
     ('hymns_of_grace', '71', 'garble'): 'German stanza',
     ('cantus_christi', 'S59', 'garble'): 'chant pointing marks "/" and "*" split words on purpose',
+    ('cantus_christi', '409', 'garble'): '"Abrah\'m" as printed',
     ('trinity_psalter_hymnal', '43B', 'garble'): '"disquiets" is a word',
     ('trinity_psalter_hymnal', '334', 'garble'): 'Gerasene, Jerus\'lem, Encrowned are as printed',
     ('trinity_psalter_hymnal', '423', 'garble'): '"harvesttime" as printed',

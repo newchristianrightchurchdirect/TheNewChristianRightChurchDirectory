@@ -12,7 +12,7 @@ for n in nums:
         im=Image.open(p).convert('L'); t=json.load(open(f'ocr/{book}/{os.path.basename(p)}.json'))
         sp=[]
         for y in sorted(int(y) for y,x,s in t if len(s)>2):
-            if sp and y-sp[-1][1]<=40: sp[-1][1]=y
+            if sp and y-sp[-1][1]<=62: sp[-1][1]=y
             else: sp.append([y,y])
         for a,b in sp:
             y0,y1=max(0,a-17),min(im.size[1],b+17); st.append(im.crop((0,y0,im.size[0],y1)).resize((W,int((y1-y0)*W/im.size[0]))))
