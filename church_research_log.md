@@ -6124,3 +6124,28 @@ Applied by `prisma/_apply-rulings-2026-12-03.ts`.
   4111 Trenton Oxford Rd, Oxford OH; it abides by the Baptist Faith & Message 2000, and its covenant affirms the
   unborn and marriage as one man and one woman. **#4419 Southside Community** is at **southsidewooster.com**;
   its staff page has Greg Grimwood and no "Eric Fairhurst", confirming batch 16. Stances unchanged.
+
+## 2026-12-17 (batch 17) — Ohio: two pastor names confirmed by the church's own pages, one by an old directory, and a Methodist look-alike hidden
+
+Applied by `prisma/_apply-batch66.ts`. No stance changes; all stay single_issue (the H.B. 370 signature is
+still the only public act on record).
+
+- **#4420 Faith Baptist, Streetsboro** — the petition's "J.A. Littler" is **Lead Pastor Josh Littler** (staff
+  page). Denomination set: **GARBC**. Its statement is premillennial ("Pre-millennial return of Christ"), calls
+  abortion "murder", and limits elders and deacons to men. Address 9890 State Route 43.
+- **#4421 Berea Baptist, Kenton** — **pastor conflict**: a directory and LinkedIn name **David Kiper**; the
+  petition names Jeremy Burns, whom no source ties to Kenton. Both kept as claims. Gap, not a negative.
+- **#4422 Victory Baptist, Lodi** — a directory (last updated 2016) also lists **Pastor Joe Williams**, matching the
+  petition. 8343 Harris Rd. No site. Trap: a Vermont Victory Baptist (Brad Salee).
+- **#4423 Grace and Truth, Norwood** — **all three petition names are on the leaders page** (Steve Ham, Ryan
+  Liebert, Jeremy Draper). Formerly Hyde Park Baptist. Statement names only an "imminent return" of Christ, with
+  no millennial view. Steve Ham has Answers in Genesis (UK, 2012) and Living Waters ties; recorded in notablePeople.
+- **#4426 Redemption Hill, Columbus** — **Lead Pastor Josh Rosentreter** confirmed (2023 prospectus). A Calvinistic
+  Baptist statement, complementarian ("the husband is to be the head of the wife"); no millennial view.
+- **#4424 Walnut Grove Church, St. Marys — HIDDEN UNTIL VERIFIED** (the 2026-12-03 ruling). Pastor Parker Miley is
+  confirmed, but he introduced himself as pastor of "Walnut Grove **UMC**", and directories list a United
+  Methodist church with a woman as its earlier pastor. Leaving the UMC is not established. approved=false,
+  review_nonfit, backed up to `data/hidden-nonfit-2026-12-17.json`; never deleted.
+
+**Running total: 84 rows to the full standard; 1 more hidden pending verification.** Queue 228 → 223
+(#4424 stays in the queue, hidden). Remaining: KY 105 · OH 52 · IN 66.

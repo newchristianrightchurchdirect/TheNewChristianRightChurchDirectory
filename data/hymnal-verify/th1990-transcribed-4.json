@@ -1,0 +1,98 @@
+{
+ "final": {
+  "17": [
+   [
+    3,
+    "Worship, honor, glory, blessing,\nLord, we offer unto thee;\nyoung and old, thy praise expressing,\nin glad homage bend the knee.\nAll the saints in heav'n adore thee;\nwe would bow before thy throne:\nas thine angels serve before thee,\nso on earth thy will be done."
+   ]
+  ],
+  "34": [
+   [
+    6,
+    "The whole triumphant host gives thanks to God on high;\n“Hail, Father, Son, and Holy Ghost!” they ever cry.\nHail, Abraham's God and mine! I join the heav'nly lays;\nall might and majesty are thine, and endless praise."
+   ]
+  ],
+  "4": [
+   [
+    6,
+    "Then come before his presence now and banish fear and sadness;\nto your Redeemer pay your vow and sing with joy and gladness:\nThough great distress my soul befell, the Lord, my God, did all things well.\nTo God all praise and glory!"
+   ]
+  ],
+  "69": [
+   [
+    5,
+    "Church of Christ, awake, awake! “Thy God reigneth!”\nForward, then, fresh courage take: “Thy God reigneth!”\nSoon, descending from his throne,\nhe shall claim thee for his own;\nsin shall then be overthrown:\n“Thy God reigneth, thy God reigneth!”"
+   ]
+  ],
+  "126": [
+   [
+    6,
+    "Rejoicing in God, my thought shall be sweet,\nwhile sinners depart in ruin complete;\nmy soul, bless Jehovah, his name be adored;\ncome, praise him, you people, and worship the Lord."
+   ]
+  ],
+  "554": [
+   [
+    5,
+    "Though great our sins and sore our woes, his grace much more aboundeth;\nhis helping love no limit knows, our utmost need it soundeth.\nOur Shepherd good and true is he, who will at last his Israel free\nfrom all their sin and sorrow."
+   ]
+  ],
+  "24": {
+   "all": [
+    "Vast the immensity, mirror of majesty,\ngalaxies spread in a curtain of light;\nLord, your eternity rises in mystery\nthere where no eye can see, infinite height!",
+    "Sounds your creative word, forming both star and bird,\nshaping the cosmos to win your delight;\norder from chaos springs, form that your wisdom brings,\nguiding created things, infinite might!",
+    "Who can your wisdom scan? Who comprehend your plan?\nHow can the mind of man your truth embrace?\nHere does your Word disclose more than your power shows,\nlove that to Calv'ry goes, infinite grace!",
+    "Triune your majesty, triune your love to me,\nfixed from eternity in heav'n above.\nFather, what mystery, in your infinity\nyou gave your Son for me, infinite love!"
+   ],
+   "why": "hyphenated draft with wrong words (sing/spread, truths conceive) and a lost line in st. 4; page 24 (Clowney 1985)"
+  },
+  "660": {
+   "all": [
+    "O God beyond all praising,\nwe worship you today\nand sing the love amazing\nthat songs cannot repay;\nfor we can only wonder\nat ev’ry gift you send,\nat blessings without number\nand mercies without end:\nwe lift our hearts before you\nand wait upon your word,\nwe honor and adore you,\nour great and mighty Lord.",
+    "Then hear, O gracious Savior,\naccept the love we bring,\nthat we who know your favor\nmay serve you as our King;\nand whether our tomorrows\nbe filled with good or ill,\nwe’ll triumph through our sorrows\nand rise to bless you still:\nto marvel at your beauty\nand glory in your ways,\nand make a joyful duty\nour sacrifice of praise."
+   ],
+   "why": "page 660 prints two stanzas; 'The flow'r of earthly splendor' is not in this book"
+  }
+ },
+ "edits": [
+  [
+   "290",
+   "he has conquered death and sin",
+   "he hath conquered death and sin"
+  ],
+  [
+   "293",
+   "Pleading for his children",
+   "Praying for his children"
+  ],
+  [
+   "493",
+   "thine awful eye",
+   "thine awesome eye"
+  ],
+  [
+   "18",
+   "too high doth seem",
+   "too high does seem"
+  ],
+  [
+   "695",
+   "when sorely by thy sins oppressed,",
+   "when sorely by your sins oppressed,"
+  ],
+  [
+   "695",
+   "when Satan comes to vex thy spirit,",
+   "when Satan comes to vex your spirit,"
+  ],
+  [
+   "278",
+   "do all our inmost hearts possess,",
+   "do thou thyself our hearts possess,"
+  ],
+  [
+   "695",
+   "God doth to thee by grace extend.",
+   "God does to you by grace extend."
+  ]
+ ]
+}
