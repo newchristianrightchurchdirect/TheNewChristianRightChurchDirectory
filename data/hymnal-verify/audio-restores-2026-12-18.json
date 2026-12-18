@@ -1519,5 +1519,509 @@
   "old": null,
   "new": "/hymnal-media/th-audio/Th1_763.mp3",
   "why": "sung words rank first of 774 hymns (15 of 20 heard words)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "29b",
+  "title": "Death, 'tis a melancholy day",
+  "tune": "TRIBULATION",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/29b.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 1.3, next 0.27)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "37b",
+  "title": "Young people all, attention give",
+  "tune": "LIVERPOOL",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/37b.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.22, next 0.35)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "43",
+  "title": "When I can read my title clear",
+  "tune": "PRIMROSE HILL",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/43.mp3",
+  "why": "sung words fit best with #293, which prints the same text; this hymn second of 24"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "56b",
+  "title": "Mercy, O Thou Son of David",
+  "tune": "VILLULIA",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/56b.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.54, next 0.31)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "57",
+  "title": "Am I a soldier of the cross",
+  "tune": "CHRISTIAN SOLDIER",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/57.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.84, next 0.2)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "68a",
+  "title": "He dies, the Friend of sinners dies!",
+  "tune": "SALEM",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/68a.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 3.34, next 1.08)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "78",
+  "title": "See what a living stone",
+  "tune": "STAFFORD",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/78.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 1.24, next 0.18)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "103",
+  "title": "And let this feeble body fail",
+  "tune": "ANIMATION",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/103.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 3.31, next 0.24)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "120",
+  "title": "The Lord Jehovah reigns",
+  "tune": "CHAMBERS",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/120.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 3.34, next 0.21)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "132",
+  "title": "He dies! the friend of sinners dies!",
+  "tune": "SINNER'S FRIEND",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/132.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 1.54, next 0.57)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "136",
+  "title": "While beauty and youth are in their full prime",
+  "tune": "MORALITY",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/136.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.94, next 0.15)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "147b",
+  "title": "My soul, be on thy guard",
+  "tune": "LABAN",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/147b.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.75, next 0.08)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "160a",
+  "title": "No more shall the sound of the war-whoop be heard",
+  "tune": "WAR DEPARTMENT",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/160a.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.04, next -0.05)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "163a",
+  "title": "He dies, the friend of sinners dies",
+  "tune": "MORNING",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/163a.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.45, next 2.38)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "164",
+  "title": "A poor wayfaring man of grief",
+  "tune": "DUANE STREET",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/164.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.74, next 0.17)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "172",
+  "title": "Wake, all ye soaring throngs, and sing",
+  "tune": "HARMONY",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/172.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 3.16, next 0.11)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "181",
+  "title": "Death, like an overflowing stream",
+  "tune": "EXIT",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/181.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 1.8, next 0.16)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "183",
+  "title": "Lord, what a thoughtless wretch was I",
+  "tune": "GREENWICH",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/183.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.33, next 0.24)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "208",
+  "title": "Farewell, my loving friends, farewell",
+  "tune": "TRAVELING ON",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/208.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.86, next 0.12)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "217",
+  "title": "Great God, attend, while Zion sings",
+  "tune": "BALLSTOWN",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/217.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 3.23, next 0.13)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "222",
+  "title": "Thy works of glory, mighty Lord",
+  "tune": "OCEAN",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/222.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.74, next 0.2)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "223",
+  "title": "Hither, ye faithful, haste with songs of triumph",
+  "tune": "PORTUGUESE HYMN",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/223.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.22, next 0.27)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "224",
+  "title": "When thro' the torn sail the wild tempest is streaming",
+  "tune": "SAVE, LORD, OR WE PERISH",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/224.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.24, next 0.19)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "229",
+  "title": "What poor, despised company",
+  "tune": "IRWINTON",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/229.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.52, next 0.25)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "263",
+  "title": "Why, O sinner, me profaning",
+  "tune": "DODDRIDGE",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/263.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 2.48, next 0.18)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "273",
+  "title": "If angels sung a Savior's birth",
+  "tune": "MILFORD",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/273.mp3",
+  "why": "sung words fit this hymn's printed text best of 24 texts (score 3.36, next 0.29)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "275b",
+  "title": "Why should we start and fear to die?",
+  "tune": "ROLL ON",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/275b.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 1.69, next 0.16)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "293",
+  "title": "When I can read my title clear",
+  "tune": "AKERS",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/293.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 2.83, next 2.64)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "300",
+  "title": "My thoughts that often mount the skies",
+  "tune": "CALVARY",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/300.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 1.99, next 0.05)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "303",
+  "title": "There is a land of pure delight",
+  "tune": "HEAVENLY LAND",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/303.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 2.81, next 0.29)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "304",
+  "title": "With songs and honors sounding loud",
+  "tune": "MORGAN",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/304.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 1.3, next 0.3)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "327",
+  "title": "Hark! the Redeemer from on high",
+  "tune": "INVITATION",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/327.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 1.92, next 0.09)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "352",
+  "title": "The voice of my beloved sounds",
+  "tune": "SWANTON",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/352.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 2.31, next 0.03)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "359",
+  "title": "Farewell, Mother, tears are streaming",
+  "tune": "THE BRIDE'S FAREWELL",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/359.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 2.37, next 0.28)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "360",
+  "title": "Hosanna to Jesus, my soul's fill'd with praises",
+  "tune": "THE ROYAL BAND",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/360.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 1.12, next 0.09)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "365",
+  "title": "'Tis finished, 'tis finished",
+  "tune": "SOUTHWELL",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/365.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 0.95, next 0.28)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "371",
+  "title": "Come, Holy Spirit, heav'nly Dove",
+  "tune": "HEAVENLY DOVE",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/371.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 2.3, next 0.28)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "385a",
+  "title": "Fight on, my soul, till death",
+  "tune": "FIGHT ON",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/385a.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 3.64, next 0.26)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "397",
+  "title": "There is a fountain filled with blood",
+  "tune": "THE FOUNTAIN",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/397.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 2.38, next 0.37)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "419",
+  "title": "Death, 'tis a melancholy day",
+  "tune": "MELANCHOLY DAY",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/419.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 0.58, next 0.14)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "422",
+  "title": "Oh, for a heart to praise my God",
+  "tune": "BURDETTE",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/422.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 2.55, next 0.29)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "433",
+  "title": "O the transporting, rapturous scene",
+  "tune": "MCKAY",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/433.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 2.07, next 0.17)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "434",
+  "title": "Great God, let all my tuneful pow'rs",
+  "tune": "FILLMORE",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/434.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 2.22, next 0.14)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "437",
+  "title": "My Shepherd will supply my need",
+  "tune": "SIDNEY",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/437.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 0.32, next 0.02)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "444",
+  "title": "Oh, if my Lord would come and meet",
+  "tune": "ALL SAINTS NEW",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/444.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 2.03, next 0.27)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "455",
+  "title": "I want a sober mind",
+  "tune": "SOAR AWAY",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/455.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 3.72, next 0.42)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "506",
+  "title": "When Noah with his favored few",
+  "tune": "THE ARK",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/506.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 1.86, next 0.15)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "507",
+  "title": "And seeing the multitudes, He went",
+  "tune": "SERMON ON THE MOUNT",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/507.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 3.21, next 0.17)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "513",
+  "title": "Am I a soldier of the cross",
+  "tune": "JOYFUL",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/513.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 1.02, next 0.24)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "527",
+  "title": "He saw me sinking in distress",
+  "tune": "MY LIFE AND BREATH",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/527.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 1.27, next 0.16)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "532",
+  "title": "In the cross of Christ I glory",
+  "tune": "PEACE AND JOY",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/532.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 1.62, next 0.25)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "542",
+  "title": "My hope is in the Lord",
+  "tune": "I'LL SEEK HIS BLESSINGS",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/542.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 2.38, next 0.13)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "562",
+  "title": "O may our humble spirits stand",
+  "tune": "INFINITE DELIGHT",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/562.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 0.89, next 0.03)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "572",
+  "title": "In those days came John the Baptist",
+  "tune": "THE LAMB OF GOD",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/572.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 2.69, next 0.19)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "541",
+  "title": "Why should our tears in sorrow flow",
+  "tune": "HOME OF THE BLEST",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/541.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 1.29, next 0.15)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "573",
+  "title": "Where prophet's word and martyr's blood",
+  "tune": "HARPETH VALLEY",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/573.mp3",
+  "why": "sung words fit this hymn's printed text best of 23 texts (score 1.82, next 0.19)"
  }
 ]

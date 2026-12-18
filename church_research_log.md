@@ -6149,3 +6149,33 @@ still the only public act on record).
 
 **Running total: 84 rows to the full standard; 1 more hidden pending verification.** Queue 228 → 223
 (#4424 stays in the queue, hidden). Remaining: KY 105 · OH 52 · IN 66.
+
+## 2026-12-18 (batch 18) — Ohio: three rows to the full standard, four identified but still queued, one hospice hidden
+
+Applied by `prisma/_apply-batch67.ts`. culturalEngagement and abolitionStance unchanged on every row.
+
+- **#4429 Pickerington Baptist Temple** — both petition names confirmed: Pastor B.J. VanAman, Associate Pastor Micah Rice.
+  The channel now bills Rice as "Pastor", so a **handover looks likely** (flag `verify_pastor`). King James only.
+  **STANCE: eschatology unknown → dispensational**, from its own statement (church caught up, Tribulation, thousand years).
+- **#4430 Christian Alliance, Willard** — C&MA. The signer **Austin Peto is worship/youth pastor**; Lead Pastor Steve
+  McKnight did not sign. The church is openly pro-life ("a Pro-Life Church"), which is not abolition, so pro_abolition rests
+  on an associate pastor alone. `womens_ordination` flags the denomination, as on #4247.
+- **#4431 Uniontown Baptist** — Pastor Chris Harkness confirmed; SBC replant. City corrected from Roseville to
+  **Fultonham**. Its own confession calls abortion "murder". **STANCE: genderStance unknown → complementarian;
+  sexualityStance unknown → traditional**, both from that confession (Baptist Faith and Message 2000 with additions).
+
+**Partial — NOT counted, still in the queue with `signature_only`:**
+- **#4432 New Life Community, Cincinnati** — identified as the **Bible Methodist** church at 638 Old State Route 74; its
+  listing names Pastor Mike Mater (the petition's Michael Mater). Tim Keep is the former Bible Methodist missions director.
+  Its own socials and the Discipline are unread.
+- **#4427 Faith Baptist, Sidney** — SBC, 2555 W Millcreek Rd, Pastor **Chad** Inman; petition says Richard. Site refused access.
+- **#4433 Agape Bible Fellowship, Dayton** — Pastor John Maze confirmed; site would not load.
+- **#4434 Valley Chapel, Fairfield** — Senior Pastor Michael Roe confirmed; site timed out on every try.
+
+- **#4428 Wilson Hospice — HIDDEN, not a church.** approved=false, review_nonfit, backed up to
+  `data/hidden-nonfit-2026-12-18.json`; never deleted.
+- **#4425 Ascension Reformed** was already done to the full standard on 2026-08-06; nothing owed.
+
+Limits: YouTube titles were read and the channels searched; no sermons were listened to.
+
+**Running total: 87 rows to the full standard.** Queue 223 → 219. Remaining: KY 105 · OH 48 · IN 66.
