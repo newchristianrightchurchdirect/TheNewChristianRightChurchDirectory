@@ -6194,3 +6194,42 @@ critic's Substack). The only other church named was **East River Church, Batavia
 transformationalist. Operation Save America is run from Mercy Seat itself by Jason Storms.
 **New lead, not added:** Pilgrims Covenant Church, Monroe WI (Ralph Ovadal, co-founder of Missionaries to the Preborn);
 whether he still leads it is unchecked.
+
+## 2026-12-18 (batch 19) — Ohio: nine rows to the full standard, one raised to transformationalist, one hidden
+
+Applied by `prisma/_apply-batch69.ts`. abolitionStance unchanged on every row.
+
+- **#4451 Foothills Reformed, Winchester** (Bible Presbyterian; Jason Waeber). **STANCE: culturalEngagement single_issue →
+  transformationalist.** The church lists as a distinctive "Civic-minded: We boldly enter the public squares of business &
+  politics", and publishes its own podcast on elections, women in leadership, feminism, LGBTQ and abortion. Weak point: apart from
+  the petition this is speech, not organised action, so `verify_stance` is set. **christianNationalism unknown → sympathetic**
+  (his essay *Three Streams* says the movement "points out a genuine problem" but is "doctrinally juvenile"). **genderStance →
+  complementarian; sexualityStance → traditional.** He rejects dispensationalism but names no millennial view: unknown.
+- **#4444 Living Water, Kingston** (Churches of Christ in Christian Union; Brad Jones). **The church runs its own abolition
+  ministry**, "Ambassadors Abolishing Abortion", with a 2026 abolition mission trip to Mexico. Still single_issue: one question,
+  pursued deeply. **STANCE: eschatology → premill; sexualityStance → traditional**, from the denomination's statement.
+- **#4435 Blessed Hope Baptist, Kettering** (H.C. O'Bryant). **STANCE: eschatology → dispensational; zionistStance → yes**
+  ("support to the Jewish nation is God's heart"); **sexualityStance → traditional.** Its statement calls abortion murder.
+- **#4436 Bluelick Bible, Lima** (Jason Knight). Independent Baptist. **STANCE: eschatology → dispensational.** One civic sermon,
+  "VOTE 2024".
+- **#4442 Reformation Bible, Beach City** (SBC). The signer James Pilcher is one of three elders; Lead Pastor Nick Abraham did not
+  sign. **STANCE: genderStance → complementarian; sexualityStance → traditional** (it affirms Danvers and Nashville).
+- **#4449 Cambridge Bible, Cambridge** (David Saxton, author of *God's Battle Plan for the Mind*). **STANCE: eschatology →
+  dispensational.**
+- **#4445 Allison Avenue Baptist, Hamilton** (SBC; Andrew Hancock). His blog calls legal abortion "unjust". No stance changes.
+- **#4446 First Baptist, Trenton** (SBC; Tim Smith). Teaching Revelation on Sunday nights; no millennial view stated.
+- **#4438 H2O Church Wright State** (SBC-linked campus church; Joshua Ortega). Nothing on any marker.
+
+**Partial — NOT counted, still in the queue with `signature_only`:**
+- **#4439 Abbe Road Baptist, Elyria** — GARBC; Cal Searles, but some videos name a "Pastor Jeffrey Lynn" (`verify_pastor`). Site dead.
+- **#4443 Poiema, Medina** — SBC replant; Jamie Barrett. Its website has expired; whether it still meets is not confirmed.
+- **#4434 Valley Chapel** — retried: the site now answers, but its pages come back with no text. Still partial.
+
+- **#4440 First Church of God, Tallmadge — HIDDEN, ordains women** (an ordained woman pastor; four of six elders are women).
+  approved=false, backed up to `data/hidden-nonfit-2026-12-18-b.json`; never deleted.
+
+**New lead, not added:** Come Alive Community Church, Ashland OH (Andrew Foster) hosted Living Water's abolition service.
+Limits: titles were read and channels searched; nothing was listened to. Foothills' transcripts were searched by keyword. The marker
+search on James Pilcher dropped his name.
+
+**Running total: 96 rows to the full standard.** Queue 219 → 209. Remaining: KY 105 · OH 38 · IN 66.
