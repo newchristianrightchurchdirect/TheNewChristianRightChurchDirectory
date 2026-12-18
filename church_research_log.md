@@ -6179,3 +6179,18 @@ Applied by `prisma/_apply-batch67.ts`. culturalEngagement and abolitionStance un
 Limits: YouTube titles were read and the channels searched; no sermons were listened to.
 
 **Running total: 87 rows to the full standard.** Queue 223 → 219. Remaining: KY 105 · OH 48 · IN 66.
+
+### Same day — the two saved leads (`prisma/_apply-batch68.ts`, no stance changes)
+
+**RPCUS: the leftovers are read, none to the full standard.** The sweep itself was finished on 2026-08-06.
+- **#3312 Trinity, Tazewell** and **#4660 Reformed Faith, Clarksville** — both confirmed on the CRPC's current list. Nothing
+  on any marker in the sermon titles read (96 of 2,415; all 71). Trinity's "Postmillennial" still rests on a third-party list.
+- **#4860 Lakeland is not RPCUS.** Its own site says **RPCGA**, and it is the same church as **#4653** (flagged
+  `duplicate_of:4653`). **#4137** is probably the same one too (`possible_duplicate`, not proven).
+- Start there next: sermons "The Millennial Views" and "Psalm 2: A 2026 Midterm Election Response" (#4653).
+
+**Trewhella: no list of allied churches exists in public.** Six pages read (WPR, Church & State, Barn Raiser, his two sites, a
+critic's Substack). The only other church named was **East River Church, Batavia OH**, already here as #4039 and already
+transformationalist. Operation Save America is run from Mercy Seat itself by Jason Storms.
+**New lead, not added:** Pilgrims Covenant Church, Monroe WI (Ralph Ovadal, co-founder of Missionaries to the Preborn);
+whether he still leads it is unchecked.

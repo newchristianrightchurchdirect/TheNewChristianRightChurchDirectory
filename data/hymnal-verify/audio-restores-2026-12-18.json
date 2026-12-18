@@ -2023,5 +2023,14 @@
   "old": null,
   "new": "/hymnal-media/sh-audio/573.mp3",
   "why": "sung words fit this hymn's printed text best of 23 texts (score 1.82, next 0.19)"
+ },
+ {
+  "book": "sacred_harp_1991",
+  "number": "250",
+  "title": "I beheld, and lo, a great multitude",
+  "tune": "HEAVENLY VISION",
+  "old": null,
+  "new": "/hymnal-media/sh-audio/250.mp3",
+  "why": "whole-recording test, all verses: this text fits far better than the five other doubtful texts (1.50 vs next 0.08)"
  }
 ]
