@@ -1,13 +1,13 @@
-// Writes data/partial-research-queue.md: every approved church still flagged signature_only, grouped by state,
+// Writes data/partial-research-queue.md: every approved church still flagged signature_only or partial_research, grouped by state,
 // marked PARTIAL (researched in part, with the latest partial note's reason) or UNTOUCHED (signature only).
 // Re-run after each research batch:  npx tsx scripts/partial-research-queue.ts
 import { PrismaClient } from '@prisma/client'
 import { writeFileSync } from 'fs'
 const p = new PrismaClient()
 async function main() {
-  const rows = await p.church.findMany({ where: { approved: true, recordFlag: { contains: 'signature_only' } },
+  const rows = await p.church.findMany({ where: { approved: true, OR: [{ recordFlag: { contains: 'signature_only' } }, { recordFlag: { contains: 'partial_research' } }] },
     select: { id: true, name: true, city: true, state: true, recordFlag: true, researchNote: true }, orderBy: [{ state: 'asc' }, { id: 'asc' }] })
-  const out: string[] = [`# Partial-research queue`, ``, `Generated ${new Date().toISOString().slice(0, 10)} by \`scripts/partial-research-queue.ts\` — approved rows still \`signature_only\`.`,
+  const out: string[] = [`# Partial-research queue`, ``, `Generated ${new Date().toISOString().slice(0, 10)} by \`scripts/partial-research-queue.ts\` — approved rows still \`signature_only\` (petition rows) or \`partial_research\` (non-petition rows researched in part).`,
     `PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.`, ``]
   const byState: Record<string, typeof rows> = {}
   for (const r of rows) (byState[r.state || '?'] ||= []).push(r)
@@ -22,7 +22,7 @@ async function main() {
       let why = ''
       if (i >= 0) { const body = n.slice(n.indexOf('===\n', i + 4) + 4).split('\n=== ')[0].replace(/\s+/g, ' ').trim(); why = body.length > 260 ? body.slice(0, 257) + '…' : body }
       const date = i >= 0 ? (n.slice(i).match(/PARTIAL RESEARCH (\d{4}-\d\d-\d\d)/) || [])[1] : ''
-      const flags = (r.recordFlag || '').split(';').filter(f => f && f !== 'signature_only').join(', ')
+      const flags = (r.recordFlag || '').split(';').filter(f => f && f !== 'signature_only' && f !== 'partial_research').join(', ')
       out.push(`- **#${r.id} ${r.name}**, ${r.city || '?'} — ${i >= 0 ? `PARTIAL ${date}` : 'UNTOUCHED'}${flags ? ` · flags: ${flags}` : ''}${why ? `\n  ${why}` : ''}`)
     }
     out.push('')

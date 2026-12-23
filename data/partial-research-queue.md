@@ -1,9 +1,20 @@
 # Partial-research queue
 
-Generated 2026-12-23 by `scripts/partial-research-queue.ts` — approved rows still `signature_only`.
+Generated 2026-12-23 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 128 rows — IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · OH 13 (13 partial)
+**Totals:** 142 rows — DE 4 (4 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · NE 4 (4 partial) · OH 13 (13 partial) · RI 1 (1 partial) · VT 4 (4 partial) · WA 1 (1 partial)
 
+
+## DE — 4 rows, 4 partial
+
+- **#2286 Grace**, Middletown — PARTIAL 2026-12-23 · flags: website_removed, denom_verify, verify_open
+  13 Pennington St., Middletown (organized Feb. 2, 1938). SERMONAUDIO (broadcaster "gopcm", 405 sermons): searched for abortion, abolish, nation, Israel, millennium, theonomy, patriarchy, magistrate, politic, homosexual, transgender and culture — 0 on abortio…
+- **#5519 Kent Bible Church**, Viola — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  "We are a Reformed Baptist church that gathers together to worship the Lord every Sunday at 10:30 AM in Viola Delaware"; "expository, verse-by-verse preaching". The Founders listing says "Senior Pastor: Open"; the site names Luke Billings as Pastor-Teacher …
+- **#5970 Good News Church**, Hockessin — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  About page: "Where the patterns of Christ's Kingdom resonate as a joyous alternative to the noise of our cultural moment"; "We want to be people who can tell God's story with as much clarity and passion as others might bring to sports, finance, or politics"…
+- **#5972 Great Exchange Church**, Newark — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  The site (greatexchangechurch.org) is behind a Cloudflare check. PCA MNA: the Browns are "starting a church on Newark's southwest side, near the University of Delaware campus"; Faith Presbyterian, Wilmington lists it as a missions partner. No sermon archive…
 
 ## IA — 1 rows, 0 partial
 
@@ -243,6 +254,17 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#4644 White Oak Missionary Baptist Church**, Corbin — PARTIAL 2026-12-23
   No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
 
+## NE — 4 rows, 4 partial
+
+- **#2111 Faith**, Lincoln — PARTIAL 2026-12-23
+  The site is minimal: services, a verse (Prov. 6:20–21), and "The Sunday Morning Worship Service is now streamed privately via Zoom". Sermon page: Rev. Roy Miller preaching through Revelation 22 and 1 and 5 (Oct.–Dec. 2026); audio only, no transcripts, and t…
+- **#2496 First Baptist Church**, Tekamah — PARTIAL 2026-12-23
+  Facebook only (the row's website); Facebook blocks automated reading. A Baptist-history page says it was founded in 1858 ("the oldest Baptist Church in Nebraska"); 1116 K Street, Tekamah; a food pantry runs there on Sundays. No pastor named anywhere, and no…
+- **#3639 Kassel Reformed Church**, th St. NE — PARTIAL 2026-12-23 · flags: corrupted
+  MALFORMED ROW: city "th St. NE", address "542 20th St" — evidently "542 20th St NE" split badly, so "NE" may be a street quadrant, not Nebraska. No Kassel Reformed Church exists in Nebraska (the URCNA Classis Central US has no Nebraska church), and a search…
+- **#5721 Sovereign Grace Reformed Church**, Morrill — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
+  The row's website (sovereigngracereformedchurch.wordpress.com) renders empty. A directory lists "Sovereign Grace Church", 313 Jirdon Avenue, Morrill, NE 69358, (308) 247-2741, with no denomination or pastor; the RCUS roster is the only source for the RCUS l…
+
 ## OH — 13 rows, 13 partial
 
 - **#4427 Faith Baptist Church**, Sidney — PARTIAL 2026-12-23
@@ -271,3 +293,24 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   Directories only: Plum Street Bible Church, 618 W Plum St, Wapakoneta ("Nondenominational", 419-738-3172). No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer Ronald Boyer not…
 - **#4477 Delaware Bible Church**, Delaware — PARTIAL 2026-12-23 · flags: verify_pastor
   delawarebible.org is behind a Cloudflare challenge (blocked to every fetch method). The dossier has "Scott Tiede returns to Bethel" (bethelbiblechurch.org) and a Delaware Gazette "heartfelt goodbye to Delaware", which suggest the signer has left; not confir…
+
+## RI — 1 rows, 1 partial
+
+- **#3349 Grace Orthodox Presbyterian**, Barrington — PARTIAL 2026-12-23 · flags: website_conflict, denom_verify
+  WRONG-CHURCH TRAP: the row's website (graceopcpgh.org) is Grace OPC, Pittsburgh — a different church; nothing from it is used here, and the website is cleared. The only trace of a Barrington congregation is a directory listing (ebiblestories) for "Grace Ort…
+
+## VT — 4 rows, 4 partial
+
+- **#2039 Redeemer Presbyterian Church of Burlington Vermont**, Burlington — PARTIAL 2026-12-23 · flags: denom_verify
+  The row's website (redeemerburlington.org) returns an empty page. WRONG-CHURCH TRAP: search results conflate this church with Redeemer Presbyterian, Austin (redeemerpres.org, Pastor Eric Landry) — a different church; nothing from it is used. The PCA Histori…
+- **#2040 Trinity Presbyterian Church**, St. Albans — PARTIAL 2026-12-23
+  The row's website (trinitychurchvt.org) returns an empty page. The PCA succession list: Trinity Presbyterian Church, St. Albans, "began in 1975 as Community Covenant Ch.; org. 1982", Northern New England Presbytery; pastors Gerald Yost (1975–2000), Robert J…
+- **#5077 Newbury Bible Church (Reformed SBC)**, Newbury — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed, website_removed
+  The row's website value was "https://on Face Book" — not a URL; cleared. PASTOR CONFIRMED (the Founders listing): the Baptist Paper/BCNE profile says David Scott Lee has pastored Newbury Bible Church since 2001, rebuilding after his predecessor was dismisse…
+- **#5633 Whiting Community Church**, Whiting — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed, website_removed
+  WRONG-CHURCH TRAP: the row's website wccvt.com is now a domain-for-sale page (GrayMarketers) — the church no longer owns it; cleared. The 2018 article: Cody "serves as pastor" of Whiting Community Church (62 members) and was helping plant a church in Vergen…
+
+## WA — 1 rows, 1 partial
+
+- **#3693 Seattle Lamp First Presbyterian Church (시애틀남포제일장로교회)**, Seattle — PARTIAL 2026-12-23 · flags: corrupted, denom_verify
+  MALFORMED ROW, MOVED NE -> WA: city "Location", website "https://Presbytery: Korean Southwest" (a presbytery name, not a URL), address 11508 Roosevelt Way — that is Roosevelt Way NE, Seattle, WA 98125 (the "NE" quadrant became the state). A Washington direc…

@@ -6499,3 +6499,68 @@ Queue (`data/partial-research-queue.md`): IA 1 · IN 38 · KY 77 · OH 13.
   in the sermon feed or blog). A second life issue beside abortion → **stays single_issue** under the "one extra issue is not enough" rulings.
 - #4565 Community Life Paducah: the flagged titles are hour-long Sunday livestreams with date-only descriptions; no transcript or text available →
   titles stay leads; no change.
+
+## 2026-12-23 — Batch 25: smallest states first — DC, RI, VT, NE, DE (`_apply-batch75.ts`, engine `_apply-engine.ts`)
+
+Owner direction: *"do the smallest ones first … dont stop till 200 are done"*, with SermonAudio as the fallback when YouTube
+blocks. 30 rows: **14 full, 14 partial, 2 hidden (duplicates)**. Every stance below is quoted in the row's researchNote; 19
+StanceChange rows written (actor `_apply-batch75.ts`).
+
+**New method — SermonAudio transcripts.** A broadcaster's solo page accepts `?q=` keyword search (titles + descriptions),
+and each sermon page carries a full machine transcript. So the six markers (plus magistrate, politic, homosexual,
+transgender, culture) are searched per broadcaster, and the hits are *read*, not judged by title. Helpers: `sa.py`
+(marker counts) and `sat.py` (transcript passages).
+
+**Rule used for non-petition rows.** Read to the full standard and nothing found → `limited_mission` (the 2026-08-05
+ruling: "unknown" would throw the work away). The field definition puts the confessional two-kingdoms (WSC/Escondido) view
+in `limited_mission` too.
+
+**New sub-case, for the owner — `mixed`.** Two RI congregations preach a claim on the civil order but take no corporate
+action and refuse a party line:
+- **#3772 Christ RPC (Daniel Howe):** "telling the … political authorities … that there is a new king"; "Our line cannot
+  be the same line as any given political party".
+- **#3682 PRC of RI (Reece Gordon):** prays that rulers be "nursing fathers … [to] help the advance and cause of Christ's
+  kingdom".
+
+Neither `limited_mission` (no claim on the civil order) nor `transformationalist` (action across public questions) fits,
+so they are recorded as `mixed`, with the quotes. Owner to confirm.
+
+**Findings**
+- **#4985 Christ Church DC (Christ Kirk DC)** — Wilson's CREC plant (Pastor Brooks Potteiger; Hegseth attends) →
+  `transformationalist`, `christianNationalism = affirm`, sexuality `traditional`, all on his own interview words:
+  - "We aren't afraid to engage in the culture war"
+  - "not just a Christian nation, but a Protestant one"
+  - the "LGBTQ crusade", abortion, divorce and immigration
+
+  Gender and eschatology are NOT imputed from the CREC.
+- **#3045 Providence Church** (moved **DE → MD**, Earleville) → `transformationalist` + complementarian, on its own
+  corporate words:
+  - "Christ is King, and His reign extends to all areas of our lives. Providence is a … culturally aware and legislatively
+    active church"
+  - elders are "qualified men"
+
+  The pastor appears only as "Pastor Darren", so the pastor-level check is provisional (`verify_pastor`).
+- **#3935 Christ Reformed DC (Brian Lee)** → `limited_mission` (two kingdoms: his 2018 Modern Reformation reply to Stephen
+  Wolfe; the VanDrunen and Sasse lectures).
+- **Duplicates hidden:** #5744 → #3935, and #2293 → #43 (flagged on 2026-08-06 but left approved).
+- **Complementarian on the church's own words:**
+  - #2217 Covenant OPC Barre: "elders, men elected by the congregation"
+  - #3067 Omaha Bible: "These men are appointed to the office of elder"
+- **Malformed rows:**
+  - #3693 "Seattle Lamp" was a Seattle address whose "NE" quadrant became the state → moved to WA.
+  - #3639 "Kassel Reformed" is unresolvable → `corrupted`; the owner decides whether to hide it.
+  - Both had template theologicalNotes ("Three Forms of Unity … Amillennial"), which were cleared as unsourced.
+- **Traps:**
+  - #3349's website is Grace OPC *Pittsburgh* (cleared).
+  - SermonAudio "covopc" is New Bern NC, not Barre.
+  - "Redeemer Burlington" search results are Redeemer *Austin*.
+  - #5633's domain is for sale (cleared).
+  - #5077's website was "https://on Face Book" (cleared).
+- **Partials (flag `partial_research`; `scripts/partial-research-queue.ts` now lists them too):**
+  - blank or blocked sites: #2039, #2040, #5721, #5972
+  - Facebook only: #2496
+  - no site: #5077, #5633, #3349
+  - audio-only sermons: #2111
+  - 404 belief pages: #5519
+  - possibly closed: #2286, whose last upload was June 2025
+  - #5970 Good News: its one deciding sermon, "Three Ways to Connect Faith and Politics", is YouTube-only and blocked
