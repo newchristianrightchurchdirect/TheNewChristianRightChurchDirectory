@@ -6711,3 +6711,18 @@ Bismarck found) · #2121 (Bethel OPC Carson: corrupted Fargo address/Michigan ph
   - #5259: address added.
   - #1935, #1937, #1941: denom_verify cleared (PCA Historical Center).
 - **Sites down:** eight Utah sites gave no HTTP answer on 2026-12-23 (City Presbyterian, Gospel Presbyterian, Hidden Valley, Jordan Presbyterian, New Song, Liberty Christian, FBC Moab, Reformation Baptist Cedar City). Those rows are partial or hidden.
+
+## 2026-12-23 — Owner rulings on the Batch 25-30 report (`prisma/_apply-fixes-1223b.ts`)
+
+- **Culture `mixed` confirmed** for #3772, #3682, #5593, #4744 and #2422 (no change needed).
+- **#2595 Grace Community Church, Minden. STANCE: culture → single_issue.** Owner ruling: its sermon "Don't Forget the Unborn" says abortion "should be outlawed today". StanceChange recorded.
+- **#4690 South Baptist Laconia:** `single_issue` confirmed.
+- **Eschatology on #5499, #5079 and #5448:** kept as premill (owner). Each of these statements teaches a pretribulational rapture and keeps the church distinct from Israel. Those are the dispensational markers, as opposed to historic premill.
+- **#3725 Main Post Chapel:** re-examined and stays hidden. It is an Army garrison Protestant service led by rotating chaplains, and it publishes no confession, elders or membership. The note records the reason.
+- **Duplicates proven and hidden:**
+  - #3986 → #194 Church of the Redeemer, Los Lunas: identical coordinates.
+  - #55 → #2369 Redeemer Reformed OPC: same address and pastor. rropc.org was moved to #2369.
+  - #3342 → #6549 Covenant Kapolei OPC: Redeemer OPC is the mission's earlier name. They share the SermonAudio broadcaster (Waipahu) and the Pearl City mailing address.
+  - #4951 → #4732 Heritage Reformed Christian Fellowship: same meeting place in Albion.
+  - #1939 → #6351 Corner Canyon Church: same address, 12883 S 1300 E. There is no Hidden Valley church on the PCA succession list.
+- **#1941 New Song:** the PCA succession list names Robert Ernest Binion, Jr. as pastor (2017-2019ff). Not re-confirmed.

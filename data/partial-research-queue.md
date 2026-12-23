@@ -2,7 +2,7 @@
 
 Generated 2026-12-23 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 215 rows — AK 5 (5 partial) · CT 4 (4 partial) · DE 4 (4 partial) · HI 6 (6 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · ME 7 (7 partial) · MI 7 (7 partial) · MT 5 (5 partial) · ND 4 (4 partial) · NE 4 (4 partial) · NH 5 (5 partial) · NM 7 (7 partial) · NV 9 (9 partial) · OH 13 (13 partial) · RI 1 (1 partial) · UT 10 (10 partial) · VT 4 (4 partial) · WA 1 (1 partial) · WY 4 (4 partial)
+**Totals:** 211 rows — AK 5 (5 partial) · CT 4 (4 partial) · DE 4 (4 partial) · HI 5 (5 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · ME 6 (6 partial) · MI 7 (7 partial) · MT 5 (5 partial) · ND 4 (4 partial) · NE 4 (4 partial) · NH 5 (5 partial) · NM 6 (6 partial) · NV 9 (9 partial) · OH 13 (13 partial) · RI 1 (1 partial) · UT 9 (9 partial) · VT 4 (4 partial) · WA 1 (1 partial) · WY 4 (4 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -40,12 +40,10 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#5972 Great Exchange Church**, Newark — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   The site (greatexchangechurch.org) is behind a Cloudflare check. PCA MNA: the Browns are "starting a church on Newark's southwest side, near the University of Delaware campus"; Faith Presbyterian, Wilmington lists it as a missions partner. No sermon archive…
 
-## HI — 6 rows, 6 partial
+## HI — 5 rows, 5 partial
 
 - **#3320 Trinity Church Central Oahu**, Mililani — PARTIAL 2026-12-23 · flags: denom_corrected, corrected
   The site (trinitycentraloahu.org) renders empty on 2026-12-23. The row's minister (Rev. JC Cunningham, PCA roster) is not re-confirmed. The row's theologicalNotes ("Three Forms of Unity ... Amillennial", with a pastor name) were template text with no source…
-- **#3342 Redeemer**, Waipahu — PARTIAL 2026-12-23
-  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). A "Redeemer OPC on Oahu" exists: its preacher Eli Hirtzel also serves Covenant Kapolei OPC (#6549), whose SermonAudio page…
 - **#3670 Grace Church of Kauai**, Koloa — PARTIAL 2026-12-23
   No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Only a 4684 Kuhio Hwy (Koloa) address is on the row; no URC congregation by this name was found on Kauai.
 - **#3717 Honolulu Bible Church**, Honolulu — PARTIAL 2026-12-23 · flags: corrupted
@@ -293,7 +291,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#4644 White Oak Missionary Baptist Church**, Corbin — PARTIAL 2026-12-23
   No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
 
-## ME — 7 rows, 7 partial
+## ME — 6 rows, 6 partial
 
 - **#2220 Penobscot Bay**, Bucksport — PARTIAL 2026-12-23 · flags: denom_verify
   No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Bangor Daily News (Nov. 2024): Penobscot Bay Presbyterian Church (OPC) had grown to about 45 members, meeting at the Veron…
@@ -307,8 +305,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site (hrcfmaine.com) now points to a domain-reseller page (Cloudflare block for expireddomains.com) on 2026-12-23. NCFIC listing only (Elder Chad Nickless, Waterville). It may be the same congregation as #4951 (Heritage Reformed Christian Fellowship, Al…
 - **#4950 Christ the King Church**, Belfast — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
   Christ the King Church, Belfast: "We are member church in the CREC" (its podcast). NAME FIX: the pastor is Garrett (not "Garret") Soucy. No website was found; the podcast (2025-2026 Sunday services) was not searched.
-- **#4951 Heritage Reformed Christian Fellowship**, Albion — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, name_collision
-  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). CREC roster only (Pastor Matthew Corey). See #4732 (same name, Waterville).
 
 ## MI — 7 rows, 7 partial
 
@@ -375,10 +371,8 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#5727 Island Pond Baptist Church**, Hampstead — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site (IslandPondBC.com) is behind a Cloudflare check that the renderer cannot pass; its podcast is listed (sermons to May 2026) but not searchable here. 26 N Salem Road, Hampstead (SBC). NAME SEARCH: "Kyle Lewis" was searched with the church name agains…
 
-## NM — 7 rows, 7 partial
+## NM — 6 rows, 6 partial
 
-- **#3986 Church of the Reedemer**, the Reedemer — PARTIAL 2026-12-23 · flags: corrupted
-  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The row's city field holds "the Reedemer", so its town is unknown. It may be the same congregation as #2369 (Redeemer Refo…
 - **#4669 Vanguard Reformed Church of Roswell**, Roswell — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, verify_open
   No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Vanguard Presbyterian Church roster entry (Rev. Ryan Denton). Denton is the organizing pastor of Vanguard church plants in…
 - **#4858 Canyon Bible Church**, Tijeras — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
@@ -447,14 +441,12 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#3349 Grace Orthodox Presbyterian**, Barrington — PARTIAL 2026-12-23 · flags: website_conflict, denom_verify
   WRONG-CHURCH TRAP: the row's website (graceopcpgh.org) is Grace OPC, Pittsburgh — a different church; nothing from it is used here, and the website is cleared. The only trace of a Barrington congregation is a directory listing (ebiblestories) for "Grace Ort…
 
-## UT — 10 rows, 10 partial
+## UT — 9 rows, 9 partial
 
 - **#1935 City Presbyterian**, Salt Lake City — PARTIAL 2026-12-23
   The site (citypresbyterian.org) does not respond on 2026-12-23 (empty render; no HTTP answer). The PCA Historical Center lists City Presbyterian, Salt Lake City (Northern California Presbytery), so it is PCA; a PCA succession list names Mark Peach as its pl…
 - **#1937 Gospel Presbyterian Church**, South Jordan — PARTIAL 2026-12-23
   The site (gpcutah.com) does not respond on 2026-12-23 (empty render; no HTTP answer). Directories list Gospel Presbyterian Church (PCA), meeting at the Megaplex Theater at The District, South Jordan (PO Box in Riverton), Pastor Doug (John Douglas) McNutt (P…
-- **#1939 Hidden Valley Presbyterian Church**, Draper — PARTIAL 2026-12-23 · flags: denom_verify
-  The site (hiddenvalleychurch.org) does not respond on 2026-12-23 (empty render; no HTTP answer). Directories list Hidden Valley Presbyterian Church at 12883 S 1300 E, Draper; no pastor is named. It may be the same congregation as #6351 (Corner Canyon Church…
 - **#1941 New Song Presbyterian Church**, Salt Lake City — PARTIAL 2026-12-23
   The site (newsong.org) does not respond on 2026-12-23 (empty render; no HTTP answer). New Song Presbyterian Church (PCA, organized 1999), Salt Lake City; the PCA succession list names Sam Wheatley as pastor 2000-2016. No current pastor found.
 - **#4738 Reformation Baptist Church**, Cedar City — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
