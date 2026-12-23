@@ -6422,3 +6422,35 @@ staff page, and #4542 may be the same church as #4501. The batch-72 partials (#4
 
 **Running total: 148 rows to the full standard.** Remaining approved rows still `signature_only`: OH 15 · IN 39 · KY 95 · IA 1 — the OH/IN remainder
 are all partials that need a site, a confirmed pastor, or a decision.
+
+## 2026-12-23 — Owner rulings: women-pastor denominations hidden (54 rows); RiverWind; Living Water (`_apply-hide-wo-2026-12-23.ts`)
+
+**New rule (owner, 2026-12-23):** "make sure there are no denoms that support lady pastors that arent hidden". The owner chose "Hide all of
+them" — even churches that teach male-only pastors themselves — and kept EFCA. This **replaces** the earlier rule (flag `womens_ordination`,
+row stays listed). The 54 rows are approved=false, review_nonfit and womens_ordination, with a note each; all are backed up to
+`data/hidden-womens-ordination-2026-12-23.json` and none was deleted. Policies were checked before hiding:
+- **Converge (11, incl. #15 Bethlehem Baptist):** leaves it to the local church, has not barred women from the senior pastorate, and a woman leads
+  at least one Converge church.
+- **C&MA (3, incl. #4480 Westwood Alliance by directory):** the 2023 vote lets women be ordained with the title "pastor".
+- **EPC 5 · CRC 3 · Methodist/Global Methodist/Wesleyan/Bible Methodist/ex-UMC 16 · Nazarene 2 · Assemblies of God 4 · Evangelical Covenant 2 ·
+  ABCUSA 5 · ACNA 1 · LCMC 1.** For the Bible Methodist rows, Wikipedia says the Connection "has always ordained women to the presbyterate".
+- **CCCC 1:** "Whoever is duly ordained in a local church, whether male or female, may apply to the CCCC Credentials Committee and, if qualified,
+  be recognized as ordained."
+
+**Kept, deliberately:**
+- EFCA (owner's choice).
+- **North American Baptist** (#4316): its credentialing guidelines say "the role of the Senior Pastor/leading elder is limited to men" — the
+  same class as EFCA, though NAB ordains women as associate ministers.
+- **#5700 Saint Paul's Anglican** (Reformed Episcopal Church, inside ACNA): the REC does not ordain women priests.
+- **Not established — still listed, to re-test:**
+  - #4444 Living Water — Churches of Christ in Christian Union; no Manual found online.
+  - #4419 Southside — Fellowship of Evangelical Churches.
+
+**RiverWind #4536:** the owner said "no leave riverwind" — it stays single_issue.
+
+**Living Water #4444:** the owner said "sure" — the Foothills ruling covers its abolition ministry, collaboration with other churches, mission
+trip and hosted services, so it goes single_issue → **transformationalist** (StanceChange written). The open question of whether the CCCU ordains
+women is stated in its note.
+
+**Partial tracking:** new `scripts/partial-research-queue.ts` writes `data/partial-research-queue.md` (every approved signature_only row, PARTIAL
+with reason, or UNTOUCHED). Re-run after each batch. Now: 147 rows — OH 13 (all partial) · IN 38 (all partial) · KY 95 (3 partial) · IA 1.
