@@ -6686,3 +6686,28 @@ Bismarck found) · #2121 (Bethel OPC Carson: corrupted Fargo address/Michigan ph
   - #5772: pastor is Rev. Jeff Overduin, not "Vacant".
   - #4950: pastor's name corrected to Garrett Soucy.
   - Addresses added for the PRC rows and for 2220, 3376, 4687, 4950, 5772.
+
+## 2026-12-23 — Batch 30 (UT; 25 rows; `prisma/_apply-batch80.ts`)
+
+11 rows to the full standard, 10 partial (flag `partial_research`), 4 hidden; 18 StanceChange rows. Quotes and sources are in each row's researchNote.
+
+- **#2494 First Baptist Provo** (own beliefs page). **STANCE: gender → complementarian; sexuality → traditional.** Quotes: "only qualified men may serve as pastors"; it affirms "the current version of the Baptist Faith & Message".
+- **#5079, renamed Heber Valley Bible Church** (formerly Grace Bible Church; site now hebervalleybible.org). **STANCE: gender → complementarian; sexuality → traditional; eschatology → premill.**
+  - Its own "What We Teach": women are not ordained "to the office of Elder or Pastor"; marriage "exclusively the legal union of one man and one woman"; pretribulational rapture and an earthly millennial kingdom.
+  - Pastor flagged verify_pastor: the Founders "Tim Cowell" is not on the current leadership page.
+- **#5448 Desert Ridge Baptist.** **STANCE: eschatology → premill** (premillennial reign "from Jerusalem for 1000 years", pretribulational rapture).
+  - Its "Israel's restoration to her land" is prophecy doctrine, so **Zionism is not set**.
+- **#5356 Redemption North Ogden.** **STANCE: sexuality → traditional** ("Marriage is a lifelong covenant relationship between a man and a woman"). Partial: its YouTube shorts ("Church: The Nation's True Hope, Not Government!") are unread leads.
+- **#6352 Jordan Valley Church.** Partial: its series includes "Common Kingdom Errors – Nationalism" and "The Boundaries of Civil Government". This is a likely christianNationalism → critical lead that could not be read.
+- **Hidden (duplicates):**
+  - #2131: duplicate_of:6605 (Christ OPC, Magna).
+  - #5520: duplicate_of:2494 (FBC Provo; its website field held an email).
+  - #5523: duplicate_of:5448 (already flagged).
+  - #1940: duplicate_of:6352 (Jordan Presbyterian is Jordan Valley's former name).
+- **Possible duplicate for the owner:** #1939 Hidden Valley Presbyterian vs #6351 Corner Canyon (both PCA, Draper).
+- **Data fixes:**
+  - #6605: city set to Magna, with its address.
+  - #5448: address 326 S. 600 East, St. George.
+  - #5259: address added.
+  - #1935, #1937, #1941: denom_verify cleared (PCA Historical Center).
+- **Sites down:** eight Utah sites gave no HTTP answer on 2026-12-23 (City Presbyterian, Gospel Presbyterian, Hidden Valley, Jordan Presbyterian, New Song, Liberty Christian, FBC Moab, Reformation Baptist Cedar City). Those rows are partial or hidden.

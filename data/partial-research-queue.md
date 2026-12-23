@@ -2,7 +2,7 @@
 
 Generated 2026-12-23 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 205 rows — AK 5 (5 partial) · CT 4 (4 partial) · DE 4 (4 partial) · HI 6 (6 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · ME 7 (7 partial) · MI 7 (7 partial) · MT 5 (5 partial) · ND 4 (4 partial) · NE 4 (4 partial) · NH 5 (5 partial) · NM 7 (7 partial) · NV 9 (9 partial) · OH 13 (13 partial) · RI 1 (1 partial) · VT 4 (4 partial) · WA 1 (1 partial) · WY 4 (4 partial)
+**Totals:** 215 rows — AK 5 (5 partial) · CT 4 (4 partial) · DE 4 (4 partial) · HI 6 (6 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · ME 7 (7 partial) · MI 7 (7 partial) · MT 5 (5 partial) · ND 4 (4 partial) · NE 4 (4 partial) · NH 5 (5 partial) · NM 7 (7 partial) · NV 9 (9 partial) · OH 13 (13 partial) · RI 1 (1 partial) · UT 10 (10 partial) · VT 4 (4 partial) · WA 1 (1 partial) · WY 4 (4 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -446,6 +446,29 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 
 - **#3349 Grace Orthodox Presbyterian**, Barrington — PARTIAL 2026-12-23 · flags: website_conflict, denom_verify
   WRONG-CHURCH TRAP: the row's website (graceopcpgh.org) is Grace OPC, Pittsburgh — a different church; nothing from it is used here, and the website is cleared. The only trace of a Barrington congregation is a directory listing (ebiblestories) for "Grace Ort…
+
+## UT — 10 rows, 10 partial
+
+- **#1935 City Presbyterian**, Salt Lake City — PARTIAL 2026-12-23
+  The site (citypresbyterian.org) does not respond on 2026-12-23 (empty render; no HTTP answer). The PCA Historical Center lists City Presbyterian, Salt Lake City (Northern California Presbytery), so it is PCA; a PCA succession list names Mark Peach as its pl…
+- **#1937 Gospel Presbyterian Church**, South Jordan — PARTIAL 2026-12-23
+  The site (gpcutah.com) does not respond on 2026-12-23 (empty render; no HTTP answer). Directories list Gospel Presbyterian Church (PCA), meeting at the Megaplex Theater at The District, South Jordan (PO Box in Riverton), Pastor Doug (John Douglas) McNutt (P…
+- **#1939 Hidden Valley Presbyterian Church**, Draper — PARTIAL 2026-12-23 · flags: denom_verify
+  The site (hiddenvalleychurch.org) does not respond on 2026-12-23 (empty render; no HTTP answer). Directories list Hidden Valley Presbyterian Church at 12883 S 1300 E, Draper; no pastor is named. It may be the same congregation as #6351 (Corner Canyon Church…
+- **#1941 New Song Presbyterian Church**, Salt Lake City — PARTIAL 2026-12-23
+  The site (newsong.org) does not respond on 2026-12-23 (empty render; no HTTP answer). New Song Presbyterian Church (PCA, organized 1999), Salt Lake City; the PCA succession list names Sam Wheatley as pastor 2000-2016. No current pastor found.
+- **#4738 Reformation Baptist Church**, Cedar City — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
+  The site (rbcedarcity.com) returns almost no text (28 characters) on 2026-12-23. NCFIC listing only (Interim Ministers Miguel Alfaro, Klay Klemic).
+- **#5259 LIberty Christian Church**, Sunset — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site (lccut.org) does not respond on 2026-12-23 (empty render; no HTTP answer). USA Churches: Liberty Christian Church (founded 1994), Pastor David Martin, "nondenominational that holds to the five solas of reformation theology", Sunset Square, 2465 N M…
+- **#5356 Redemption Church, North Ogden**, Pleasant View — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  Redemption Church, North Ogden (SBC; became an independent, elder-led, congregational church). Its statement: "Human beings are created by God as either male or female, distinct sexes that are biologically defined and divinely imparted"; "Marriage is a life…
+- **#5541 First Baptist Church**, Moab — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed, name_collision
+  The site (moabfirstbaptist.com) does not respond on 2026-12-23 (empty render; no HTTP answer). Founders listing only (Senior Pastor Shane O'Guin). A community-added directory lists "First Baptist Church BC" at 420 Mivida Dr, Moab; the pastor is not confirme…
+- **#6350 Brigham City Bible Church**, Brigham City — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance, pastor_vacant
+  Brigham City Bible Church ("The Bible Church – Rooted in God's Word, Reformed by His Grace"; PCA). Its home page carries a devotional text and service times; its Church Leaders page returns "This Page Does Not Exist", and the row is marked pastor_vacant.
+- **#6352 Jordan Valley Church PCA**, West Jordan — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  Jordan Valley Church (PCA; organized 2007 as Jordan Presbyterian), 3671 Old Bingham Highway, West Jordan; Westminster Confession; services translated into Spanish. (The site's missions page names supported pastors in Kenya and Hawaii — not its own staff.) Y…
 
 ## VT — 4 rows, 4 partial
 
