@@ -2,8 +2,19 @@
 
 Generated 2026-12-23 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 142 rows — DE 4 (4 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · NE 4 (4 partial) · OH 13 (13 partial) · RI 1 (1 partial) · VT 4 (4 partial) · WA 1 (1 partial)
+**Totals:** 155 rows — CT 4 (4 partial) · DE 4 (4 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · NE 4 (4 partial) · NH 5 (5 partial) · OH 13 (13 partial) · RI 1 (1 partial) · VT 4 (4 partial) · WA 1 (1 partial) · WY 4 (4 partial)
 
+
+## CT — 4 rows, 4 partial
+
+- **#4662 Cornerstone Presbyterian Church**, Northford — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Listed as Cornerstone Presbyterian Church, Northford (Vanguard Presbyterian Church; Rev. Mark Turcio). WRONG-CHURCH TRAP: …
+- **#5040 The Church of New Life**, Middlebury — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site posts the Second London Baptist Confession of 1689 as its confession. Its YouTube channel has a sermon titled "Will Your Election Inform the Upcoming Election" — the one lead on the markers; YouTube blocks the watch page and transcript from this ma…
+- **#5065 Grace Church**, South Windsor — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  Meets at Truth Baptist Church, 60 Burnham St., South Windsor, Sundays 2:30 p.m.; "We are ruled by a plurality of elders". The "What We Teach" statement has an "About the End Times" section whose text did not load (only the heading came through), so eschatol…
+- **#5627 Willington Baptist Church**, Willington — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site (willingtonbaptist.com) returns a Cloudflare 522 (origin down) on 2026-12-23, so nothing could be read. NAME SEARCH: "John Seyboth" was searched with the church name against abortion/abolition, Christian nationalism, Israel, postmillennialism, theo…
 
 ## DE — 4 rows, 4 partial
 
@@ -265,6 +276,19 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#5721 Sovereign Grace Reformed Church**, Morrill — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
   The row's website (sovereigngracereformedchurch.wordpress.com) renders empty. A directory lists "Sovereign Grace Church", 313 Jirdon Avenue, Morrill, NE 69358, (308) 247-2741, with no denomination or pastor; the RCUS roster is the only source for the RCUS l…
 
+## NH — 5 rows, 5 partial
+
+- **#2224 Jaffrey**, Jaffrey — PARTIAL 2026-12-23 · flags: verify_open
+  The row's domain (jaffreyopc.org) does not resolve on 2026-12-23. Gregory Reynolds started the Jaffrey mission before Amoskeag (2000), per Amoskeag's site; no current Jaffrey OPC listing was found. It may have closed — not confirmed.
+- **#2229 First Church Of Merrimack**, Merrimack — PARTIAL 2026-12-23
+  Congregational in government (the by-laws vest government in the members) while listed as OPC; founded as an orthodox Reformed congregationalist church (Jacob Burnap). Its YouTube channel has "Righteousness Exalts a Nation" and "The -isms of Our Day" — lead…
+- **#2239 Providence**, West Lebanon — PARTIAL 2026-12-23
+  The row's site (providencenh.org) renders empty; the officers page above is on the church's Squarespace site. Its YouTube channel (@ppcNH) could not be read from this machine and no SermonAudio archive was found, so the pastor's own output is unchecked. NAM…
+- **#2480 Faith Bible Church**, Bow — PARTIAL 2026-12-23 · flags: verify_open
+  The row's domain (faithbiblechurchnh.org) now carries "Lakes Region Reformed Resources", an information site of Baptist tracts ("The Ideal Church Would Be a Baptist Church"), not a congregation's page with services or officers. Whether Faith Bible Church, B…
+- **#5727 Island Pond Baptist Church**, Hampstead — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site (IslandPondBC.com) is behind a Cloudflare check that the renderer cannot pass; its podcast is listed (sermons to May 2026) but not searchable here. 26 N Salem Road, Hampstead (SBC). NAME SEARCH: "Kyle Lewis" was searched with the church name agains…
+
 ## OH — 13 rows, 13 partial
 
 - **#4427 Faith Baptist Church**, Sidney — PARTIAL 2026-12-23
@@ -314,3 +338,14 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 
 - **#3693 Seattle Lamp First Presbyterian Church (시애틀남포제일장로교회)**, Seattle — PARTIAL 2026-12-23 · flags: corrupted, denom_verify
   MALFORMED ROW, MOVED NE -> WA: city "Location", website "https://Presbytery: Korean Southwest" (a presbytery name, not a URL), address 11508 Roosevelt Way — that is Roosevelt Way NE, Seattle, WA 98125 (the "NE" quadrant became the state). A Washington direc…
+
+## WY — 4 rows, 4 partial
+
+- **#2093 Covenant Presbyterian Church**, Lander — PARTIAL 2026-12-23 · flags: verify_pastor
+  The site says the church seeks to "engage the culture with Reformed thinking" through "deeds of love, mercy, and justice" (and the arts), with men's, women's and Refuge (domestic-violence support) ministries. Current pastor not established: the PCA successi…
+- **#2095 Northwoods Presbyterian Church**, Cheyenne — PARTIAL 2026-12-23 · flags: verify_pastor
+  PCA, Cheyenne; hosts the Cheyenne Reformation Conference and a family-worship page. The current pastor is not established: the row's "Denlinger" is not found by search; Milan Norgauer was pastor 2009-2019+ (PCA records) and Tim Van Lant hosts the podcast. T…
+- **#2904 Sovereign Grace Church**, Evansville — PARTIAL 2026-12-23 · flags: family_integrated
+  The site (sovereigngracechurch.com) sits behind a browser security check that the renderer cannot pass (2026-12-23); no SermonAudio broadcaster found for an Evansville, WY church (the Sovereign Grace Bible Church on SermonAudio is in Worland). NAME SEARCH: …
+- **#3604 Casper Reformed Presbyterian Church**, Evansville — PARTIAL 2026-12-23 · flags: denom_verify, verify_open
+  The site (casperrpchurch.org) renders empty. The RPCNA home-missions page lists Laramie as the only RPCNA congregation in Wyoming; Sam McCracken planted in Casper in 2014 (his SermonAudio speaker page). The work may have closed or merged — not confirmed.

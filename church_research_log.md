@@ -6564,3 +6564,30 @@ so they are recorded as `mixed`, with the quotes. Owner to confirm.
   - 404 belief pages: #5519
   - possibly closed: #2286, whose last upload was June 2025
   - #5970 Good News: its one deciding sermon, "Three Ways to Connect Faith and Politics", is YouTube-only and blocked
+
+## 2026-12-23 — Batch 26 (`_apply-batch76.ts`): smallest states — CT, WY, NH (18 full, 13 partial, 1 duplicate hidden)
+
+Method as Batch 25 (site + SermonAudio marker searches with transcripts where YouTube is blocked + pastor name searches). Rows read to the full
+standard with nothing on the markers → `limited_mission` (2026-08-05 ruling).
+
+**Stance findings (quoted in each researchNote; StanceChange rows written):**
+- **#4690 South Baptist, Laconia NH** → abolitionStance **pro_abolition**, culturalEngagement **single_issue**. Senior Pastor Johnathan Brown,
+  "Applying God's Law to the Abortion Heresy" (Jan. 19, 2025): abortion "should be legally punishable by death ... It also includes the mother";
+  "we support End Abortion Now, an abolitionist ministry"; "support ... abolitionist politicians". Abortion is the only public question found →
+  single_issue under the "one extra issue is not enough" rulings.
+- **#4904 Calvary Baptist, Preston CT** → eschatology **dispensational** (its own statement: pre-tribulation rapture, Daniel's 70th week, 1,000-year earthly reign).
+- **#2094 Harvest Reformed, Gillette WY** → sexuality **traditional** (Caleb Nelson, "Honoring Marriage", 2025: no honor "to notions of homosexual [marriage]").
+- **#3661 Christ Reformed RCUS, Casper WY** → sexuality **traditional** (Matt Powell, "Male and Female", 2023: Pride month celebrates "that which the Lord calls abomination"); address "10:00 AM" fixed to 600 West 21st St; verify_pastor (Powell vs Rev. Jim West).
+- **#2951 Trinity Bible, Powell WY** → limited_mission: founding pastor Don Thomas, "Changing the Culture" (2016): "We are not called by God to transform America into a moral majority".
+- limited_mission (read, negative): #2114, #5965, #5966, #5967 (pastor_vacant), #5968, #3649, #6617, #2221, #2227, #5031, #5532, #6198, #6199.
+
+**Hidden:** #2129 Grace Reformed Fellowship, Lander → duplicate_of:6617 (same 125 Market St; backup data/hidden-nonfit-2026-12-23-2129.json).
+#6617's address corrected to 125 Market St, Lander.
+
+**Partial (13), reasons in each note:** #4662 (no site; SermonAudio "cornerstonepca" is a different church) · #5040 (deciding YouTube sermon
+"Will Your Election Inform the Upcoming Election" unreadable) · #5065 (End Times section did not load) · #5627 (site down, 522) · #2093 (pastor
+unknown after 2025 search) · #2095 (pastor unknown) · #2904 (security check) · #3604 (site empty; may be closed, verify_open) · #2224 (domain
+gone, verify_open) · #2229 (YouTube leads "Righteousness Exalts a Nation", "The -isms of Our Day" unreadable) · #2239 (pastor Aaron Mize found;
+output unchecked) · #2480 (domain now a tract site, verify_open) · #5727 (Cloudflare).
+
+**Checks:** _apply-check PASS — 18 full, 13 partial, 1 hidden, no bad rows, no NUL, 22 StanceChange rows matching the intended values.
