@@ -6591,3 +6591,34 @@ gone, verify_open) · #2229 (YouTube leads "Righteousness Exalts a Nation", "The
 output unchecked) · #2480 (domain now a tract site, verify_open) · #5727 (Cloudflare).
 
 **Checks:** _apply-check PASS — 18 full, 13 partial, 1 hidden, no bad rows, no NUL, 22 StanceChange rows matching the intended values.
+
+## 2026-12-23 — Batch 27 (`_apply-batch77.ts`): smallest states — AK, MT, ND (25 full, 14 partial, 3 duplicates hidden)
+
+Method as Batches 25-26. Founders-listed Danvers/Nashville affirmations (the church's own voluntary record) set complementarian/traditional, as in
+Batches 21-23. Read-and-negative rows → `limited_mission`.
+
+**Put to the owner — two new `mixed` rows (Dallas affirmation vs. claims on the civil order), coded the way #4540 Aletheia was ruled:**
+- **#5593 Hillside Baptist, Dickinson ND:** Pastor Rob Grunden's written testimony to the ND Legislature for HCR 3020 (Feb. 13, 2025): Christ's
+  authority is "not limited to spiritual realms but encompassing civil governance"; "a call for civil acknowledgment of His sovereignty"; "we
+  strengthen our cultural and national identity" → **christianNationalism sympathetic**; complementarian/traditional (Founders: Danvers, Nashville);
+  culturalEngagement **mixed** because its Founders listing records the Dallas Statement.
+- **#4744 Christ Canyon Fellowship, Martin City MT:** its own Cultural Vision: "There is no higher or better standard than Scripture to base ...
+  public (civil laws) ethics" (→ **theonomy sympathetic**), "Political Project", "strategic resistance" against "statism" and abortion; wives'
+  "mission" is the husband's household (household headship only → complementarian, patriarchy NOT set); affirms Danvers, Nashville, Dallas,
+  Frankfurt → complementarian/traditional; culturalEngagement **mixed** (Dallas).
+
+**Other stance findings:** #3731 Agape Fellowship (own BF&M 2000 + Nashville → complementarian/traditional; it is in Palmer, verify_address) ·
+#4848 Capitol Heights Baptist, Bismarck (sexuality traditional from "Transgender Confusion", 2023) · complementarian/traditional from Founders
+Danvers+Nashville: #5294, #5342, #3184, #5473, #4703, #5058, #5182 · complementarian (Danvers only): #5244 (verify_pastor: Overbeek reported
+moving to Palmer as field director), #5629 (partial). limited_mission (read, negative): #3314, #3315, #3367, #3664, #5042, #5263, #5689, #5718
+(moved Manhattan → Belgrade, RCUS plant; Rev. Orrie Oosthuizen), #5751, #2127, #5710, #5711, #6196.
+
+**Hidden (duplicates, backups in data/):** #3885 → duplicate_of:5751 (Covenant Reformed Missoula) · #3630 → duplicate_of:5710 (Grace Reformed
+Dickinson, "formerly First Reformed Church") · #3644 → duplicate_of:5711 (Christ Reformed Minot, "formerly Harvest Reformed Church").
+
+**Partial (14):** #3313 (site empty; template theo cleared) · #4716, #4726 (no site) · #4917 (CREC Fairbanks: website added, no pastor named;
+postmill-leaning mission language recorded, eschatology not set) · #5629 (pastor unconfirmed) · #3874 (NRC Choteau, vacant, verify_open) · #4724 (403)
+· #5395 (site empty; same Founders pastor as #5042) · #6422 (site empty; possibly #5473, not merged) · #6443 (no site) · #2118 (no OPC Bethel in
+Bismarck found) · #2121 (Bethel OPC Carson: corrupted Fargo address/Michigan phone fixed to 601 Grant St 58529) · #3859 (Facebook only) · #4008 (corrupted).
+
+**Checks:** _apply-check PASS — 25 full, 14 partial, 3 hidden, no bad rows, no NUL, 50 StanceChange rows matching the intended values.

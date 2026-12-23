@@ -2,8 +2,21 @@
 
 Generated 2026-12-23 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 155 rows — CT 4 (4 partial) · DE 4 (4 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · NE 4 (4 partial) · NH 5 (5 partial) · OH 13 (13 partial) · RI 1 (1 partial) · VT 4 (4 partial) · WA 1 (1 partial) · WY 4 (4 partial)
+**Totals:** 169 rows — AK 5 (5 partial) · CT 4 (4 partial) · DE 4 (4 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · MT 5 (5 partial) · ND 4 (4 partial) · NE 4 (4 partial) · NH 5 (5 partial) · OH 13 (13 partial) · RI 1 (1 partial) · VT 4 (4 partial) · WA 1 (1 partial) · WY 4 (4 partial)
 
+
+## AK — 5 rows, 5 partial
+
+- **#3313 Anchorage New Life Presbyterian Church**, Anchorage — PARTIAL 2026-12-23 · flags: denom_corrected, corrected
+  The row's site (newlifechurchak.org) renders empty on 2026-12-23. The row's minister (Rev. Yong Dok Pak, PCA roster) is not re-confirmed. The theologicalNotes ("Three Forms of Unity ... Amillennial. Pastor Young Duk Pak.") were template text that contradict…
+- **#4716 Denali Center Assembly**, Fairbanks — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). NCFIC network listing only (Elder Luke Szklarz; 1510 19th Avenue, Fairbanks).
+- **#4726 Palmer Christian Fellowship**, Palmer — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). NCFIC network listing only (Pastor James Buckingham; Elders Mark Bauer, Al Beiler, Jim Buckingham; 12001 East Helen Drive,…
+- **#4917 Covenant Reformed Church**, Fairbanks — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
+  WEBSITE ADDED (the row had none): crcfairbanks.com, from the CREC presbytery directory. Confession: the creeds, the Westminster Confession and the CREC Book of Memorials. Its own words: "to behold Christ in worship, to build His church ... and to bless the …
+- **#5629 1st Baptist church North Pole**, North Pole — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed, verify_pastor
+  The church's Founders Ministries listing (its own voluntary record) affirms the Danvers Statement → GENDER SET TO complementarian. Its Founders listing also records the Dallas Statement on Social Justice and the Gospel. The site (1,657 characters) lists onl…
 
 ## CT — 4 rows, 4 partial
 
@@ -264,6 +277,30 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   KENTUCKY SECRETARY OF STATE FILINGS: an older profile lists Dwayne Bryan as registered agent; 2022/2024 filings list others. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The K…
 - **#4644 White Oak Missionary Baptist Church**, Corbin — PARTIAL 2026-12-23
   No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+
+## MT — 5 rows, 5 partial
+
+- **#3874 Netherlands Reformed Congregation**, Choteau — PARTIAL 2026-12-23 · flags: website_removed, verify_open
+  No website (flag website_removed). The Netherlands Reformed Congregations' membership table lists "Choteau, Montana | Far West | 24 | 24 | 24 | vacant" (2014-2016) — the congregation exists in the denomination's records, without a minister; no current listi…
+- **#4724 Logos Church**, Dillon — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated, founders_listed
+  The site (logosdillon.com) returns 403 Forbidden to the renderer on 2026-12-23. NCFIC listing: Elders Jacob Calhoun, Mike Dunn, Phil Saville; Founders listing records the Chicago Statement only. NAME SEARCH: "Jacob Calhoun" was searched with the church name…
+- **#5395 Wicks Lane Baptist Church**, Billings — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site (wickslanebaptist.com) renders empty on 2026-12-23; directories list Wicks Lane Baptist at 1605 Bench Blvd, Billings. The Founders listing's pastor, Kevin Hullinger, is the named pastor of #5042 Providence Bible Church — whether he serves both, or …
+- **#6422 Grace Church Montana**, Stevensville — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  The row's site (gracechurchmissoula.org) renders empty on 2026-12-23. The row gives 4241 Illinois Bench Rd, Stevensville; it may be another listing of #5473 Grace Church Montana (Lolo, gracechurchmt.com), but no shared address or officer was found, so it is…
+- **#6443 First Bible Presbyterian Church of Kalispell**, Kalispell — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). A directory gives First Bible Presbyterian Church of Kalispell at 344 5th Ave W. The row's minister (James Huff, BPC roste…
+
+## ND — 4 rows, 4 partial
+
+- **#2118 Bethel**, Bismarck — PARTIAL 2026-12-23 · flags: denom_verify
+  No website. The row ("Bethel", OPC, 615 E Turnpike Ave, Bismarck) is not matched by any OPC listing found; the OPC's Bethel congregation is in Carson (#2121). Possibly a mis-located copy — not confirmed.
+- **#2121 Bethel**, Carson — PARTIAL 2026-12-23 · flags: denom_verify, corrupted
+  ADDRESS FIXED: the row had 2702 30th Ave S, 58103 (a Fargo ZIP) and a (616) Michigan phone; the OPC directory gives 601 Grant Street, Carson, ND 58529, (701) 622-3907. Its sermons are said to be on SermonAudio, but the broadcaster was not identified.
+- **#3859 Salem Reformed Church**, Ashley — PARTIAL 2026-12-23 · flags: denom_corrected, corrected
+  The only web presence is a Facebook page (facebook.com/SalemReformed), which cannot be read from this machine. RCUS, Ashley.
+- **#4008 Valley Community Fellowship Ch**, Mark Hogan — PARTIAL 2026-12-23 · flags: corrupted
+  MALFORMED ROW: city and address are both "Mark Hogan" (a person's name) and there is no website; the "Pastor Mark Hogan" theologicalNotes were template text and are cleared. The congregation could not be identified.
 
 ## NE — 4 rows, 4 partial
 
