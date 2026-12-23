@@ -6659,3 +6659,30 @@ Bismarck found) · #2121 (Bethel OPC Carson: corrupted Fargo address/Michigan ph
   - #3993 Santa Teresa: PC(USA) per Church Trends PIN 10941, so womens_ordination.
   - #3725 Main Post Chapel, Schofield Barracks: review_nonfit, military chapel. Owner to confirm.
 - **Possible duplicates for the owner:** #3986 vs #2369; #3342 vs #6549.
+
+## 2026-12-23 — Batch 29 (MI, ME; 38 rows; `prisma/_apply-batch79.ts`)
+
+22 rows to the full standard, 14 partial (flag `partial_research`), 2 hidden; 27 StanceChange rows. Quotes and sources are in each row's researchNote.
+
+- **#5147 Princeton Baptist** (own statement). **STANCE: gender → complementarian** (elders are "men called to ... the ministry of the word"); **sexuality → traditional** (marriage "between a woman and a man"; altering one's gender rejects God's right as Creator). Pastor flagged verify_pastor.
+- **#5002 Redeemer Fellowship, Richmond.** **STANCE: gender → complementarian** ("led by a plurality of biblically qualified men who hold the office of pastor").
+- **Premill (own statement):** #5322 Calvary Webberville ("personal, visible, and premillennial return"); #5004 Spruce Creek ("personal and premillennial and imminent coming").
+- **Protestant Reformed rows (6410-6414, 6418):**
+  - The rows had no websites. Each congregation's SermonAudio page is set as its website, and the addresses come from those pages.
+  - Marker scans are clean. The hits were Fifth/Sixth Commandment and "civil authority" sermons and a 2015 "Cultural Mandate" exposition.
+  - #6416 and #6417 are partial (no archive found).
+- **Political-titled sermons read and found non-programmatic:**
+  - #5400 "Government Authority and Heavenly Citizens" (2024).
+  - #6123 "Jesus Gets Political" (2018, a former pastor).
+- **Leads left open (partial):**
+  - #6124 New City Fellowship GR: "Jesus + Justice Conference | The Biblical Call to Action".
+  - #2231 Second Parish: "COVID, Church and the State" interview.
+- **Trap:** #4687 Countryside Bible Jonesville is not countrysidebible.org (Southlake TX).
+- **Hidden:**
+  - #2222: duplicate_of:3376 (same site, gracereformedopc.org).
+  - #4667 Bentheim Reformed, Hamilton MI: its own site says it is a member of the Alliance of Reformed Churches (not Vanguard), and the ARC permits women's ordination, so womens_ordination.
+- **Possible duplicate for the owner:** #4732 (Waterville) vs #4951 (Albion), both "Heritage Reformed Christian Fellowship" (CREC).
+- **Data fixes:**
+  - #5772: pastor is Rev. Jeff Overduin, not "Vacant".
+  - #4950: pastor's name corrected to Garrett Soucy.
+  - Addresses added for the PRC rows and for 2220, 3376, 4687, 4950, 5772.

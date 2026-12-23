@@ -2,7 +2,7 @@
 
 Generated 2026-12-23 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 191 rows — AK 5 (5 partial) · CT 4 (4 partial) · DE 4 (4 partial) · HI 6 (6 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · MT 5 (5 partial) · ND 4 (4 partial) · NE 4 (4 partial) · NH 5 (5 partial) · NM 7 (7 partial) · NV 9 (9 partial) · OH 13 (13 partial) · RI 1 (1 partial) · VT 4 (4 partial) · WA 1 (1 partial) · WY 4 (4 partial)
+**Totals:** 205 rows — AK 5 (5 partial) · CT 4 (4 partial) · DE 4 (4 partial) · HI 6 (6 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · ME 7 (7 partial) · MI 7 (7 partial) · MT 5 (5 partial) · ND 4 (4 partial) · NE 4 (4 partial) · NH 5 (5 partial) · NM 7 (7 partial) · NV 9 (9 partial) · OH 13 (13 partial) · RI 1 (1 partial) · VT 4 (4 partial) · WA 1 (1 partial) · WY 4 (4 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -292,6 +292,40 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   KENTUCKY SECRETARY OF STATE FILINGS: an older profile lists Dwayne Bryan as registered agent; 2022/2024 filings list others. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The K…
 - **#4644 White Oak Missionary Baptist Church**, Corbin — PARTIAL 2026-12-23
   No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+
+## ME — 7 rows, 7 partial
+
+- **#2220 Penobscot Bay**, Bucksport — PARTIAL 2026-12-23 · flags: denom_verify
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Bangor Daily News (Nov. 2024): Penobscot Bay Presbyterian Church (OPC) had grown to about 45 members, meeting at the Veron…
+- **#2225 Limington**, Limington — PARTIAL 2026-12-23
+  Limington OPC (first pastor called 1793), Limington; Westminster Standards. Its missions page says "we support Pastor Rick Daniels as he teaches at African Reformed Theological Seminary in Uganda"; who preaches locally is not stated, and no sermon archive w…
+- **#2231 Second Parish**, Portland — PARTIAL 2026-12-23
+  Second Parish Presbyterian Church (OPC), Portland. Its site has long teaching pages (pastoral epistles, faith and work, missional discipleship), but its "Our Leaders" page did not render names on 2026-12-23. YouTube (5 videos) includes "COVID, Church and th…
+- **#2236 Skowhegan**, Skowhegan — PARTIAL 2026-12-23 · flags: denom_verify
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). OPC minister records list Harold Leonard Dorman as pastor of Skowhegan OPC (formerly Cornville) from 1958 to 2014; no curr…
+- **#4732 Heritage Reformed Christian Fellowship**, Waterville — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
+  The site (hrcfmaine.com) now points to a domain-reseller page (Cloudflare block for expireddomains.com) on 2026-12-23. NCFIC listing only (Elder Chad Nickless, Waterville). It may be the same congregation as #4951 (Heritage Reformed Christian Fellowship, Al…
+- **#4950 Christ the King Church**, Belfast — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
+  Christ the King Church, Belfast: "We are member church in the CREC" (its podcast). NAME FIX: the pastor is Garrett (not "Garret") Soucy. No website was found; the podcast (2025-2026 Sunday services) was not searched.
+- **#4951 Heritage Reformed Christian Fellowship**, Albion — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, name_collision
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). CREC roster only (Pastor Matthew Corey). See #4732 (same name, Waterville).
+
+## MI — 7 rows, 7 partial
+
+- **#4687 Countryside Bible Church**, Jonesville — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
+  The row's site (cbcjonesville.org) renders empty on 2026-12-23. WRONG-CHURCH TRAP: countrysidebible.org is Countryside Bible Church, Southlake, Texas (The Master's Seminary links), not this church. Podcast listings for "Countryside Bible Church (Jonesville,…
+- **#4824 Living Water Bible Church**, Muskegon — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
+  The site (livingwater-bc.com) returns almost no text (16 characters) on 2026-12-23. NCFIC listing only (Pastor John Davidson; Elders Brad Olson, Jason Van Andel).
+- **#4828 Rain Bible Church**, Highland — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
+  The site (rainbiblechurch.com) renders empty on 2026-12-23. NCFIC listing only (Pastor Mark Pyenta).
+- **#6124 New City Fellowship**, Grand Rapids — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  PCA, Grand Rapids (Westminster Confession). YouTube: abortion 1 — "JESUS + JUSTICE CONFERENCE | THE BIBLICAL CALL TO ACTION | PROMO"; abolish, millennium, theonomy, patriarchy, election 0; "Israel" 20 and "nation" 16 are Genesis/Exodus expositions (Mika Edm…
+- **#6416 Providence Protestant Reformed Church**, Jenison — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance, denom_verify
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). A 2023 podcast page names Rev. Martyn McGeown as pastor of Providence PRC, Jenison; no SermonAudio page for it was found (…
+- **#6417 Southeast Protestant Reformed Church**, Wyoming — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance, denom_verify
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The PRCA directory lists Southeast PRC at 5539 Byron Center Ave SW, Wyoming, with Rev. J. (Jacob) Maatman as contact (past…
+- **#6421 Iglesia Biblica de la Gracia, Grand Rapids**, Kentwood — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  Iglesia Bíblica de la Gracia, Grand Rapids (Spanish-language; Reformed Baptist Network). Its SermonAudio page (ibggr) loads, but the marker scan returned nothing usable; no pastor is named.
 
 ## MT — 5 rows, 5 partial
 
