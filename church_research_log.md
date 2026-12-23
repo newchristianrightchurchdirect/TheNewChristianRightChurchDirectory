@@ -6622,3 +6622,40 @@ postmill-leaning mission language recorded, eschatology not set) · #5629 (pasto
 Bismarck found) · #2121 (Bethel OPC Carson: corrupted Fargo address/Michigan phone fixed to 601 Grant St 58529) · #3859 (Facebook only) · #4008 (corrupted).
 
 **Checks:** _apply-check PASS — 25 full, 14 partial, 3 hidden, no bad rows, no NUL, 50 StanceChange rows matching the intended values.
+
+## 2026-12-23 — Batch 28 (NM, HI, NV; 50 rows; `prisma/_apply-batch78.ts`)
+
+24 rows to the full standard, 22 partial (flag `partial_research`), 4 hidden; 48 StanceChange rows. Quotes and sources are in each row's researchNote.
+
+- **#2422 Community Bible Church, Reno.** **STANCE: theonomy → sympathetic; eschatology → amill; culturalEngagement → mixed (owner to confirm).**
+  - Its 7-part class "Fighting the Culture War" (2021), Part 7 "Church and State" (Keller Hackbusch): "our only hope is if God's word and God's law as the basis of our government and our civil laws"; "The church and the government both must be submitted to God's law"; "we need to be prepared to disobey and to resist ungodly laws".
+  - Akash Sant Singh, "The Millennium" (2022): "we are actually in the millennium".
+  - No action was found, so it is not transformationalist.
+- **#2595 Grace Community Church, Minden (Brian Borgman).** **STANCE: eschatology → amill** ("The Millennium", 2023).
+  - "Don't Forget the Unborn" (Nov. 10, 2024): abortion "should be outlawed today".
+  - One sermon only, so culturalEngagement is not set. Owner to decide.
+- **Complementarian/traditional from the church's own statement:**
+  - #5152 Kailua Baptist ("only men can fill the office of pastor"; "husbands must lead").
+  - #3727 Central Baptist Honolulu ("we uphold the 2000 BFM as our official Statement of Faith").
+  - #5665 FBC Ely ("Our beliefs:" linked to the BF&M 2000).
+  - #5499 City of Faith Santa Fe (men as elders; Nashville). It also gets **eschatology → premill** (pretribulational rapture, millennial kingdom on earth).
+- **Complementarian only:** #4771 Grace Community Las Cruces, from its Elder Affirmation ("Women are not to fill the role of pastor-elder").
+- **Premill:** #5579 Vertical Church ABQ ("personal, premillennial, and imminent return").
+- **Founders Danvers + Nashville (complementarian/traditional):**
+  - #5552, #5439 (+Dallas), #2875 (+Dallas), #5598.
+  - #5062 (+Dallas) is partial because its site is down.
+  - #5215 has Nashville only (traditional). It is partial because the YouTube lead "Baby Saved From Abortion!" could not be read.
+- **#3723 Berean Bible Hilo.** Read "Arab-Israeli Conflict" (2023): "are we supposed to always side with them in political conflict? Probably not." **Zionism not set.**
+- **Template theo cleared:** 3319, 3320, 3321, 3717, 3723, 3724 (TFU/Amillennial with stale pastors on PCA, Bible and Baptist churches).
+  - #3727 and #2595: theo rewritten, because the old notes named former pastors.
+- **Row data fixed:**
+  - #2369 renamed Redeemer Reformed OPC (SermonAudio "riorancho"; Hilton Garden Inn, Rio Rancho).
+  - #3321: address fixed.
+  - #3717: city and address fixed.
+  - #5665, #5261, #6446, #2240, #6573: addresses added.
+- **Hidden:**
+  - #2253: duplicate_of:6574.
+  - #3318: duplicate_of:6058 (same pastor, Kenneth Kang).
+  - #3993 Santa Teresa: PC(USA) per Church Trends PIN 10941, so womens_ordination.
+  - #3725 Main Post Chapel, Schofield Barracks: review_nonfit, military chapel. Owner to confirm.
+- **Possible duplicates for the owner:** #3986 vs #2369; #3342 vs #6549.

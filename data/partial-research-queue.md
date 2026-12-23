@@ -2,7 +2,7 @@
 
 Generated 2026-12-23 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 169 rows — AK 5 (5 partial) · CT 4 (4 partial) · DE 4 (4 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · MT 5 (5 partial) · ND 4 (4 partial) · NE 4 (4 partial) · NH 5 (5 partial) · OH 13 (13 partial) · RI 1 (1 partial) · VT 4 (4 partial) · WA 1 (1 partial) · WY 4 (4 partial)
+**Totals:** 191 rows — AK 5 (5 partial) · CT 4 (4 partial) · DE 4 (4 partial) · HI 6 (6 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · MT 5 (5 partial) · ND 4 (4 partial) · NE 4 (4 partial) · NH 5 (5 partial) · NM 7 (7 partial) · NV 9 (9 partial) · OH 13 (13 partial) · RI 1 (1 partial) · VT 4 (4 partial) · WA 1 (1 partial) · WY 4 (4 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -39,6 +39,21 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   About page: "Where the patterns of Christ's Kingdom resonate as a joyous alternative to the noise of our cultural moment"; "We want to be people who can tell God's story with as much clarity and passion as others might bring to sports, finance, or politics"…
 - **#5972 Great Exchange Church**, Newark — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   The site (greatexchangechurch.org) is behind a Cloudflare check. PCA MNA: the Browns are "starting a church on Newark's southwest side, near the University of Delaware campus"; Faith Presbyterian, Wilmington lists it as a missions partner. No sermon archive…
+
+## HI — 6 rows, 6 partial
+
+- **#3320 Trinity Church Central Oahu**, Mililani — PARTIAL 2026-12-23 · flags: denom_corrected, corrected
+  The site (trinitycentraloahu.org) renders empty on 2026-12-23. The row's minister (Rev. JC Cunningham, PCA roster) is not re-confirmed. The row's theologicalNotes ("Three Forms of Unity ... Amillennial", with a pastor name) were template text with no source…
+- **#3342 Redeemer**, Waipahu — PARTIAL 2026-12-23
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). A "Redeemer OPC on Oahu" exists: its preacher Eli Hirtzel also serves Covenant Kapolei OPC (#6549), whose SermonAudio page…
+- **#3670 Grace Church of Kauai**, Koloa — PARTIAL 2026-12-23
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Only a 4684 Kuhio Hwy (Koloa) address is on the row; no URC congregation by this name was found on Kauai.
+- **#3717 Honolulu Bible Church**, Honolulu — PARTIAL 2026-12-23 · flags: corrupted
+  CITY AND ADDRESS FIXED: the city field held "Sunday School AM" and the address "1689 LBC Street" (scraped text); the church name gives Honolulu. The site (honolulubiblechurch.org) renders empty on 2026-12-23. The row's theologicalNotes ("Three Forms of Unit…
+- **#3724 Grace Church Kalama Valley**, Honolulu — PARTIAL 2026-12-23
+  The site (gckv.org) renders empty on 2026-12-23. The row's theologicalNotes ("Three Forms of Unity ... Amillennial", with a pastor name) were template text with no source that does not fit this church, so they are cleared.
+- **#6058 Hawaii Central Presbyterian Church**, Honolulu — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  The site (hawaiicpc.org) is in Korean and only its privacy page rendered on 2026-12-23. Rev. Kenneth Kang (PCA roster) is not re-confirmed from the site. #3318 (a duplicate of this church under a URC label) is hidden in this batch.
 
 ## IA — 1 rows, 0 partial
 
@@ -325,6 +340,44 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The row's domain (faithbiblechurchnh.org) now carries "Lakes Region Reformed Resources", an information site of Baptist tracts ("The Ideal Church Would Be a Baptist Church"), not a congregation's page with services or officers. Whether Faith Bible Church, B…
 - **#5727 Island Pond Baptist Church**, Hampstead — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site (IslandPondBC.com) is behind a Cloudflare check that the renderer cannot pass; its podcast is listed (sermons to May 2026) but not searchable here. 26 N Salem Road, Hampstead (SBC). NAME SEARCH: "Kyle Lewis" was searched with the church name agains…
+
+## NM — 7 rows, 7 partial
+
+- **#3986 Church of the Reedemer**, the Reedemer — PARTIAL 2026-12-23 · flags: corrupted
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The row's city field holds "the Reedemer", so its town is unknown. It may be the same congregation as #2369 (Redeemer Refo…
+- **#4669 Vanguard Reformed Church of Roswell**, Roswell — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, verify_open
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Vanguard Presbyterian Church roster entry (Rev. Ryan Denton). Denton is the organizing pastor of Vanguard church plants in…
+- **#4858 Canyon Bible Church**, Tijeras — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
+  The site (CanyonBible.org) returns almost no text (131 characters) on 2026-12-23. NCFIC network listing only (Elder William Butler; 1342 NM 333, Suite D, Tijeras).
+- **#5186 Mountain View Baptist Church**, Roswell — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  Reformed Baptist, 206 E. Charleston Rd, Roswell. Its beliefs page: "we have come to adopt the 1689 London Baptist Confession of Faith as our primary statement of faith." The site names no pastor (the Founders listing says "N/A"), and its sermon page was not…
+- **#5261 Riverside Baptist Church**, Albuquerque — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  Riverside Baptist Church (est. 1943), 1601 Bridge Blvd. SW, Albuquerque. Its site posts a preaching schedule (Romans 12-14 through December 2026, with SermonAudio links), but the pastor is not named on the home page, and the Founders listing's "Jerry Minor"…
+- **#6446 Providence Bible Presbyterian Church**, Albuquerque — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  WEBSITE ADDED: its SermonAudio page. Providence Presbyterian Church, a Bible Presbyterian congregation that began in 1984 as a PCA mission (formerly Northeast PC). SERMONAUDIO (broadcaster "ppcpca", 1285 sermons): searched for abortion, abolish, nation, Isr…
+- **#6573 Albuquerque Reformed Church**, Albuquerque — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  Albuquerque Reformed Church, "a particular congregation of the Orthodox Presbyterian Church", Autry Plaza, 1330 San Pedro Dr. NE, Suite 112 (Bible study 9:30, worship 11, Wednesday prayer 7 pm). Its leadership page rendered only the welcome text on 2026-12-…
+
+## NV — 9 rows, 9 partial
+
+- **#2240 Grace**, Battle Mountain — PARTIAL 2026-12-23 · flags: website_removed
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). A directory lists Grace Presbyterian Church (OPC), 45 E. 4th St, Battle Mountain, in the former St. Andrew's Episcopal bui…
+- **#2512 First Baptist Church of the Lakes**, Las Vegas — PARTIAL 2026-12-23 · flags: founders_listed
+  The site (fbclakes.org) renders empty on 2026-12-23. Founders listing only (Pastor Vladimir Rios Santos; 9125 Spring Mountain Road).
+- **#2816 Reconciled Church**, Las Vegas — PARTIAL 2026-12-23
+  Reconciled Church, 3080 S. Durango Dr. Suite 105, Las Vegas. Leaders read from its site; its beliefs page and sermons were not read.
+- **#3961 Korean American Calvery**, Clark County — PARTIAL 2026-12-23 · flags: city_is_county
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The row's city is "Clark County" and its address field holds "Korean". No Korean American Calvary church with a Reformed l…
+- **#4955 Reformed Church of the Sierras**, Carson City — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). CREC import row; no CREC congregation by this name in Carson City was found.
+- **#5062 King&#8217;s Cross Church**, Las Vegas — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site (kingscrosslv.com) returns a Cloudflare error (1014) on 2026-12-23. Founders listing: Other Pastor/Elder David DeWoody. The church's Founders Ministries listing (its own voluntary record) affirms the Danvers and Nashville Statements → GENDER SET TO…
+- **#5215 Redeemer Community Church**, Las Vegas — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  1717 Bonita Ave, Las Vegas. The church's Founders Ministries listing (its own voluntary record) affirms the Nashville Statement → SEXUALITY SET TO traditional (Danvers is not affirmed). A YouTube title, "Updated: Baby Saved From Abortion!", is a lead about …
+- **#5737 Orovada Community Church**, Orovada — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Founders listing only (Senior Pastor "Shelley Alan Gale"; PO Box 56, Orovada). A 2016 missionary blog says the church was …
+- **#6490 Great Basin RP Church**, Reno — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  Great Basin RP, 9725 S Virginia St, Reno (RPCNA, Pacific Coast Presbytery). No website; bulletins found are from 2021-2023. The RPCNA Testimony was not applied as a stance (no stance from the denomination). Sermons were not searched.
 
 ## OH — 13 rows, 13 partial
 
