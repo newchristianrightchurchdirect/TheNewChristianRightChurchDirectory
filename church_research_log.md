@@ -6233,3 +6233,68 @@ Limits: titles were read and channels searched; nothing was listened to. Foothil
 search on James Pilcher dropped his name.
 
 **Running total: 96 rows to the full standard.** Queue 219 → 209. Remaining: KY 105 · OH 38 · IN 66.
+
+## 2026-12-23 — Batches 20–21 (scripts `_apply-batch70.ts`, `_apply-batch71.ts`): 20 rows to the full standard
+
+**Owner ruling (2026-12-23, "sure make them transformative"):** for **#4451 Foothills Reformed**, the church's own public
+speech across several questions (its "Civic-minded" distinctive, its podcast on elections, feminism, LGBTQ and abortion)
+together with the petition counts as action across public questions. `verify_stance` removed; stays transformationalist.
+The same reading was applied below to #4561 and #4618. Living Water (#4444) was NOT changed (still single_issue) —
+the ruling was asked about Foothills only.
+
+**Full standard — Ohio H.B. 370 (14):**
+- **#4450 First Light, Vandalia** — SBC; signer Jeff Grubbs is Group Life Pastor (lead David Starry did not sign). sexuality → traditional (own page).
+  Trap: firstlight.love is a Maine Nazarene church.
+- **#4455 Norton Baptist** — city corrected Urbana → **Norton** (roster slip; 4239 S Cleveland Massillon Rd). Calvinistic; no stances set.
+- **#4457 New Praise Ministries** — city Euclid → Cleveland (moved 2017). sexuality → traditional ("Marriage between a man and a woman").
+- **#4459 Tri-County Nazarene** — Pastor Tom Ward; signer Rocky Smith not found anywhere (`verify_pastor`). `womens_ordination` (denomination only; stays listed).
+- **#4461 Piqua Baptist** — city Greenville → Piqua. Four of its pastors signed incl. Senior Pastor Jamie Wellman. Reformed confession; no marriage/gender article.
+- **#4463 Bloom Baptist** — eschatology → **dispensational** (pre-trib rapture, then millennial reign); gender → complementarian, sexuality → traditional
+  (states agreement with BF&M 2000). Signer Jules Schieferstein not on staff page.
+- **#4467 Grace Church, Galena/Sunbury** — Pastor Jordan Kosinski (MBTS). Confession PDF read: sexuality → traditional.
+- **#4468 Veritas, Dayton** — 1689; leadership page says elders are "men": gender → complementarian, sexuality → traditional. SBC/Harbor Network.
+- **#4469 Findlay Bible Methodist** — signer Travis Johnson is Lead Pastor. Trap: Pathway Church's Travis Johnson (Gulf Coast). No stances set.
+- **#4471 Medway Baptist** — site is a shell; Founders-recorded Danvers + Nashville + BF&M: gender → complementarian, sexuality → traditional.
+- **#4473 Bible Chapel of Delhi Hills** — Kevin Landis, pastor since 1980. Founders-recorded Danvers + Nashville: complementarian / traditional.
+- **#4476 Covenant Baptist, Dayton** — Lead Pastor Travis Mills. sexuality → traditional ("a man and a woman come together in marriage").
+- **#4479 New Beginnings, Delaware** — **Global Methodist**; `womens_ordination` (denomination only; male pastor David Porath).
+- **#4474 Monterey Baptist "Goshen"** = **#4402 Monterey Baptist, Batavia** (`duplicate_of:4402`). Site found: mbcohio.org. Pastor Douglas Brown,
+  Associate Pastor Bill Rillo (the signer). Adopts BF&M 2000: complementarian / traditional on both rows. #4402 `stale_leadership` removed.
+
+**Full standard — Kentucky HB 523 statement (6):**
+- **#4561 Christ the King, Ft Thomas (Michael Clary)** — **RAISED to transformationalist**: mission "Jesus as Lord over all of life"; its own
+  King's Domain "cultural engagement ministry" (sexuality, the role of government, conferences, two podcasts); a weekly church newsletter of
+  "news and commentary on social and political life"; End Abortion Now Ohio meeting on its channel. gender → complementarian ("Elders are
+  biblically qualified men"; wife submits), sexuality → traditional. Patriarchy and Christian nationalism NOT set (not read in his own words).
+- **#4618 Reformation Church, Shelbyville** — **RAISED to transformationalist**; "culturally engaged" by its own description; pastors' podcast on
+  the state, immigration, nationhood ("Christ Is King Over the State!", "Why Can't White Christians Have a Nation?"); blog on fighting Pride
+  events; 2024 library-book "civil disobedience" (press, via search snippets). Danvers + Nashville on its own beliefs page: complementarian /
+  traditional. **christianNationalism → sympathetic, flagged `verify_stance`** — from podcast titles only; no episode transcribed.
+- **#129 Grace Reformed Baptist, Owensboro (Sam Waldron)** — existing amill / non_theonomic confirmed from his own writing
+  (Optimistic Amillennial book; "Theonomic Postmillennialism Critiqued"). No change.
+- **#4572 Farmdale Baptist, Frankfort** — signer Jonathan Bennett is Associate Pastor (Senior Pastor Rob Ginter did not sign). Statement of faith is
+  BF&M 2000 + wedding policy: complementarian / traditional.
+- **#4559 Cedar Grove Baptist, Shepherdsville** — Pastor Tray Earnhart; BF&M 2000 + Founders Danvers/Nashville: complementarian / traditional.
+  Embrace Grace ministry for women with unplanned pregnancies.
+- **#4560 Christ Community Baptist, Prestonsburg** — pastors Alex Garner, Seth Daniels; Founders-recorded 1644 confession + Danvers/Nashville:
+  complementarian / traditional.
+
+**Refreshed, not counted:** #4454 FBC Urbana (not in queue) — confession read, sexuality → traditional; "The Millennium" sermons not yet heard.
+#4402 as above. **#4466 Maranatha** flagged `duplicate_of:4383` (campus of #4383, already researched).
+
+**Hidden (approved=false, review_nonfit; backups in `data/hidden-nonfit-2026-12-23-<id>.json`):**
+- **#4478 Hamilton Dream Center** — "Pastor Kim Coning, Executive Pastor & Co-Founder": the church itself has a woman pastor.
+- **#4453 Toledo Gospel Rescue Mission** — a homeless rescue mission, not a church.
+
+**Partial (stay queued, signature_only kept):** #4462 Revive Baptist (beliefs page won't render; leads: "Patriotic Sunday", "Church's Role in
+National Transformation"); #4465 Redeeming Grace Bible (statement page won't render); #4448 Camden FSBC (no site); #4555 Bullitt Lick (signer
+Jim Orrick not confirmed; KBC names Josh Landrum); #4591 Heritage Baptist Lexington (no pastor named).
+
+**Traps found:** westwoodac.org is Westwood Alliance, **Coquitlam BC** (not Mansfield OH, #4480); ohiograce.com is Grace Community, Fremont
+(not Carrollton, #4464); solidrockcommunity.org is Burton MI (not Salem, #4452). FBC Tallmadge (#4458): petition pastor Rick Bowman died
+March 2026 — the stance needs re-testing against the current pastor (Stephen Mortimer per LinkedIn); not yet done.
+
+Name-vs-marker searches were run for every lead pastor counted; nothing on the markers was found except where stated. WebSearch ignores
+quotes, so every hit was checked by hand. Nothing was listened to; video titles and church text only.
+
+**Running total: 116 rows to the full standard.** Remaining approved rows still `signature_only`: OH 20 · KY 103 · IN 69.
