@@ -6488,3 +6488,14 @@ partials: #4598 Kings (Mattingly = worship pastor), #4577 Hindman (Bell = worshi
 
 **Partial (76):** reasons recorded per row; about 40 are rural churches with no website, where only Kentucky SOS filings were found.
 Queue (`data/partial-research-queue.md`): IA 1 · IN 38 · KY 77 · OH 13.
+
+## 2026-12-23 — Owner rulings on Batch 24 + closer look (`_apply-batch74b.ts`)
+
+- #4638 Trinity Christian Fellowship, Morehead: "1 yes" — "Wade & Jessica Muncy SENIOR PASTOR" counts as a woman in the pastoral office → **hidden**
+  (approved=false, review_nonfit; backup `data/hidden-nonfit-2026-12-23-4638.json`). Rule: a couple listed together under a pastor heading = hide.
+- #4600 Leesburg Christian: "2 yes hid" — a woman "Worship Minister" (beside "Lead Minister") counts as pastoral; stays hidden.
+- #4597 Immanuel Louisville (owner: "look closer"): Fullerton's blog "Euthanasia Is Back in the News: We Should Weep and Speak!" (2025-06-23) urges
+  Christians to "stand against politicians" and "speak more publicly". The Trump Reformation Day response video could not be read (YouTube bot wall; not
+  in the sermon feed or blog). A second life issue beside abortion → **stays single_issue** under the "one extra issue is not enough" rulings.
+- #4565 Community Life Paducah: the flagged titles are hour-long Sunday livestreams with date-only descriptions; no transcript or text available →
+  titles stay leads; no change.

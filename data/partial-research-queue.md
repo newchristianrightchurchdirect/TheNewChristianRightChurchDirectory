@@ -2,7 +2,7 @@
 
 Generated 2026-12-23 by `scripts/partial-research-queue.ts` — approved rows still `signature_only`.
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 129 rows — IA 1 (0 partial) · IN 38 (38 partial) · KY 77 (77 partial) · OH 13 (13 partial)
+**Totals:** 128 rows — IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · OH 13 (13 partial)
 
 
 ## IA — 1 rows, 0 partial
@@ -88,7 +88,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#4544 Cruciform Church**, Indianapolis — PARTIAL 2026-12-23 · flags: stale_leadership
   SIGNER HAS MOVED: his own Substack says "Brandon Scalf is the Preaching Pastor at Heritage Church in Tulsa, Oklahoma". The current Cruciform pastor is not established. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row…
 
-## KY — 77 rows, 77 partial
+## KY — 76 rows, 76 partial
 
 - **#2901 Sovereign Grace Church**, Lawrenceburg — PARTIAL 2026-12-23 · flags: corrected
   sovchurch.org is behind a Cloudflare challenge. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
@@ -230,8 +230,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The only web presence found is its SermonAudio page (planted 2015; 3223 US Highway 641 North, Benton; "Group: Baptist"; ESV; 1,541 sermons, 920 by Kyle Reeder, who is listed without a title). No statement of faith, so no stance can be set. The Kentucky HB 5…
 - **#4637 Torch Community Church**, Florence — PARTIAL 2026-12-23
   PASTOR CONFIRMED from WCPO. No site found yet. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4638 Trinity Christian Fellowship**, Morehead — PARTIAL 2026-12-23 · flags: verify_pastor, verify_stance
-  OWNER QUESTION: its staff page lists "Wade & Jessica Muncy SENIOR PASTOR" (a couple under one senior-pastor heading). Elders: Rob Lacy, JD Hackney, David Gifford, Ryan Lacy. Signer "Joseph Lacy" is not listed (Rob/Ryan Lacy are). The Kentucky HB 523 pastors…
 - **#4639 Union Missionary Baptist Church**, Marion — PARTIAL 2026-12-23
   SermonAudio (broadcaster mmorrow): Union Missionary Baptist, 173 Levias Rd, Marion; KJV; founded 1810. Signer Matthew Fowler not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one ques…
 - **#4640 Unity Missionary Baptist Church**, Louisville — PARTIAL 2026-12-23
