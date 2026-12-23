@@ -6454,3 +6454,37 @@ women is stated in its note.
 
 **Partial tracking:** new `scripts/partial-research-queue.ts` writes `data/partial-research-queue.md` (every approved signature_only row, PARTIAL
 with reason, or UNTOUCHED). Re-run after each batch. Now: 147 rows — OH 13 (all partial) · IN 38 (all partial) · KY 95 (3 partial) · IA 1.
+
+## 2026-12-23 — Batch 24 (`_apply-batch74.ts`): the 95 Kentucky HB 523 signature_only rows — 14 to the full standard, 4 hidden, 76 partial
+
+**Full standard (14)** (church site + socials + name searched against the six markers; nothing on the markers found unless stated; all stay single_issue):
+- #4546 Bandana (Brandon Bramlett; BF&M **1963** → no stance) · #4548 Beaver Lick, Union (John Rodgers; BF&M edition not captured → no stance) ·
+  #4549 Bellepoint, Frankfort (Scott Van Neste; New Hampshire Confession, plural elders → no stance) · #4550 Bethel, Harrodsburg (Stephen Brogli;
+  BF&M 2000 → **complementarian / traditional**) · #4551 Bethlehem, La Center (signer Brandon Sickling = Pastor of Worship, NONLEAD; lead Tim Harvey)
+  · #4552 Buck Run, Frankfort (Chris Parrish; "the office of pastor is limited to men" → **complementarian**; Hershael York pastor emeritus) ·
+  #4556 Burlington (signer Jonathan Brewster = Student/Young Adult Pastor, NONLEAD; lead Josh Schmidt; marriage "one man and one woman" →
+  **traditional**) · #4558 Calvary Chapel NKY, Florence (Brian Nevins; pre-trib, church "distinct from national Israel" → **dispensational**;
+  leads: "What Is Side B Christianity?", "Why the Jews Are Hated") · #4565 Community Life, Paducah (Mickey Brown; no stance; leads for the owner:
+  Israel sermons, 16-part End Times series, "Can a Christian vote Democrat?") · #4570 Elm Grove, Murray (Clint Gentry; BF&M 2000 + marriage →
+  **complementarian / traditional**) · #4583 Florence Baptist (Travis Kaiser; co-signer Dithson Noel = missions pastor; no stance) · #4585 Grace,
+  Somerset (Todd Meadows; BF&M 2000 + marriage → **complementarian / traditional**) · #4595 Hope, Clinton (Chad Frizzell; no stance) · #4597 Immanuel,
+  Louisville (Ryan Fullerton; "qualified men to lead us as pastors" → **complementarian**; lead for the owner: "An Open Response to President
+  Trump's Reformation Day Message").
+- Church-level stance on a partial row: #4573 Fellowship Louisville (TGC-based beliefs: leadership "given to qualified men", one-flesh union "the
+  only normative pattern" → **complementarian / traditional**); signer Lee Nessmith not confirmed (`verify_pastor`).
+
+**Hidden (owner's women-pastor ruling; approved=false, review_nonfit; backups `data/hidden-nonfit-2026-12-23-<id>.json`):**
+- #4645 Woodlawn, Paducah: Cumberland Presbyterian (women ministers since the 1921 General Assembly; Louisa Woosley 1889) — `womens_ordination`.
+- #4613 Northside Church of God, Paducah: Church of God (Cleveland, TN) — women ordained and may pastor (bishop excepted) — `womens_ordination`.
+- #4602 Ligon Church of God of Prophecy: COGOP FAQ "credentials women ... to serve, preach, teach, and shepherd" — `womens_ordination`.
+- #4600 Leesburg Christian, Cynthiana: staff lists "Courtney Vaughn Worship Minister" beside "Jon Welch Lead Minister" (Minister = pastoral title).
+
+**Traps / duplicates / signer problems:** #4568 Crider → dossier site is Northside Baptist Princeton · #4576 FBC Henderson → dossier site is Community
+Baptist Henderson · #4562 → `duplicate_of:4596` (James Slone is a Hueysville CoC elder) · `verify_pastor`: #4547 (site: Rob Shawhan), #4571, #4607
+(Zach Wilson listed as a guest preacher), #4612 (Baptist Press: Jared Moore), #4564 (SOS 2020: Steven Stanley), #4582, #4622, #4573 · NONLEAD
+partials: #4598 Kings (Mattingly = worship pastor), #4577 Hindman (Bell = worship pastor; senior pastor vacancy since Nov 2023, `in_transition`)
+· `denom_verify`: #4567 Seventh Day Baptist (hide if General Conference), #4611 Apostolic (hide if UPCI-type).
+- **Owner question:** #4638 Trinity Christian Fellowship, Morehead lists "Wade & Jessica Muncy SENIOR PASTOR" (`verify_stance`) — still listed.
+
+**Partial (76):** reasons recorded per row; about 40 are rural churches with no website, where only Kentucky SOS filings were found.
+Queue (`data/partial-research-queue.md`): IA 1 · IN 38 · KY 77 · OH 13.

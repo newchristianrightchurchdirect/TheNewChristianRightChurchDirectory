@@ -2,7 +2,7 @@
 
 Generated 2026-12-23 by `scripts/partial-research-queue.ts` — approved rows still `signature_only`.
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 147 rows — IA 1 (0 partial) · IN 38 (38 partial) · KY 95 (3 partial) · OH 13 (13 partial)
+**Totals:** 129 rows — IA 1 (0 partial) · IN 38 (38 partial) · KY 77 (77 partial) · OH 13 (13 partial)
 
 
 ## IA — 1 rows, 0 partial
@@ -88,106 +88,162 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#4544 Cruciform Church**, Indianapolis — PARTIAL 2026-12-23 · flags: stale_leadership
   SIGNER HAS MOVED: his own Substack says "Brandon Scalf is the Preaching Pastor at Heritage Church in Tulsa, Oklahoma". The current Cruciform pastor is not established. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row…
 
-## KY — 95 rows, 3 partial
+## KY — 77 rows, 77 partial
 
-- **#2901 Sovereign Grace Church**, Lawrenceburg — UNTOUCHED · flags: corrected
-- **#4034 High Point Baptist Church**, Mayfield — UNTOUCHED · flags: added_via_crosscheck, corrected
-- **#4546 Bandana Baptist Church**, Bandana — UNTOUCHED
-- **#4547 Barrett's Creek Baptist Church**, Grayson — UNTOUCHED
-- **#4548 Beaver Lick Baptist Church**, Union — UNTOUCHED
-- **#4549 Bellepoint Baptist Church**, Frankfort — UNTOUCHED
-- **#4550 Bethel Baptist Church**, Harrodsburg — UNTOUCHED
-- **#4551 Bethlehem Baptist Church**, La Center — UNTOUCHED
-- **#4552 Buck Run Baptist Church**, Frankfort — UNTOUCHED
-- **#4553 Buffalo Lick Baptist Church**, Shelbyville — UNTOUCHED
-- **#4554 Buffalo Missionary Baptist Church**, Corbin — UNTOUCHED
+- **#2901 Sovereign Grace Church**, Lawrenceburg — PARTIAL 2026-12-23 · flags: corrected
+  sovchurch.org is behind a Cloudflare challenge. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4034 High Point Baptist Church**, Mayfield — PARTIAL 2026-12-23 · flags: added_via_crosscheck, corrected
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4547 Barrett's Creek Baptist Church**, Grayson — PARTIAL 2026-12-23 · flags: verify_pastor
+  The church site names Senior Pastor Rob Shawhan — not the signer Dylan Alexander. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4553 Buffalo Lick Baptist Church**, Shelbyville — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4554 Buffalo Missionary Baptist Church**, Corbin — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
 - **#4555 Bullitt Lick Baptist Church**, Shepherdsville — PARTIAL 2026-12-23 · flags: founders_listed
-  PASTOR NOT CONFIRMED: the statement names Jim Orrick, but the church site names no one and a Kentucky Baptist item names Josh Landrum as pastor since July 2014. Elder-led. YouTube streams weekly to 2026-12-20 (Bible survey lessons); no marker hits. The Kent…
-- **#4556 Burlington Baptist Church**, Burlington — UNTOUCHED
-- **#4557 Calvary Baptist Church**, Grand Rivers — UNTOUCHED
-- **#4558 Calvary Chapel NKY**, Florence — UNTOUCHED
-- **#4562 Church of Christ**, Hueysville — UNTOUCHED
-- **#4563 Clear Creek Missionary Baptist Church**, Mt. Vernon — UNTOUCHED
-- **#4564 Clearfield Baptist Church**, Morehead — UNTOUCHED
-- **#4565 Community Life Church**, Paducah — UNTOUCHED
-- **#4566 Community Well Church**, Paintsville — UNTOUCHED
-- **#4567 Covenant of Grace Seventh Day Baptist**, Wellington — UNTOUCHED
-- **#4568 Crider Baptist Church**, Princeton — UNTOUCHED
-- **#4569 Cumberland Baptist Church**, Russell Springs — UNTOUCHED
-- **#4570 Elm Grove Baptist Church**, Murray — UNTOUCHED
-- **#4571 Evergreen Baptist Church**, Frankfort — UNTOUCHED
-- **#4573 Fellowship Louisville**, Louisville — UNTOUCHED
-- **#4574 First Baptist Church**, Barlow — UNTOUCHED
-- **#4575 First Baptist Church**, Earlington — UNTOUCHED
-- **#4576 First Baptist Church**, Henderson — UNTOUCHED
-- **#4577 First Baptist Church**, Hindman — UNTOUCHED
-- **#4578 First Baptist Church**, Independence — UNTOUCHED
-- **#4579 First Baptist Church**, Kuttawa — UNTOUCHED
-- **#4580 First Baptist Church**, Paducah — UNTOUCHED
-- **#4581 First Baptist Church**, Silver Grove — UNTOUCHED
-- **#4582 First Baptist Church**, West Liberty — UNTOUCHED
-- **#4583 Florence Baptist Church**, Florence — UNTOUCHED
-- **#4584 Grace Baptist Church**, Murray — UNTOUCHED
-- **#4585 Grace Baptist Church**, Somerset — UNTOUCHED
-- **#4586 Grace Baptist Church**, West Liberty — UNTOUCHED
-- **#4587 Hardmoney Baptist Church**, Boaz — UNTOUCHED
-- **#4588 Harmony Missionary Baptist Church**, Versailles — UNTOUCHED
-- **#4589 Harvest Church**, Eminence — UNTOUCHED
-- **#4590 Hellier Missionary Baptist Church**, Elkhorn City — UNTOUCHED
+  bullittlickbaptist.org rendered thin; signer Jim Orrick not on it. YouTube: Bible-survey and Reformation classes; marker searches empty. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one que…
+- **#4557 Calvary Baptist Church**, Grand Rivers — PARTIAL 2026-12-23
+  PASTOR CONFIRMED (the signer) from KBC and Baptist Press. No church website or statement of faith was found, so not full. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4562 Church of Christ**, Hueysville — PARTIAL 2026-12-23 · flags: duplicate_of:4596
+  DUPLICATE: the signer James Slone is an Elder/Pastor of Hueysville Church of Christ (#4596, hueysvillechurchofchrist.org). Research lives on #4596. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it…
+- **#4563 Clear Creek Missionary Baptist Church**, Mt. Vernon — PARTIAL 2026-12-23
+  myclearcreek.org rendered thin; signer James Kelly not on it. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4564 Clearfield Baptist Church**, Morehead — PARTIAL 2026-12-23 · flags: verify_pastor
+  KENTUCKY SECRETARY OF STATE FILINGS: a 2020 report names Steven Stanley as pastor/director (he also pastors Redeeming Grace Morehead, #4617); signer Luther Thomack not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only p…
+- **#4566 Community Well Church**, Paintsville — PARTIAL 2026-12-23
+  KENTUCKY SECRETARY OF STATE FILINGS: Robert Riddle is director/treasurer of The Community Well Church Inc. (2023). No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Kentucky HB…
+- **#4567 Covenant of Grace Seventh Day Baptist**, Wellington — PARTIAL 2026-12-23 · flags: denom_verify
+  covenantofgracesdb.com returned no content. If the church belongs to the Seventh Day Baptist General Conference (which ordains women), it must be hidden under the owner's ruling — membership not established. The Kentucky HB 523 pastors' statement (abolition…
+- **#4568 Crider Baptist Church**, Princeton — PARTIAL 2026-12-23
+  WRONG-CHURCH TRAP: the dossier's northsidebaptist.net is Northside Baptist Church, Princeton (Lead Pastor Kevin Harris), not Crider Baptist. Signer Justin Ramey not confirmed. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only …
+- **#4569 Cumberland Baptist Church**, Russell Springs — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4571 Evergreen Baptist Church**, Frankfort — PARTIAL 2026-12-23 · flags: verify_pastor
+  The site has a "Pastor Paul - Retired" page and mentions a "Pastor Darrin"; signer Ricky Simpson is not on it. LEADS: YouTube lessons include AIG-conference reviews ("Pro Life Movement and What is Woke?", "Should Christians Vote?"). The Kentucky HB 523 past…
+- **#4573 Fellowship Louisville**, Louisville — PARTIAL 2026-12-23 · flags: verify_pastor
+  Affiliated with "The Gospel Coalition, 9Marks, and The Southern Baptist Convention". Its beliefs (adapted from TGC): "The distinctive leadership role within the church given to qualified men is grounded in creation, fall, and redemption"; Adam and Eve's one…
+- **#4574 First Baptist Church**, Barlow — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4575 First Baptist Church**, Earlington — PARTIAL 2026-12-23
+  A 2024 KBC listing sought a bi-vocational pastor (BF&M 2000 required of candidates — not a church affirmation). Signer Jonathan Harralson not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and i…
+- **#4576 First Baptist Church**, Henderson — PARTIAL 2026-12-23
+  WRONG-CHURCH TRAP: the dossier's communitybaptistchurch.org is Community Baptist Church, 1026 Pebble Creek Dr, Henderson (a different church, which lists a woman reverend), not First Baptist Henderson. Signer Jacob Clutts not confirmed. The Kentucky HB 523 …
+- **#4577 First Baptist Church**, Hindman — PARTIAL 2026-12-23 · flags: in_transition
+  PETITION SIGNER IS NOT THE LEAD PASTOR: Steven Bell is worship and family ministry pastor (Kentucky Today, 2023); the senior pastor (Mike Caudill retired Nov 19, 2023; successor not established) did not sign. So pro_abolition rests on Steven Bell; if he lea…
+- **#4578 First Baptist Church**, Independence — PARTIAL 2026-12-23
+  PASTOR CONFIRMED (the signer). Confession: New Hampshire, with an added marriage and family article (text not captured); it teaches covenant theology from the Second London Confession ch. 7 and "we reject what is commonly called Dispensationalism" (no mille…
+- **#4579 First Baptist Church**, Kuttawa — PARTIAL 2026-12-23
+  PASTOR CONFIRMED (the signer). Basic beliefs page (no pastor-office or marriage article). Not full: its podbean sermon feed (kuttawafbc.podbean.com) was not searched for markers. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's on…
+- **#4580 First Baptist Church**, Paducah — PARTIAL 2026-12-23
+  PASTOR CONFIRMED (the signer). Not full: the "Our Beliefs" page was not captured by the crawl. LEADS: sermons "Marriage: The Design" and "Marriage: The Roles" (Matthew 19, Nov 2026) — titles only. Marker searches otherwise empty. NAME SEARCH: "Brian Arnold"…
+- **#4581 First Baptist Church**, Silver Grove — PARTIAL 2026-12-23
+  PASTOR CONFIRMED. Beliefs and socials not yet read. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4582 First Baptist Church**, West Liberty — PARTIAL 2026-12-23 · flags: verify_pastor
+  SermonAudio places evangelist Jason Tackett at his father's church in Morehead, not West Liberty; officers (Steele, Day, Gibson) do not include either signer. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on rec…
+- **#4584 Grace Baptist Church**, Murray — PARTIAL 2026-12-23
+  KENTUCKY SECRETARY OF STATE FILINGS: the 2024 report for Grace Baptist Church of Murray (617 S 9th St) is signed by Kim Reeder, pastor. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12…
+- **#4586 Grace Baptist Church**, West Liberty — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4587 Hardmoney Baptist Church**, Boaz — PARTIAL 2026-12-23
+  KENTUCKY SECRETARY OF STATE FILINGS: Faris Sahawneh signs as pastor on Hardmoney Southern Missionary Baptist Church filings 2014–2022. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-…
+- **#4588 Harmony Missionary Baptist Church**, Versailles — PARTIAL 2026-12-23
+  Independent; "We believe and adhere to the 1833 New Hampshire Confession of Faith". Signer Hunter Wood not on the site. YouTube @HMBC2007: expository titles; marker searches empty. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's …
+- **#4589 Harvest Church**, Eminence — PARTIAL 2026-12-23
+  Directories describe Harvest Community Church, Eminence as meeting in the Methodist building and as "a member of the Willow Creek Association and the SBC". Signer Boo Cartwright not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is th…
+- **#4590 Hellier Missionary Baptist Church**, Elkhorn City — PARTIAL 2026-12-23
+  KBC lists Jason Sykes as the church's contact; signer Rocky Slone not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
 - **#4591 Heritage Baptist Church**, Lexington — PARTIAL 2026-12-23 · flags: founders_listed
-  PASTOR NOT CONFIRMED: the site names no pastor and the name search found nothing on Daniel Akers. Its long confession (New Hampshire-type, with Landmark wording on church succession) has a civil-government article; officers are pastors and deacons. Mercy ou…
-- **#4592 Heritage Church**, Shelbyville — UNTOUCHED
-- **#4593 Hites Run Baptist Church**, Hardinsburg — UNTOUCHED
-- **#4594 Honey Hill Chapel**, Hawesville — UNTOUCHED
-- **#4595 Hope Community Church**, Clinton — UNTOUCHED
-- **#4596 Hueysville Church of Christ**, Hueysville — UNTOUCHED
-- **#4597 Immanuel Baptist Church**, Louisville — UNTOUCHED
-- **#4598 Kings Baptist Church**, Taylorsville — UNTOUCHED
-- **#4599 Lakeville Baptist Church**, Salyersville — UNTOUCHED
-- **#4600 Leesburg Christian Church**, Cynthiana — UNTOUCHED
-- **#4601 Liberty Avenue Baptist Church**, Berea — UNTOUCHED
-- **#4602 Ligon Church of God of Prophecy**, Hi Hat — UNTOUCHED
-- **#4603 Living Hope Baptist Church**, Hopkinsville — UNTOUCHED
-- **#4604 Locust Grove Baptist Church**, Girdler — UNTOUCHED
-- **#4605 Main Street Baptist Church**, Lexington — UNTOUCHED
-- **#4606 Mississippi Baptist Church**, Bardwell — UNTOUCHED
-- **#4607 Mt Washington Missionary Baptist Church**, Mt Washington — UNTOUCHED
-- **#4608 Nehemiah Christian Church**, Paducah — UNTOUCHED
-- **#4609 New Hope Baptist Church**, Stanford — UNTOUCHED
-- **#4610 New Liberty Baptist Church**, New Liberty — UNTOUCHED
-- **#4611 New Life Apostolic Tabernacle**, Paducah — UNTOUCHED
-- **#4612 New Salem Baptist Church**, Hustonville — UNTOUCHED
-- **#4613 Northside Church of God**, Paducah — UNTOUCHED
-- **#4614 Oak Grove Baptist Church**, Cadiz — UNTOUCHED
-- **#4615 Ottawa Baptist Church**, Brodhead — UNTOUCHED
-- **#4616 Pigeon Fork Baptist Church**, Waddy — UNTOUCHED
-- **#4619 Roland Memorial Missionary Baptist Church**, Greenville — UNTOUCHED
-- **#4620 Rowan Community Church**, Morehead — UNTOUCHED
-- **#4621 Royal Spring Chapel**, Georgetown — UNTOUCHED
-- **#4622 Scaffold Cane Baptist Church**, Mt. Vernon — UNTOUCHED
-- **#4623 Second Baptist Church**, Princeton — UNTOUCHED
-- **#4624 Sexton Fork Baptist Church**, Burkesville — UNTOUCHED
-- **#4625 Sharpe Missionary Baptist Church**, Benton — UNTOUCHED
-- **#4626 Sidney Missionary Baptist Church**, Sidney — UNTOUCHED
-- **#4627 Slaty Point Baptist Church**, Morehead — UNTOUCHED
-- **#4628 Smithfield Baptist Church**, Smithfield — UNTOUCHED
-- **#4629 Smyrna Missionary Baptist Church**, Louisville — UNTOUCHED
-- **#4630 Sola Church**, Richmond — UNTOUCHED
-- **#4632 Sovereign Way Reformed Church**, West Liberty — UNTOUCHED
-- **#4633 St. James Church**, Louisville — UNTOUCHED
-- **#4634 Suthards Baptist Church**, Dawson Springs — UNTOUCHED
-- **#4635 The Point Community Church**, Frankfort — UNTOUCHED
+  hbclex.com carries the New Hampshire Confession; signer Daniel Akers is not on the captured pages. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4592 Heritage Church**, Shelbyville — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4593 Hites Run Baptist Church**, Hardinsburg — PARTIAL 2026-12-23
+  KENTUCKY SECRETARY OF STATE FILINGS: Director "Joey Harness" (2025), next door to the church — likely the signer. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Kentucky HB …
+- **#4594 Honey Hill Chapel**, Hawesville — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4596 Hueysville Church of Christ**, Hueysville — PARTIAL 2026-12-23
+  SIGNER CONFIRMED as one of three Elder/Pastors. Beliefs not captured, so not full. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4598 Kings Baptist Church**, Taylorsville — PARTIAL 2026-12-23
+  PETITION SIGNER IS NOT THE LEAD PASTOR: Jarrad Mattingly is the Worship Pastor; Senior Pastor Derrick Ousley did not sign. So pro_abolition rests on Jarrad Mattingly; if he leaves, re-test it. Beliefs not captured; YouTube is 2020-only. The Kentucky HB 523 …
+- **#4599 Lakeville Baptist Church**, Salyersville — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4601 Liberty Avenue Baptist Church**, Berea — PARTIAL 2026-12-23
+  A Foursquare-sourced MapQuest listing marks it "Closed" (unconfirmed). No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Kentucky HB 523 pastors' statement (abolition of aborti…
+- **#4603 Living Hope Baptist Church**, Hopkinsville — PARTIAL 2026-12-23
+  PASTOR CONFIRMED. Beliefs and socials not yet read. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4604 Locust Grove Baptist Church**, Girdler — PARTIAL 2026-12-23
+  KENTUCKY SECRETARY OF STATE FILINGS: David Barnard is sole officer (2022–2023). No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Kentucky HB 523 pastors' statement (abolition …
+- **#4605 Main Street Baptist Church**, Lexington — PARTIAL 2026-12-23
+  PASTOR CONFIRMED. Site not yet crawled for beliefs or socials. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4606 Mississippi Baptist Church**, Bardwell — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4607 Mt Washington Missionary Baptist Church**, Mt Washington — PARTIAL 2026-12-23 · flags: verify_pastor
+  Its YouTube lists "Preacher Zach Wilson" among guest preachers (and a "Pastor Tim Jones"), so the signer may not be the pastor. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4608 Nehemiah Christian Church**, Paducah — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4609 New Hope Baptist Church**, Stanford — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4610 New Liberty Baptist Church**, New Liberty — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4611 New Life Apostolic Tabernacle**, Paducah — PARTIAL 2026-12-23 · flags: denom_verify
+  KENTUCKY SECRETARY OF STATE FILINGS: Johnnie B. Draffen is President/Director (2024). Apostolic (Oneness) affiliation not established; if UPCI or another body that licenses women pastors, hide under the owner's ruling. No church website, social account or s…
+- **#4612 New Salem Baptist Church**, Hustonville — PARTIAL 2026-12-23 · flags: verify_pastor
+  Baptist Press names Jared Moore as pastor of New Salem Baptist, Hustonville (an SBC-president nominee); the signer "Jarib Burnett" was not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it i…
+- **#4614 Oak Grove Baptist Church**, Cadiz — PARTIAL 2026-12-23
+  Site links the Baptist Faith & Message, Little River Association, KBC and SBC (edition not captured); signer Nicholas Clark not on it. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one quest…
+- **#4615 Ottawa Baptist Church**, Brodhead — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4616 Pigeon Fork Baptist Church**, Waddy — PARTIAL 2026-12-23
+  KENTUCKY SECRETARY OF STATE FILINGS: Vernon R. Carpenter is registered agent; a 2024 filing names other officers. An SBC job board lists a part-time head-pastor opening at the church. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row…
+- **#4619 Roland Memorial Missionary Baptist Church**, Greenville — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4620 Rowan Community Church**, Morehead — PARTIAL 2026-12-23
+  PASTOR CONFIRMED (the signer); a Kentucky Baptist Convention church plant (342 University St). Not full: its "Governing Documents" were not read. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it i…
+- **#4621 Royal Spring Chapel**, Georgetown — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4622 Scaffold Cane Baptist Church**, Mt. Vernon — PARTIAL 2026-12-23 · flags: verify_pastor
+  A Rockcastle Association directory (date unknown) lists Pastor Chris Cobb; signer James Hardin not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4623 Second Baptist Church**, Princeton — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4624 Sexton Fork Baptist Church**, Burkesville — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4625 Sharpe Missionary Baptist Church**, Benton — PARTIAL 2026-12-23
+  A directory gives sharpebaptist.org (not yet read); signer Gregory Stinnett is not among 2024 officers. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4626 Sidney Missionary Baptist Church**, Sidney — PARTIAL 2026-12-23
+  KENTUCKY SECRETARY OF STATE FILINGS: Shawn Ward is a director (2024). No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Kentucky HB 523 pastors' statement (abolition of abortio…
+- **#4627 Slaty Point Baptist Church**, Morehead — PARTIAL 2026-12-23
+  Site points to "the Baptist Faith and Message" (edition unspecified); signer Rusty Hedrick not on it. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4628 Smithfield Baptist Church**, Smithfield — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4629 Smyrna Missionary Baptist Church**, Louisville — PARTIAL 2026-12-23
+  KENTUCKY SECRETARY OF STATE FILINGS: director Chris K. Graves (2023), 5700 Applegate Ln; signer Cameron Graves not named. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Kent…
+- **#4630 Sola Church**, Richmond — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4632 Sovereign Way Reformed Church**, West Liberty — PARTIAL 2026-12-23
+  A SermonAudio broadcaster "sovereignway" and a 9Marks listing for "Sovereign Way Christian Church" exist; location not established. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4633 St. James Church**, Louisville — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4634 Suthards Baptist Church**, Dawson Springs — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4635 The Point Community Church**, Frankfort — PARTIAL 2026-12-23
+  KENTUCKY SECRETARY OF STATE FILINGS: the May 2023 annual report is signed by Andy Lawrence as "Lead Pastor". Sermon podcast exists; not yet searched. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and …
 - **#4636 The Solid Rock Baptist Church**, Benton — PARTIAL 2026-12-23 · flags: family_integrated
   The only web presence found is its SermonAudio page (planted 2015; 3223 US Highway 641 North, Benton; "Group: Baptist"; ESV; 1,541 sermons, 920 by Kyle Reeder, who is listed without a title). No statement of faith, so no stance can be set. The Kentucky HB 5…
-- **#4637 Torch Community Church**, Florence — UNTOUCHED
-- **#4638 Trinity Christian Fellowship**, Morehead — UNTOUCHED
-- **#4639 Union Missionary Baptist Church**, Marion — UNTOUCHED
-- **#4640 Unity Missionary Baptist Church**, Louisville — UNTOUCHED
-- **#4641 Victory Baptist Church**, Leburn — UNTOUCHED
-- **#4642 Watts Chapel Baptist Church**, Crab Orchard — UNTOUCHED
-- **#4643 Westwood Free Will Baptist Church**, Ashland — UNTOUCHED
-- **#4644 White Oak Missionary Baptist Church**, Corbin — UNTOUCHED
-- **#4645 Woodlawn Church**, Paducah — UNTOUCHED
+- **#4637 Torch Community Church**, Florence — PARTIAL 2026-12-23
+  PASTOR CONFIRMED from WCPO. No site found yet. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#4638 Trinity Christian Fellowship**, Morehead — PARTIAL 2026-12-23 · flags: verify_pastor, verify_stance
+  OWNER QUESTION: its staff page lists "Wade & Jessica Muncy SENIOR PASTOR" (a couple under one senior-pastor heading). Elders: Rob Lacy, JD Hackney, David Gifford, Ryan Lacy. Signer "Joseph Lacy" is not listed (Rob/Ryan Lacy are). The Kentucky HB 523 pastors…
+- **#4639 Union Missionary Baptist Church**, Marion — PARTIAL 2026-12-23
+  SermonAudio (broadcaster mmorrow): Union Missionary Baptist, 173 Levias Rd, Marion; KJV; founded 1810. Signer Matthew Fowler not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one ques…
+- **#4640 Unity Missionary Baptist Church**, Louisville — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4641 Victory Baptist Church**, Leburn — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4642 Watts Chapel Baptist Church**, Crab Orchard — PARTIAL 2026-12-23
+  A draft bio names Rev. Caleb Davis senior pastor of Watts Chapel (founder of 1613 Ministries) — unverified. KENTUCKY SECRETARY OF STATE FILINGS: Lonnie Pruitt is registered agent. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's o…
+- **#4643 Westwood Free Will Baptist Church**, Ashland — PARTIAL 2026-12-23
+  KENTUCKY SECRETARY OF STATE FILINGS: an older profile lists Dwayne Bryan as registered agent; 2022/2024 filings list others. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The K…
+- **#4644 White Oak Missionary Baptist Church**, Corbin — PARTIAL 2026-12-23
+  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
 
 ## OH — 13 rows, 13 partial
 
