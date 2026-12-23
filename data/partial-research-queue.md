@@ -2,7 +2,7 @@
 
 Generated 2026-12-23 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 211 rows — AK 5 (5 partial) · CT 4 (4 partial) · DE 4 (4 partial) · HI 5 (5 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · ME 6 (6 partial) · MI 7 (7 partial) · MT 5 (5 partial) · ND 4 (4 partial) · NE 4 (4 partial) · NH 5 (5 partial) · NM 6 (6 partial) · NV 9 (9 partial) · OH 13 (13 partial) · RI 1 (1 partial) · UT 9 (9 partial) · VT 4 (4 partial) · WA 1 (1 partial) · WY 4 (4 partial)
+**Totals:** 226 rows — AK 5 (5 partial) · CT 4 (4 partial) · DC 1 (1 partial) · DE 4 (4 partial) · HI 5 (5 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MT 5 (5 partial) · ND 4 (4 partial) · NE 4 (4 partial) · NH 5 (5 partial) · NM 6 (6 partial) · NV 12 (12 partial) · OH 13 (13 partial) · RI 2 (2 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WY 8 (8 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -28,6 +28,11 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   Meets at Truth Baptist Church, 60 Burnham St., South Windsor, Sundays 2:30 p.m.; "We are ruled by a plurality of elders". The "What We Teach" statement has an "About the End Times" section whose text did not load (only the heading came through), so eschatol…
 - **#5627 Willington Baptist Church**, Willington — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site (willingtonbaptist.com) returns a Cloudflare 522 (origin down) on 2026-12-23, so nothing could be read. NAME SEARCH: "John Seyboth" was searched with the church name against abortion/abolition, Christian nationalism, Israel, postmillennialism, theo…
+
+## DC — 1 rows, 1 partial
+
+- **#568 Grace Presbyterian Church of Washington, DC**, Washington — PARTIAL 2026-12-23
+  GraceDC (PCA). Its site gives about 900 characters on 2026-12-23 and no statement of faith or staff page could be read.
 
 ## DE — 4 rows, 4 partial
 
@@ -291,8 +296,12 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#4644 White Oak Missionary Baptist Church**, Corbin — PARTIAL 2026-12-23
   No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
 
-## ME — 6 rows, 6 partial
+## ME — 8 rows, 8 partial
 
+- **#148 Grace and Glory Church**, Portland — PARTIAL 2026-12-23
+  The site (graceandgloryportland.church) returns no usable text on 2026-12-23. Sermons by a Sam Caldwell on sermonindex.net speak of "the souls of Portland, Maine" and a church that had "just merged two church bodies"; they do not name the church, so the pas…
+- **#149 State Street Baptist Church**, Presque Isle — PARTIAL 2026-12-23 · flags: founders_listed
+  The row's website is a Facebook page (statestreetbaptistchurch), which cannot be read from here. Pastor Buck Booker is named in local news ("Project Blue Light" outreach with the police and fire departments, about 2016). No statement of faith or sermon arch…
 - **#2220 Penobscot Bay**, Bucksport — PARTIAL 2026-12-23 · flags: denom_verify
   No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Bangor Daily News (Nov. 2024): Penobscot Bay Presbyterian Church (OPC) had grown to about 45 members, meeting at the Veron…
 - **#2225 Limington**, Limington — PARTIAL 2026-12-23
@@ -386,8 +395,14 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6573 Albuquerque Reformed Church**, Albuquerque — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   Albuquerque Reformed Church, "a particular congregation of the Orthodox Presbyterian Church", Autry Plaza, 1330 San Pedro Dr. NE, Suite 112 (Bible study 9:30, worship 11, Wednesday prayer 7 pm). Its leadership page rendered only the welcome text on 2026-12-…
 
-## NV — 9 rows, 9 partial
+## NV — 12 rows, 12 partial
 
+- **#53 Christ Church Las Vegas**, Las Vegas — PARTIAL 2026-12-23 · flags: denom_corrected, corrected
+  Christ Church Las Vegas (CREC), Three Forms of Unity. Its own text: the church will "acknowledge the validity of his law over every area of life, and press it into every sphere, making his will done on earth as in heaven"; "We are His body, and so we live, …
+- **#1439 City-Wide Redeemer Church**, North Las Vegas — PARTIAL 2026-12-23 · flags: denom_verify
+  The site (citywideredeemer.com) returns no usable text on 2026-12-23. The PCA Historical Center roster (last updated 2018) lists "City-Wide Redeemer Presbyterian, North Las Vegas" (Pacific Presbytery) with no pastor; no current listing found.
+- **#1440 Las Vegas Presbyterian Church**, Las Vegas — PARTIAL 2026-12-23
+  Las Vegas Presbyterian Church, a Korean-language PCA congregation (Korean Southwest Presbytery). Its site (thinkhappychurch.org) gives under 500 characters; its YouTube channel holds Korean worship recordings (2020-2021) that cannot be searched as text here.
 - **#2240 Grace**, Battle Mountain — PARTIAL 2026-12-23 · flags: website_removed
   No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). A directory lists Grace Presbyterian Church (OPC), 45 E. 4th St, Battle Mountain, in the former St. Andrew's Episcopal bui…
 - **#2512 First Baptist Church of the Lakes**, Las Vegas — PARTIAL 2026-12-23 · flags: founders_listed
@@ -436,13 +451,19 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#4477 Delaware Bible Church**, Delaware — PARTIAL 2026-12-23 · flags: verify_pastor
   delawarebible.org is behind a Cloudflare challenge (blocked to every fetch method). The dossier has "Scott Tiede returns to Bethel" (bethelbiblechurch.org) and a Delaware Gazette "heartfelt goodbye to Delaware", which suggest the signer has left; not confir…
 
-## RI — 1 rows, 1 partial
+## RI — 2 rows, 2 partial
 
+- **#1644 Christ Our Hope Presbyterian Church**, Richmond — PARTIAL 2026-12-23
+  Christ Our Hope Presbyterian (PCA), 4080 South County Trail, Charlestown. Its site affirms the Westminster Confession and Catechisms (the PCA constitution). Pastor Daniel Jarstfer retired (2014-2025); the site has posts by a "Pastor Tony" (Tony Phelps) on a…
 - **#3349 Grace Orthodox Presbyterian**, Barrington — PARTIAL 2026-12-23 · flags: website_conflict, denom_verify
   WRONG-CHURCH TRAP: the row's website (graceopcpgh.org) is Grace OPC, Pittsburgh — a different church; nothing from it is used here, and the website is cleared. The only trace of a Barrington congregation is a directory listing (ebiblestories) for "Grace Ort…
 
-## UT — 9 rows, 9 partial
+## UT — 11 rows, 11 partial
 
+- **#247 Christ Fellowship**, Harrisville — PARTIAL 2026-12-23 · flags: family_integrated, corrected, verify_stance, location_conflict, founders_listed
+  The site (christfellowshipslc.com) returns no usable text on 2026-12-23. No listing for a Christ Fellowship in Harrisville was found; the pastors named (Javan Payne, Adam Madden) are not confirmed.
+- **#250 Roy Bible Church**, Roy — PARTIAL 2026-12-23
+  Roy Bible Church (non-denominational; Reformed Reader lists it as Reformed Baptist; it links the 1689 Confession). Its statement teaches "the personal, imminent, coming of the Lord Jesus Christ for His redeemed ones and His eternal reign with them in the ne…
 - **#1935 City Presbyterian**, Salt Lake City — PARTIAL 2026-12-23
   The site (citypresbyterian.org) does not respond on 2026-12-23 (empty render; no HTTP answer). The PCA Historical Center lists City Presbyterian, Salt Lake City (Northern California Presbytery), so it is PCA; a PCA succession list names Mark Peach as its pl…
 - **#1937 Gospel Presbyterian Church**, South Jordan — PARTIAL 2026-12-23
@@ -462,8 +483,12 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6352 Jordan Valley Church PCA**, West Jordan — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   Jordan Valley Church (PCA; organized 2007 as Jordan Presbyterian), 3671 Old Bingham Highway, West Jordan; Westminster Confession; services translated into Spanish. (The site's missions page names supported pastors in Kenya and Hawaii — not its own staff.) Y…
 
-## VT — 4 rows, 4 partial
+## VT — 6 rows, 6 partial
 
+- **#257 Brownington Center Church**, Brownington — PARTIAL 2026-12-23
+  The row's website is a Facebook profile, which cannot be read from here; no other site, staff listing or statement of faith was found (searches 2026-12-23).
+- **#258 Reformed Bible Church**, West Rutland — PARTIAL 2026-12-23
+  Reformed Bible Church, 894 VT-133, West Rutland — "A Sovereign Grace Baptist Church", associated with the Baptist Convention of New England (SBC); "Our theology is New Covenant holding to the Doctrines of Grace". Its leadership page did not render. The Refo…
 - **#2039 Redeemer Presbyterian Church of Burlington Vermont**, Burlington — PARTIAL 2026-12-23 · flags: denom_verify
   The row's website (redeemerburlington.org) returns an empty page. WRONG-CHURCH TRAP: search results conflate this church with Redeemer Presbyterian, Austin (redeemerpres.org, Pastor Eric Landry) — a different church; nothing from it is used. The PCA Histori…
 - **#2040 Trinity Presbyterian Church**, St. Albans — PARTIAL 2026-12-23
@@ -478,8 +503,16 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#3693 Seattle Lamp First Presbyterian Church (시애틀남포제일장로교회)**, Seattle — PARTIAL 2026-12-23 · flags: corrupted, denom_verify
   MALFORMED ROW, MOVED NE -> WA: city "Location", website "https://Presbytery: Korean Southwest" (a presbytery name, not a URL), address 11508 Roosevelt Way — that is Roosevelt Way NE, Seattle, WA 98125 (the "NE" quadrant became the state). A Washington direc…
 
-## WY — 4 rows, 4 partial
+## WY — 8 rows, 8 partial
 
+- **#273 First Southern Baptist Church**, Rawlins — PARTIAL 2026-12-23
+  First Southern Baptist, Rawlins (2005 Daley St). Its home page quotes Baptist Faith & Message headings ("God's Purpose of Grace") without naming an edition, so it sets nothing. No pastor is named on the site; Baptist Press once named Dave Stillie (police ch…
+- **#274 Grace Bible Church**, Cheyenne — PARTIAL 2026-12-23 · flags: family_integrated, founders_listed
+  Grace Bible Church, Cheyenne (formerly Yellowstone Baptist Church): "an unaffiliated Biblically reforming Baptistic congregation"; doctrinal statement "in like-mindedness with 1689 London Baptist Confession of Faith but with some distinctions". YouTube: "Q&…
+- **#275 Laramie Faith Community Church**, Laramie — PARTIAL 2026-12-23 · flags: founders_listed
+  The site (laramiefaithcommunitychurch.org) returns no usable text on 2026-12-23. No other listing names Teaching Elder Tom Lund with the church (search 2026-12-23).
+- **#276 Redeeming Grace Church**, Cody — PARTIAL 2026-12-23
+  Redeeming Grace Church, 1608 19th Street, Cody (Reformed Baptist Network); adopts the 1689 London Confession. YouTube "theonomy" returns 3 items — "Sunday School - The Law and the Gospel", "The Doctrine of Man, Session 3", "Life at the Altar | Exodus" — unr…
 - **#2093 Covenant Presbyterian Church**, Lander — PARTIAL 2026-12-23 · flags: verify_pastor
   The site says the church seeks to "engage the culture with Reformed thinking" through "deeds of love, mercy, and justice" (and the arts), with men's, women's and Refuge (domestic-violence support) ministries. Current pastor not established: the PCA successi…
 - **#2095 Northwoods Presbyterian Church**, Cheyenne — PARTIAL 2026-12-23 · flags: verify_pastor

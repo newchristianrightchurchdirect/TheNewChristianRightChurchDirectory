@@ -6726,3 +6726,20 @@ Bismarck found) · #2121 (Bethel OPC Carson: corrupted Fargo address/Michigan ph
   - #4951 → #4732 Heritage Reformed Christian Fellowship: same meeting place in Albion.
   - #1939 → #6351 Corner Canyon Church: same address, 12883 S 1300 E. There is no Hidden Valley church on the PCA succession list.
 - **#1941 New Song:** the PCA succession list names Robert Ernest Binion, Jr. as pastor (2017-2019ff). Not re-confirmed.
+
+## 2026-12-23 — Batch 31 (DC, ND, UT, RI, VT, WY, ME, NV; 38 rows; `prisma/_apply-batch81.ts`) — second 200 begins
+
+These rows had been researched earlier, mostly with **denominational-default stances**. The engine now clears any default that the full-standard read does not confirm (owner rule: never default a stance from the denomination). Every reset is a StanceChange row whose oldValue keeps the earlier default, so each one can be reversed. Results: 23 full, 15 partial, 164 StanceChanges. The partial rows that had been marked `researched` were set back to `not_researched`, and the engine now does this automatically.
+
+- **#3824 Las Vegas RPC (Edgar Ibarra). STANCE: theonomy → sympathetic; christianNationalism → sympathetic; culture → mixed.**
+  - Source: his 2024 "Doctrine of Civil Government" series.
+  - Quotes: the magistrate "must uphold all ten commandments"; the nation must "make covenant with Jesus as King over the nation".
+  - No action was found. Owner to confirm the CN and culture settings.
+- **#179 Community Baptist Fargo. STANCE: gender → complementarian; eschatology → amill.**
+  - Gender: "male headship in the local church".
+  - Eschatology: "The Millennium" (2013): "amillennialism or present millennialism, as we've been teaching".
+- **Gender → complementarian from their own words:** #199 Carson Valley Bible ("reserved for qualified men only"), #230 Grace Harbor ("Pastors/Elders are men"), #145 Free Baptist Limerick ("Elders are men"), #1091 Free Grace Lewiston ("The elders are men").
+- **#249, renamed Christ Covenant Church (formerly Crossroads; Midvale). STANCE: sexuality → traditional** (its own statement).
+- **#231 Quidnessett:** the old zionist=yes and dispensational values were IFB defaults. They are now cleared.
+- **#53 Christ Church Las Vegas (CREC):** partial, with theonomy and Federal Vision leads from its own text. Its old federalVision=critical default still stands, because the row is partial; it should be cleared when the row is finished.
+- **Partial (15 rows):** dead or Facebook-only sites, unread YouTube leads (#274 "Q&A on Israel", #250 "What About Israel?", #276 Law/Gospel class), or no pastor named.
