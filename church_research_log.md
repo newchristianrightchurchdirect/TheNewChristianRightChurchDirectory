@@ -6298,3 +6298,79 @@ Name-vs-marker searches were run for every lead pastor counted; nothing on the m
 quotes, so every hit was checked by hand. Nothing was listened to; video titles and church text only.
 
 **Running total: 116 rows to the full standard.** Remaining approved rows still `signature_only`: OH 20 · KY 103 · IN 69.
+
+**Self-check of batches 20–21 (2026-12-23):** every row has one new research block, an audit row for each stance change, no NUL
+bytes, intended flags. Corrections (`_apply-batch71b-fix.ts`): denomination "independent" was unproven on #4455, #4457, #4476, #4618 —
+corrected/cleared. #4469 Findlay Bible Methodist: Wikipedia says the Bible Methodist Connection ordains women; its Discipline PDFs 404, so
+`womens_ordination` is NOT set — noted for re-test.
+
+## 2026-12-23 — Batch 22 (`_apply-batch72.ts`, `_apply-batch72b-reverify.ts`): 20 more rows to the full standard (Indiana 16, Kentucky 4)
+
+Same standard as every batch: church site, church socials, pastor's own output, pastor's name searched against the six markers, notable people.
+Every stance change below went through `updateStances` and has a StanceChange row.
+
+**Raised to transformationalist (owner's Foothills ruling — the church's own public speech across several questions plus the petition):**
+- **#4521 Trinity Reformed, Bloomington** (Evangel Presbytery; Sr. Pastor Jody Killingsworth; signers Max Curell, Philip Moyer, Tim Bayly —
+  none is the senior pastor). Gender → **patriarchal**, sexuality → traditional.
+- **#4528 Clearnote, Indianapolis** (Evangel; Sr. Pastor Stephen Baker, installed fall 2026; signer Eric Beerbower = asst. pastor; signer
+  David Abu-Sara not on current staff). Gender → **patriarchal**, sexuality → traditional.
+- Basis for both: **Evangel Presbytery's Doctrinal Declarations, part of its constitution** (read, amended June 5, 2025). They speak of "God's decree of father-rule
+  (patriarchy)". They address the civil magistrate on sexuality and on women in combat and policing ("A civil magistrate defaces woman's sexuality
+  by placing her in the uniform of a combatant"). On abortion they say "Man's law can never repeal ... God's Law". Trinity's own site lists
+  Warhorn-hosted podcasts by its pastors on manhood/womanhood and "how we got here and what to do about it".
+
+**Held at single_issue, put to the owner:**
+- **#4540 Aletheia, Indianapolis** (Sr. Pastor Kip Farrar, signer).
+  - Its own distinctives say "Godly male leadership in the church, home, and society" and "God's law and its application to all areas of life".
+  - Gender → **patriarchal**, theonomy → **sympathetic**, sexuality → traditional.
+  - Cultural engagement would be transformationalist under the Foothills ruling. BUT its Founders listing records a **Dallas Statement** affirmation, and the schema
+    rule says Dallas rules transformationalist out. **Not raised; owner to decide.**
+- **#2651 Hancock Reformed Baptist, Greenfield** (Sr. Pastor Dennis Judy, signer). Its elders **signed the Frankfurt Declaration** and say the
+  church must "send a very clear message to the State". That is a second public question; complementarian / traditional are set from the 1689 and its men-only eldership.
+- **#4536 RiverWind, Newburgh** (Sr. Pastor Derek Head, signer; SBC, BF&M 2000 → complementarian / traditional). It preached a sermon series "examining
+  socialism through the lens of Scripture" ("The Perils of Statism").
+
+**Researched, single_issue confirmed:**
+- **Indiana:**
+  - #2727 Memorial Baptist, New Castle: signer Dusty Neal is youth staff; Pastor Tobby Smith; "Reformed Southern Baptist"; BF&M 2000 → complementarian / traditional.
+  - #3032 FBC Paoli: signer "Fred Tate" ≠ pastor Stephen Tate → `verify_pastor`; BF&M text + Danvers/Nashville → complementarian / traditional.
+  - #3034 Noblesville Baptist: signer Jonathan Tapp is associate; Sr. Pastor Seth Leeman; constitution has men-only elders → complementarian; no marriage article.
+    Leads (titles): "Separation of Church and State?", "Living Under God's LAW".
+  - #4506 Maple Grove, Topeka: Pastor Jason Gingerich; women barred from elder office → complementarian / traditional.
+  - #4526 Heather Hills, Indianapolis: Sr. Pastor Brian McCrorie; pretribulational premillennial → **premill**; sexuality traditional.
+  - #4527 Christ the King, Thorntown: Pastor Doug Elliott; Abstract of Principles (edited) + BF&M art. 18 → complementarian / traditional.
+  - #4538 Presbyterian Reformed Church, Columbus: Rev. Bryan Peters confirmed on the PRC's own page. NOT Columbus RPC (trap). No stance set.
+  - #4545 Northridge Baptist, Fort Wayne: Sr. Pastor Gary Green; SBC, BF&M 2000 → complementarian / traditional.
+  - #4502 Refuge Bible, Indianapolis: Pastor Jason Hampton; "Complementarian" distinctive → complementarian / traditional.
+  - #4510 Hope Community, Brownsburg: Sr. Pastor Jim Bohrer; adopts "the Baptist Faith and Message", edition not stated → no stance set.
+  - #4490 Hoosier Harvest, Martinsville: Sr. Pastor Chris Page; marriage of a man and a woman → traditional.
+- **Kentucky:**
+  - #2996 Antioch Baptist, Lewisburg: Pastor Michael Shultz, Forge Seminary; SBC — denomination corrected from "Reformed Baptist"; BF&M 2000 → complementarian / traditional.
+  - #3117 Muldraugh Baptist: Sr. Pastor Trevor Bates; New Hampshire confession + Danvers/Nashville → complementarian / traditional.
+  - #3175 Crossroads Fellowship, Cadiz: Pastor Matt Shown; BF&M 2000 text → complementarian / traditional.
+  - #4617 Redeeming Grace, Morehead: Pastor Steven Stanley, confirmed from the 2022 and 2023 KY SOS filings ("Title Pastor"); BF&M 2000 + Danvers/Nashville →
+    complementarian / traditional. Leads (titles only): "Christ, Kingdom and Nation: Thinking Biblically About Christian Nationalism",
+    "Aborting the Pro-life Movement".
+
+**Hidden (approved=false, review_nonfit; backup `data/hidden-nonfit-2026-12-23-4489.json`):** #4489 Legacy Church, Crawfordsville —
+"Pastors Samuel and Jessica Fitch are the Lead Pastors": the church itself has a woman in the lead pastoral office.
+
+**Partial (stay queued, signature_only kept):**
+- #4636 Solid Rock, Benton: SermonAudio only, no beliefs.
+- #4497 FBC Beech Grove: signer Corbit White not on staff; lead Mike Gore.
+- #4501 / #4514 New Palestine Bible: the **same church**; #4514 flagged `duplicate_of:4501`; leadership names don't render.
+- #4511 Sugar Grove Bible: signer Randall Badgley not on staff. The site names "Pastor Steve & Deborah Hickey"; if she holds the office, hide the row.
+- #4541 Mitchell FBC: signer Chance Summers not on staff.
+- #4529 Redemption Life, Muncie and #4496 Pleasant Heights, Monrovia: wrong-church traps (myredemption.cc = Greenville SC; pleasantheights.com = Columbia TN).
+
+**Re-verified, NOT counted** (researched to the full standard in August; the Aug 6 cross-reference had re-added `signature_only`, now removed). No stance changes:
+- Confirmed: #3074 Oak Grove (Clay Hall), #3284 Trinity Evangelical (Nate Harlan), #119 Bethel Reformed (Ron Garner; signer Cameron Fry is an elder),
+  #987 Redeemer Louisville (Fritz Games; signer Jason Mier not on site).
+- Could not re-confirm by text: #66 Sovereign King (leaders page is photos only), #4161 Silver City (leadership names didn't render),
+  #4063 Immanuel Pikeville (site is now a shell → `verify_pastor`).
+- **#4036 Harmony Baptist, Frankfort:** the site now credits sermons to "Pastor Matt Flenar". The signer Derin Stidd is not named → `stale_leadership`, `verify_pastor`.
+
+**Checks:** every batch-22 row has exactly one new research block, StanceChange rows matching the intended stances, no NUL bytes, intended
+flags. Name-vs-marker searches were run for every lead pastor counted; nothing on the markers was found except where stated. Video titles were never used alone for a stance.
+
+**Running total: 136 rows to the full standard.** Remaining approved rows still `signature_only`: OH 20 · KY 99 · IN 52 (plus 1 IA row not from these rosters).
