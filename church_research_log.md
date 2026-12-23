@@ -6374,3 +6374,51 @@ Every stance change below went through `updateStances` and has a StanceChange ro
 flags. Name-vs-marker searches were run for every lead pastor counted; nothing on the markers was found except where stated. Video titles were never used alone for a stance.
 
 **Running total: 136 rows to the full standard.** Remaining approved rows still `signature_only`: OH 20 · KY 99 · IN 52 (plus 1 IA row not from these rosters).
+
+## 2026-12-23 — Batch 23 (`_apply-batch73.ts`): rest of the Ohio + Indiana queue — 12 to the full standard, 2 hidden, 47 partial
+
+**Owner rulings recorded** (notes only, no stance change):
+- #4540 Aletheia: "leave 1 as is" — the Dallas Statement affirmation outweighs Foothills; stays single_issue.
+- #2651 Hancock Reformed Baptist: "2 no" — a Frankfurt Declaration signing alone does not make a church transformationalist; stays single_issue.
+  Applied the same way to #2654 Harvest Bible Fellowship (anti-vaccine-mandate page), which stays single_issue.
+- #4536 RiverWind: owner said "maybe"; its other views (socialism series, State Capitol service, 2023 vision) were added to its note.
+  It stays single_issue until the owner decides.
+
+**Full standard (12)** (church site + socials + name searched against the six markers; nothing on the markers found unless stated):
+- Ohio: #4434 Valley Chapel, Fairfield (Michael Roe; pre-trib, church distinct from Israel → **dispensational**) · #4462 Revive Baptist, London
+  (Anthony Smith; no statement; "PATRIOTIC SUNDAY" titles are leads only) · #4465 Redeeming Grace, Ashland (Sam Flynn; no statement; AiG women's
+  conference page is AiG's own copy → no stance) · #4448 Camden First Southern (Greg Jackson; BF&M 2000 → complementarian / traditional).
+- Indiana: #2654 Harvest Bible Fellowship, Pendleton (site corrected to hbfpendleton.org; 1689; family-integrated; marriage page → traditional;
+  signer not named → `verify_pastor`) · #4494 Calvary Baptist, Greenfield (Roger Kinion; BF&M edition unstated → no stance) · #4495 Christ Church
+  Columbus (Andy Halsey; Evangel Presbytery mission church → Evangel constitution → **patriarchal** / traditional) · #4513 Grace Baptist, Kokomo
+  (signer = Associate Pastor "Drew" Matthews, NONLEAD; lead Kerry Williams; no stance) · #4518 Faith Family, Frankfort (Mark Sanders; BF&M 2000 as
+  amended 2023 → complementarian / traditional; leads: "Faith & Freedom: Blessed Is The Nation", "What the Bible Says About Voting") · #4525 Harbour
+  Shores, Cicero (Schultze + Fritz; men-only elders, traditional, "historically taught a Dispensational, Premillennial, Pretribulation Rapture
+  view" → dispensational) · #4537 Victory Baptist, Kokomo (Mike Ennis; premillennial pre-trib → premill; pastor's wife "in subjection to her
+  husband" → complementarian) · #4543 Sulphur Springs Christian, Middletown (C.J. Buskirk; no stance).
+
+**Hidden (approved=false, review_nonfit; backups `data/hidden-nonfit-2026-12-23-4498.json`, `-4470.json`):**
+- #4498 Word of Truth, Milford: "Pastor Mike and his wife -- co-pastor Deloris Kelley"; Ink Free News 2024 also says "Pastors Mike and Deloris Kelley".
+- #4470 "Bible Methodist Connextion of Churches", Arlington: this is the denomination, not a church. The signer Chris Cravens is the Heartland Regional Conference President.
+
+**Duplicates:** #4522 → `duplicate_of:4525` (Harbour Shores) · #4530 → `duplicate_of:119` (Bethel Reformed Baptist, Bluffton) · #4466 → #4383 (already flagged).
+
+**Signer gone:** #4458 Tallmadge: Rick Bowman died 2026-03-30 (`stale_leadership`, `verify_pastor`) · #4491 Whitesville: Whitacre retired 2019; now
+Andy Schindler · #4544 Cruciform: Brandon Scalf now at Heritage Church, Tulsa · #4520 Peru: Matthew Flenar's sermons end 2023; he is probably the
+"Pastor Matt Flenar" at Harmony Frankfort (#4036).
+
+**Wrong-church traps found** (the dossier site was a different church): hopebc.org (#4460), solidrockcommunity.org = Burton MI (#4452),
+westwoodac.org = Coquitlam BC (#4480), wellspring.one = Toms River NJ (#4493), thecrossingfc.org = Fort Collins (#4523), albchurch.org pages =
+Albanian Catholic, Hartsdale NY (#4531), zlcb.org = Bridgeville PA (#4533), castletonnaz.org = Nazarene (#4508), vcflive.org (#4507),
+firstbaptistelyria.org (#4439), other New Life churches (#4432), Faith on View article = a New York church (#4517).
+
+**Other partials:** No site was found for #4427 #4433 #4443 #4447 #4464 #4472 #4475 #4487 #4500 #4503 #4504 #4519 #4534 #4535. Cloudflare
+blocked #4477 #4492 #4516. The signer is not the listed pastor at #4486 #4505 #4532 #4539 (`verify_pastor`), #4509 (non-lead) and #4512
+(group leader only). #4499 Monon AG got `womens_ordination` (denominational). #4515 has an unrendered team page, #4488 a thin page, #4524 an empty
+staff page, and #4542 may be the same church as #4501. The batch-72 partials (#4497 #4501 #4511 #4514 #4541 #4529 #4496) were not re-touched.
+
+**Checks:** each full row has exactly one FULL block, no `signature_only`, and status researched. Each partial has one second-pass block and keeps
+`signature_only`. Both hides are approved=false + review_nonfit. There are no NUL bytes. The 16 StanceChange rows match the intended stances exactly.
+
+**Running total: 148 rows to the full standard.** Remaining approved rows still `signature_only`: OH 15 · IN 39 · KY 95 · IA 1 — the OH/IN remainder
+are all partials that need a site, a confirmed pastor, or a decision.
