@@ -6822,3 +6822,74 @@ Results: 51 full, 46 partial, 5 duplicates hidden, 177 StanceChanges. Denominati
   - #2261 Nick Winder (installed Nov 2026).
 - **CREC Idaho rows (#4933-#4939) are partial.** Sites and pastors were confirmed from the CREC roster, but sermons were not read. #4937 The King's Congregation has transformationalist leads ("Christ's crown rights ... in every area of life"; "builders who shape the culture").
 - **Other partial rows:** dead, Facebook-only or SermonAudio-only sites (#2126, #6465, #6440 not yet searched); no site at all (#3636, #3872, #6301, #6593, #3453, #2092, #2255, #3549, #4717); unread YouTube leads (#1760 "The Millennium", "Righteousness Exalts a Nation").
+
+## 2026-12-23 — Owner rulings on the batch 31-33 report (fixes)
+
+Scripts: `prisma/_restore-defaults-1223.ts`, `prisma/_apply-fixes-1223c.ts`, `prisma/_apply-fixes-1223d.ts` (actors as named; every stance change is in StanceChange).
+
+- **Denominational defaults restored** (owner: "Restore the defaults"):
+  - Batches 31-33 had reset 537 denomination-default stance fields to unknown on 83 full-research churches. All 537 were put back.
+  - Each restored field got a StanceChange row ("denominational default restored"). The 83 rows now have stanceBasis `mixed` and a "DEFAULTS RESTORED" note naming the fields.
+  - The engine (`prisma/_apply-engine.ts`) no longer clears defaults unless an item sets `clearDefaults`. Full rows that keep defaults get stanceBasis `mixed`, not `evidenced`.
+- **Eschatology premill → dispensational** (owner ruling on the dispensational markers): #5499, #5079, #5448, #91, #269, #5015. The `owner_eschatology` flags were removed.
+- **Hidden** (approved=false, backed up to `data/hidden-nonfit-2026-12-23-<id>.json`):
+  - #4419 Southside Community Church, Wooster OH. Cara Grimwood is "Music & Formation Minister" (the #4600 rule).
+  - #4444 Living Water CCCU, Kingston OH. The CCCU's own directory lists women pastors: "Rev. Wilma Erwin" (Garrison KY), "Rev. Lois Sullivan" (Auburn NY), "Rev. Martha Adams" (Mt Pleasant Mills PA), "Pastor Teresa Mumford" (Denton MD), "Pastor Sara Agosto" (Tucson AZ).
+  - #4567 Covenant of Grace SDB, Wellington KY. Confirmed SDB General Conference (seventhdaybaptist.org, 2025-06-25). That body accredits women pastors (ordination is left to local churches; first woman ordained 1885).
+  - #4611 New Life Apostolic Tabernacle, Paducah KY. Confirmed UPCI (Kentucky District UPCI directory: "Pastor Johnnie Draffen ... 1117 Bell Ave."). The UPCI licenses women ministers and is Oneness.
+  - #3639 Kassel Reformed Church. The malformed URC row is Kassel RCUS, Sheridan County ND. The 2014 RCUS abstract lists it meeting at St. Martin's Lutheran, Anamoose, with "Pastor: vacant". It is absent from the 2020 abstract and from the current RCUS map (whose only ND churches are Ashley, Dickinson and Minot), so it is treated as closed. Address and denomination were corrected before hiding.
+- **#4458 FBC Tallmadge OH, re-test:**
+  - Rick Bowman died 2026-03-30, and no successor is published (the site is a "coming soon" placeholder).
+  - pro_abolition and single_issue rested only on his H.B. 370 signature, so both were reset to unknown ("assume they are wrong if they can't be verified").
+  - Denomination set to GARBC; address 848 Southeast Ave; `pastor_vacant` flag; `signature_only` removed.
+- **#3045 Providence Church, Earleville MD:** no surname is published anywhere ("Pastor Darren" in the site, its feed and its schema data). `verify_pastor` stays on.
+- **Confirmed, no change:**
+  - Dallas affirmation → `anti_crt`.
+  - #2261 and #3824 keep CN sympathetic and culture `mixed`.
+  - #53 Christ Church LV stays partial.
+
+## 2026-12-24 — #3034 Noblesville Baptist Church: podcast transcribed
+
+Script: `prisma/_apply-fixes-1224a.ts`. No stance change; the evidence is new.
+
+- Source: the church's own podcast "NBC After Hours", transcribed locally with Whisper (speakers are not labelled).
+- Ep. 11 (March 2023): "we should publicly advocate for the elimination of abortion, for the good of our land"; it argues against heartbeat-bill logic.
+- Ep. 10: the interviewer describes "being more of an abolitionist ... here in Indiana, as we worked through this issue with our politicians". The guest (Andy Naselli) takes the incrementalist side.
+- Ep. 4 (January 2023): pulpits should teach that abortion "is murder"; "We're just using abortion as a test case".
+- pro_abolition stays (now church speech plus Tapp's signature). Culture stays `single_issue`.
+- Two YouTube videos were not read (sign-in required).
+
+## 2026-12-24 — Batches 34 and 35: DC WV SD ID MN IA (120) and KY, MA part 1 (80)
+
+Scripts: `prisma/_apply-batch84.ts`, `prisma/_apply-batch85.ts` (every stance change is in StanceChange). Result: 107 full, 76 partial, 17 hidden. Denominational defaults were kept.
+
+- **Method notes:**
+  - Site pages were crawled and searched for every marker word, not read word for word.
+  - YouTube is title-only from this machine. SermonAudio transcripts were read where a title pointed at a marker.
+  - Name searches are weak evidence for small churches. No name search was done for #986, #1014, #2844 (its own papers settle it), #2908, #4803; the tool declined the one for #1110 and #1111.
+- **Stances from the churches' own words:**
+  - #4704 Reformation Church, Washington IA (25 podcast transcripts): postmill, theonomic, patriarchal, CN affirm, culture mixed.
+  - #4811 Cornerstone, Alexandria MN: "abolition of abortion ... equal justice under the law for all persons including the unborn" → pro_abolition, single_issue, complementarian.
+  - #4656 Ascension Reformed, Red Oak IA: postmill; CN and theonomy sympathetic; culture mixed.
+  - #977 Christ Covenant, Versailles KY: postmill (replaces the PCA default), CN sympathetic, culture mixed. Federal Vision reading list recorded as a lead only.
+  - #5569 Christ Bible, Roseville MN (sermons and podcast transcribed): theonomy sympathetic ("the laws of our nation should be built upon those"), culture mixed. CN not set ("I don't embrace the term myself").
+  - #5344 Christ the King, Stillwater MN: patriarchal ("broad complementarianism or Biblical patriarchy ... mean the same thing"); incrementalist (Naselli on #3034's podcast); culture mixed.
+  - #2844 RBC Elizabethtown KY: non_theonomic and CN critical, from its elders' papers.
+  - #47 RBC Louisville: non_theonomic confirmed (Savastio, 30 Oct 2016). A former elder taught historic premillennialism in 2021; the amill entry was left.
+  - #3622 Hull HRC: culture mixed (Elshout 2022, Fintelman 2010; both have since left).
+- **Dispensational, from their own statements:** #156 Grace Baptist Willmar, #2396 Calvary Post Falls, #4874 Liberty Bible Crittenden (affirms the five points, "We Do Not Affirm Covenant Theology").
+- **Complementarian and/or traditional, own words:** #107, #155, #135, #2499, #2661, #2705, #2834, #3059, #3448, #4804, #4811, #4874, #5569, #5652, #5674, #6128.
+- **Founders-listing affirmations** (Danvers, Nashville, BF&M 2000, Dallas): set as in earlier batches; each note names the document.
+- **Reset: #3904 Rock Valley URC.** pro_abolition → unknown, single_issue → limited_mission. They rested only on Caleb Castro's signature. URCNA news shows he is a student and member of Cornerstone Sanborn, not Rock Valley's minister, and the pulpit is vacant (rule from #4458).
+- **Hidden, out of scope:**
+  - #2514 FBC Wellsburg WV (American Baptist; ABCUSA ordains women).
+  - #3243 Rising Sun, Pleasant Hill IA (a woman listed under "Rising Sun Ministers").
+  - #4701 True Words Baptist, Louisville ("We reject the doctrines of limited atonement, unconditional election, and irresistible grace").
+- **Hidden, proven duplicates:** 3415→5805, 3487→5792, 3857→5715, 3633→5706, 5765→3907, 5747→3908, 6406→3622, 6532→3683, 6464→3814, 6463→3815, 3905→5754, 4159→990, 2327→6558, 3388→4803. #4159's unsourced `postmill` was not carried over.
+- **Not proven:** #892/#900/#6060 (Ackley), #3903/#5743 (Sioux Falls), #3909/#5752 (Pella).
+- **Garbled "Idaho" rows (ARP roster import):**
+  - Corrected to Canada and flagged `outside_us`: #3445, #3448, #3534, #3588 (ON), #3586 (BC).
+  - #3496 corrected to South Carolina.
+- **Denomination corrections:** #3634 Golden Valley is independent, not URCNA; #3622 HRC; #3683 Presbyterian Reformed; #5545 North American Baptist; #5112 FEC (policy on women pastors not found, so held partial).
+- **Pastor corrections:** #891 David Hutchinson, #894 Dan Reed, #1110 Adin Yoon, #2167 Brian Behl, #5752 Paul Freswick, #980 Matt Soergel, #1010 Vagner Miranda, #1014 Jon Storck (transitional). #4804: Ryan Martin left in 2021, successor unknown. #1011: Daniel Rogers left in 2018.
+- **With the owner:** Canadian rows; #977 Federal Vision; #4811 (2021 militia video, Star Tribune); #4704 CN level; #4880 Oneness; #5569 culture.
