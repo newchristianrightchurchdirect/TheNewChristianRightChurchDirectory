@@ -6779,3 +6779,46 @@ The method is the same as Batch 31: denominational defaults that the full-standa
     - #93 "BIBLICAL MANHOOD + WOMANHOOD"
     - #565 "Of God and Nations" (2018)
     - #1391 discipleship hour titled under theonomy
+
+## 2026-12-23 — Batch 33 (SD, WV, ID; 102 rows; `prisma/_apply-batch83.ts`) — second 200 complete
+
+Results: 51 full, 46 partial, 5 duplicates hidden, 177 StanceChanges. Denominational defaults that weren't confirmed were cleared, as in Batches 31-32.
+
+- **#2261 New Geneva OPC, Idaho Falls. STANCE: christianNationalism → sympathetic; culture → mixed.**
+  - Source: its own Commitments page.
+  - Quotes: "the best form of government is the Christian Republic. The Church is obliged to be fully engaged supporting a Christian Republic and calling the civil authorities to repentance."
+  - No action was found. Owner to confirm.
+  - Theonomy lead, audio only: "Holiness, Our Neighbor, and Capital Crimes" (Lev 19-20, 2026).
+- **Eschatology from the pastors' own sermons:**
+  - #268 CRBC Bluefield → amill (McKinnon, Rev 20, 2010).
+  - #5742 Christ Reformed Nampa → amill (Nick Smith: "the millennium of Revelation 20 as speaking of the time between the Advents").
+- **Premill with DISPENSATIONAL MARKERS** (flagged `owner_eschatology`):
+  - #269 Living Stone: a rapture listed before the thousand-year reign.
+  - #5015 FBC Kenova: "instituted on the day of Pentecost ... Therefore ... premillennial".
+- **Gender and sexuality from the churches' own words:**
+  - #5005 Providence Huron: "Scripture reserves the office of elder for men".
+  - #5098 Central Valley Cascade: "office of pastor is limited to men".
+  - #5664 Creekside: "Elders and Deacons must be men".
+  - #110 Generations NW: Pastor/Elder "biblically chosen for men".
+  - #1762 Spearfish: "officers are to be men".
+  - Sexuality only: #108 Bayview and #4818 Kindred.
+- **Founders-directory affirmations** (the church's own record):
+  - Danvers → complementarian; Nashville → traditional; a recorded BF&M 2000 → both.
+  - **NEW, owner to confirm:** a Dallas Statement affirmation → socialJusticeStance `anti_crt`. This is the schema's own definition, applied for the first time, on 12 rows: 5005, 5097, 4722, 5015, 5098, 108, 5591, 5595, 5664, 3058, and partly via the site on 5005 and 5098.
+- **Duplicates proven and hidden:**
+  - #2132 → #3753 (coordinates about 20 m apart).
+  - #6302 → #1764 (same Facebook page).
+  - #2097 → #2086 (same address and site).
+  - #5611 → #5724 (same pastor; archived copy of the same site).
+  - #6403 → #2088 (one Pliny congregation on the PCA roster).
+- **Not proven, left as possible duplicates:** #6402/#2085 Kanawha Salines and #4149/#3279 Potter's Clay.
+- **Pastor corrections:**
+  - #901 Justin Poythress (Brad Chaney superseded).
+  - #111 Kevin Carlson.
+  - #5595 Douglas Kuhl.
+  - #2092: the old "John Rollins" belongs to Covenant Nitro, not Winifrede.
+  - #2133: pulpit vacant since Sept 2025.
+  - #6551 Todd Smith (installed 2024).
+  - #2261 Nick Winder (installed Nov 2026).
+- **CREC Idaho rows (#4933-#4939) are partial.** Sites and pastors were confirmed from the CREC roster, but sermons were not read. #4937 The King's Congregation has transformationalist leads ("Christ's crown rights ... in every area of life"; "builders who shape the culture").
+- **Other partial rows:** dead, Facebook-only or SermonAudio-only sites (#2126, #6465, #6440 not yet searched); no site at all (#3636, #3872, #6301, #6593, #3453, #2092, #2255, #3549, #4717); unread YouTube leads (#1760 "The Millennium", "Righteousness Exalts a Nation").

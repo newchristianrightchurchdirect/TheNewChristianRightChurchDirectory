@@ -2,7 +2,7 @@
 
 Generated 2026-12-24 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 246 rows — AK 5 (5 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 1 (0 partial) · IN 38 (38 partial) · KY 76 (76 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 4 (4 partial) · NH 6 (6 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 13 (13 partial) · RI 2 (2 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WY 8 (8 partial)
+**Totals:** 292 rows — AK 5 (5 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 1 (0 partial) · ID 17 (17 partial) · IN 38 (38 partial) · KY 76 (76 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 4 (4 partial) · NH 6 (6 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 13 (13 partial) · RI 2 (2 partial) · SD 14 (14 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WV 15 (15 partial) · WY 8 (8 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -85,6 +85,43 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 ## IA — 1 rows, 0 partial
 
 - **#3910 Providence Reformed Church**, Des Moines — UNTOUCHED · flags: corrected
+
+## ID — 17 rows, 17 partial
+
+- **#2255 Arco**, Arco — PARTIAL 2026-12-23 · flags: denom_verify, verify_open
+  Arco OPC: no website; directories list it as closed (159 North Idaho Street / 320 N Water St). A December 2026 East Idaho News article about a new Arco congregation does not name a denomination.
+- **#3279 The Potter's Clay Church**, Hazelton — PARTIAL 2026-12-23
+  No website found for The Potter's Clay Church, Hazelton. POSSIBLE DUPLICATE of #4149 (not proven).
+- **#3549 First Presbyterian Church**, PO Box 1066 — PARTIAL 2026-12-23 · flags: city_is_county, corrected
+  No website for this row ("First Presbyterian Church", URC, Idaho); no matching URCNA congregation was found.
+- **#3893 Cloverdale United Reformed Church**, Boise — PARTIAL 2026-12-23
+  The site (cloverdaleurc.org) gives about 500 characters on 2026-12-23. Pastor Russell Herman (earlier note) is not re-confirmed.
+- **#4149 The Potters Clay Church**, Hazelton — PARTIAL 2026-12-23 · flags: duplicate_of:3279
+  POSSIBLE DUPLICATE of #3279 The Potter's Clay Church, Hazelton — not proven (addresses differ: 315 W Front St vs 423 S Kimball Ave; this row's coordinates point to South Carolina). Its postmill value came from the postmillennialworldview.com import, whose p…
+- **#4717 Household of Faith Reformed Church**, Moyie Springs — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
+  Household of Faith Reformed Church, 3331 Roosevelt Road, Moyie Springs (NCFIC network listing): no website or other listing found (searches 2026-12-23). Pastor Bobby Read Jr (NCFIC) is not re-confirmed.
+- **#4933 Christ Church Troy**, Troy — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
+  CREC (Communion of Reformed Evangelical Churches) roster, read 2026-12-23. "Christ Church Troy" — "A Mission Church of Christ Church, Moscow"; no website and no pastor listed.
+- **#4934 Emmanuel Reformed Church**, Moscow — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
+  CREC (Communion of Reformed Evangelical Churches) roster, read 2026-12-23. Emmanuel Reformed Church, Moscow; Pastor Jeff Harlow; site emmanuelkirk.com (about 10,000 characters read: names Patch Blakey, Ryan Handerman, Justin Swift, Jeff Harlow, Mike Abels; …
+- **#4935 King's Covenant Church**, Nampa — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
+  CREC (Communion of Reformed Evangelical Churches) roster, read 2026-12-23. King's Covenant Church, Nampa — "Mission Church of The King's Congregation"; Pastor Nathan Dowd (roster); site kingscovenant.com lists elders pro tem Alan Burrow, Jonathan Jones, Cas…
+- **#4936 Palouse Fellowship**, Moscow — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
+  CREC (Communion of Reformed Evangelical Churches) roster, read 2026-12-23. Palouse Fellowship, Moscow; Elder Jonathan McIntosh (roster); its site (palousefellowship.org) gives about 600 characters.
+- **#4937 The King's Congregation**, Meridian — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
+  CREC (Communion of Reformed Evangelical Churches) roster, read 2026-12-23. The King's Congregation, Meridian (thekingscongregation.com). Its own text: "where Christ's crown rights are openly confessed and joyfully practiced in every area of life"; "We equip…
+- **#4938 Trinity Reformed Church**, Moscow — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
+  CREC (Communion of Reformed Evangelical Churches) roster, read 2026-12-23. Trinity Reformed Church, Moscow (trinitykirk.com, about 7,500 characters read; no statement on civil law, theonomy or Federal Vision). Pastors per roster: Joshua Appel, CJ Bowen, Rya…
+- **#4939 Valley Covenant Church**, Lewiston — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
+  CREC (Communion of Reformed Evangelical Churches) roster, read 2026-12-23. Valley Covenant Church, 1228 9th Ave, Lewiston (valleycovenantchurch.org). Sermons not read.
+- **#5591 Valley Bible Church, Kooskia**, Kooskia — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site (valleybiblechurchkooskia.org) gives under 300 characters on 2026-12-23. Its Founders Ministries directory listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER SET TO complementarian; the Nash…
+- **#6063 Boise Presbyterian Church**, Boise — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  The site (boisepres.org) gives about 470 characters on 2026-12-23. Rev. Brian Frey (PCA roster import) is not re-confirmed.
+- **#6440 Providence Bible Presbyterian Church**, Bonners Ferry — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  Providence Bible Presbyterian Church, 6530 Washington Street, Bonners Ferry (BPC, Great Western Presbytery; planted 2010). Pastor: Rev. Leonard W. (Len) Pine, D.Min. (church's SermonAudio about page). Only a SermonAudio site (providencebpcidaho); sermons no…
+- **#6465 Treasure Valley RP Church**, Meridian — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  Treasure Valley Reformed Presbyterian Church (RPCNA mission work), 237 E State Ave, Meridian (meets at Compass Charter School). Pastor: Rev. Ryan Hemphill (RPCNA directory). Only a SermonAudio site (treasurevalleyrpc); its sermons were not searched in this …
 
 ## IN — 38 rows, 38 partial
 
@@ -498,6 +535,37 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#3349 Grace Orthodox Presbyterian**, Barrington — PARTIAL 2026-12-23 · flags: website_conflict, denom_verify
   WRONG-CHURCH TRAP: the row's website (graceopcpgh.org) is Grace OPC, Pittsburgh — a different church; nothing from it is used here, and the website is cleared. The only trace of a Barrington congregation is a directory listing (ebiblestories) for "Grace Ort…
 
+## SD — 14 rows, 14 partial
+
+- **#61 Grace Reformed Church**, Rapid City — PARTIAL 2026-12-23 · flags: denom_corrected, corrected
+  The site (gracereformedrapidcity.com) gives under 500 characters on 2026-12-23. Pastor David Fagrey (earlier note) is not re-confirmed.
+- **#1759 Germantown Presbyterian Church**, Chancellor — PARTIAL 2026-12-23 · flags: denom_verify
+  The site (sites.google.com/site/germantown…) gives about 1,200 characters and no beliefs or staff page on 2026-12-23. Pastor P.J. Morgan (earlier note) is not re-confirmed.
+- **#1760 Lennox Ebenezer Presbyterian Church**, Lennox — PARTIAL 2026-12-23
+  Lennox Ebenezer Presbyterian Church (PCA); Teaching Elder Rev. Ethan Sayler (church site). YouTube titles "The Millennium and the Great White Throne" (Revelation 20, 2022) and "Righteousness Exalts a Nation" (Proverbs 14:34, 2020) decide the eschatology and…
+- **#1761 Living Hope Community Church**, Tea — PARTIAL 2026-12-23
+  The site (tealivinghope.org) gives under 300 characters on 2026-12-23. Pastor Wayne W. Reed (earlier note) is not re-confirmed.
+- **#1764 Reformed Presbyterian Church**, Lemmon — PARTIAL 2026-12-23 · flags: denom_verify
+  The row's website is a Facebook page (rpclemmon), which cannot be read from here; the row is not on the PCA's current directory.
+- **#2126 Bethlehem Reformed**, Freeman — PARTIAL 2026-12-23
+  Bethlehem Reformed OPC, 300 S. Relanto Street, Freeman (SermonAudio broadcaster brcopcfreeman; no other site). Its sermons were not searched in this pass; no pastor is named in the listing read.
+- **#2128 Westminster**, Hamill — PARTIAL 2026-12-23
+  Westminster OPC, Hamill: its site is a Substack (about 3,400 characters) with no beliefs or staff page; no pastor named.
+- **#3632 Eureka Reformed Church**, Eureka — PARTIAL 2026-12-23 · flags: denom_corrected, corrected
+  The row's website is a Facebook page (EurekaRCUS), which cannot be read from here.
+- **#3635 First Reformed Church**, Herreid — PARTIAL 2026-12-23 · flags: denom_corrected, corrected
+  The row's website is a Facebook page (herreidreformed), which cannot be read from here.
+- **#3636 Hosmer Reformed Church**, Hosmer — PARTIAL 2026-12-23 · flags: denom_verify
+  No website, staff listing or statement of faith was found; FaithStreet lists "Hosmer Reformed Church, Reformed (RCUS)", so the row's "URC" denomination is doubtful.
+- **#3840 Heritage Protestant Reformed**, Sioux Falls — PARTIAL 2026-12-23
+  The site (reformedsiouxfalls.org) gives about 1,200 characters on 2026-12-23. YouTube: many sermon titles (Israel 14, nation 6) are expositions; unread.
+- **#3872 Netherlands Reformed Congregations**, Sioux Falls — PARTIAL 2026-12-23 · flags: website_removed
+  No website for this row. The only Netherlands Reformed congregation found in the state is at 2201 S Western Ave, Sioux Falls (directory listing); not confirmed as this row.
+- **#6301 All Nations Presbyterian Church**, Martin — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  No website, listing or news item names "All Nations Presbyterian Church" in South Dakota (searches 2026-12-23); the PCA Historical Center list does not include it. Rev. Ferris Bauman (roster import) is not confirmed.
+- **#6593 Murdock Memorial Orthodox Presbyterian Church**, Bancroft — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  Murdock Memorial OPC, Bancroft: no website found. The OPC registry lists pastors through Young-Jun Son (2005); no current pastor found.
+
 ## UT — 11 rows, 11 partial
 
 - **#247 Christ Fellowship**, Harrisville — PARTIAL 2026-12-23 · flags: family_integrated, corrected, verify_stance, location_conflict, founders_listed
@@ -542,6 +610,39 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 
 - **#3693 Seattle Lamp First Presbyterian Church (시애틀남포제일장로교회)**, Seattle — PARTIAL 2026-12-23 · flags: corrupted, denom_verify
   MALFORMED ROW, MOVED NE -> WA: city "Location", website "https://Presbytery: Korean Southwest" (a presbytery name, not a URL), address 11508 Roosevelt Way — that is Roosevelt Way NE, Seattle, WA 98125 (the "NE" quadrant became the state). A Washington direc…
+
+## WV — 15 rows, 15 partial
+
+- **#270 New Beginnings Reformed Baptist Church**, Ronceverte — PARTIAL 2026-12-23
+  The site (nbreformedchurch.org) does not respond on 2026-12-23.
+- **#272 Redeeming Grace Reformed Baptist Church**, Wheeling — PARTIAL 2026-12-23 · flags: family_integrated, founders_listed
+  The site (gracewhg.org) gives about 1,100 characters on 2026-12-23. Its Founders Ministries directory listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER SET TO complementarian.
+- **#2083 Christ Community Church**, Fairmont — PARTIAL 2026-12-23 · flags: denom_verify
+  The site (christcommunitychurchpca.com) gives under 200 characters on 2026-12-23.
+- **#2084 Covenant Presbyterian Church**, Nitro — PARTIAL 2026-12-23
+  The site (covenantpcawv.org) gives under 200 characters on 2026-12-23. SermonAudio broadcaster covenantpcawv exists (not searched).
+- **#2085 Kanawha Salines Presbyterian Church**, Malden — PARTIAL 2026-12-23 · flags: denom_verify
+  The site (kanawhasalinespresby.org) gives under 200 characters on 2026-12-23. Not on the PCA's current directory; POSSIBLE DUPLICATE of #6402 (not proven).
+- **#2088 Pliny Presbyterian Church**, Pliny — PARTIAL 2026-12-23 · flags: city_is_county, denom_verify
+  Pliny Presbyterian Church, Pliny (PCA, New River Presbytery; organized 1907): no website; the PCA succession list shows the pulpit vacant 2001-2019. The duplicate #6403 is hidden into this row.
+- **#2090 Redeemer Presbyterian Church**, Hurricane — PARTIAL 2026-12-23
+  The site (redeemerpcawv.org) gives under 200 characters on 2026-12-23.
+- **#2091 Trinity Presbyterian Church**, New Martinsville — PARTIAL 2026-12-23
+  The site (trinitypcawv.org) gives under 200 characters on 2026-12-23. Rev. Dennis Bills (PCA roster import) is not re-confirmed.
+- **#2092 Winifrede Presbyterian Church**, Winifrede — PARTIAL 2026-12-23 · flags: corrected, denom_verify
+  Winifrede Presbyterian Church, 2919 Fields Creek Road, Winifrede (PCA, New River): no website. The row's "Minister: Rev. John H. Rollins Jr." is WRONG — the PCA succession list places him at Covenant Presbyterian, Nitro (1998-2018); a 2025 PCA questionnaire…
+- **#3041 Second Baptist Church**, Martinsburg — PARTIAL 2026-12-23 · flags: founders_listed
+  The site (secondbaptistwv.com) gives under 200 characters on 2026-12-23. Its Founders Ministries directory listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER SET TO complementarian; the Nashville Sta…
+- **#3453 New Lebanon ARP Church**, Sinks Grove — PARTIAL 2026-12-23
+  New Lebanon ARP Church: no website found; a directory places it at 10 Neff Orchard Rd, Ronceverte, while WVU archive photos place a New Lebanon ARP church near Union, Monroe County — not reconciled.
+- **#3457 Fairlea ARP Church**, Ronceverte — PARTIAL 2026-12-23
+  The site (arpchurchfairlea.wordpress.com) says "Please visit our new website at https://arpchurchfairlea.org", which was not read on 2026-12-23. Pastor Ike Hughes (earlier note) is not re-confirmed.
+- **#5097 Grace Baptist Church**, Parkersburg — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site (GBCParkersburg.org) gives about 1,700 characters on 2026-12-23. Its Founders Ministries directory listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER SET TO complementarian; the Nashville St…
+- **#5688 Emmanuel Baptist Church**, Great Cacapon — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site (Gracepeaceandtruth.com) gives about 500 characters on 2026-12-23. Pastor Larry Tomlinson (Founders listing) is not re-confirmed.
+- **#6402 Kanawha Salines Presbyterian Church**, Charleston — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
+  The site (kanawhasalinespca.com) gives about 300 characters on 2026-12-23. POSSIBLE DUPLICATE of #2085 (same name; Malden is in the Charleston area) — not proven: the two rows give different websites and no shared address.
 
 ## WY — 8 rows, 8 partial
 
