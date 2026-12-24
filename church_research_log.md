@@ -6743,3 +6743,39 @@ These rows had been researched earlier, mostly with **denominational-default sta
 - **#231 Quidnessett:** the old zionist=yes and dispensational values were IFB defaults. They are now cleared.
 - **#53 Christ Church Las Vegas (CREC):** partial, with theonomy and Federal Vision leads from its own text. Its old federalVision=critical default still stands, because the row is partial; it should be cleared when the row is finished.
 - **Partial (15 rows):** dead or Facebook-only sites, unread YouTube leads (#274 "Q&A on Israel", #250 "What About Israel?", #276 Law/Gospel class), or no pastor named.
+
+## 2026-12-23 — Batch 32 (NH, MT, CT, NM, DE; 69 rows; `prisma/_apply-batch82.ts`)
+
+The method is the same as Batch 31: denominational defaults that the full-standard read does not confirm are reset to unknown. Every reset is a StanceChange row, and its oldValue keeps the previous default. Results: 48 full, 20 partial, 1 hidden, 361 StanceChanges.
+
+- **#96 Grace and Truth Community Church, Felton DE. STANCE: abolition → pro_abolition; culture → single_issue; gender → complementarian.**
+  - Source: its own pulpit (SermonAudio transcripts).
+  - "Abolishing Abortion" (2021): "The only bills ... that we should fight for as a church ... completely seek to abolish abortion in total"; "I call myself an abolitionist."
+  - 2022: those who abort "should be treated as criminals."
+  - "Women Learning, But Not Teaching" (2022): "women are to learn, but not to teach or have authority over men."
+- **#91 Calvary Baptist Windsor Locks. STANCE: sexuality → traditional; eschatology → premill.** Its statement teaches a pre-tribulation rapture and a literal 1000 years. Those are DISPENSATIONAL MARKERS, so the row is flagged `owner_eschatology` for the owner to decide.
+- **#196 Providence Christian Rio Rancho. STANCE: gender → complementarian; sexuality → traditional.** Its statement says "differences in roles and authority", and it subscribes to the Declaration of the Complementary Roles of Church and Family. No elder is named, so the row is flagged verify_pastor.
+- **#95 Hope Bible Seaford. STANCE: sexuality → traditional.**
+- **Gender → complementarian from their own words:**
+  - #572 Crossroads DE: "elders who are men".
+  - #1392 Redeemer Manchester: teaching elders are "men specially charged to preach".
+- **#68 Bryce Avenue (White Rock) HIDDEN as duplicate_of:1429.** Same address (333 Bryce Ave), same website, coordinates about 1 km apart.
+- **#1431 renamed City Presbyterian Church** (formerly Crossroads Fellowship). The site and the PCA roster both use the new name.
+- **New pastors found on the churches' own sites (old names superseded):**
+  - #1263 Russ Tamm
+  - #580 Shaun Fink
+  - #1391 James Pavlic
+  - #1432 Gavyn Chavez
+  - #579 Daniel Henderson
+  - #1394 Jason Kleber
+- **Leads only; no stance set:**
+  - #560: the pastor recommends Baucham's "Faultlines".
+  - #187: "What Makes a Great Nation?" (2003, a former preacher).
+  - #30: hosts the "Dr. Gary North Roundtable" conference. The row's stances are already evidenced.
+- **Partial (20 rows):**
+  - Dead, Cloudflare-blocked or Facebook-only sites, and one wrong-site risk (#558).
+  - Unread YouTube leads:
+    - #3886 "Is Christ Restoring Israel?"
+    - #93 "BIBLICAL MANHOOD + WOMANHOOD"
+    - #565 "Of God and Nations" (2018)
+    - #1391 discipleship hour titled under theonomy
