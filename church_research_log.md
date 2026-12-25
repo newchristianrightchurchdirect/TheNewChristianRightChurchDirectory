@@ -6989,3 +6989,15 @@ Script: `prisma/_apply-batch91.ts`. Result: 78 full, 14 partial, 12 hidden.
 - **Duplicates hidden:** 5195→86 (now Calvary Covenant Church), 5483→88, 5478→5304, 5960→545, 2123→6543, 2125→3695, 3669→5753, 6456→3762, 6455→3764, 6415→3846, 4922→3269. Not merged: 2607 and 2878.
 - **Hidden:** #3748 Corona Presbyterian belongs to ECO, which ordains women.
 - **Corrections:** #2582's web address pointed to another church and was replaced with gracegreeley.org; #556's address now leads to a gambling site and was removed; #3765's address was wrong and was removed; pastors corrected on #550 and #555.
+
+## 2026-12-25 — Batch 42 (the 1,000 run, part 7): NE (109)
+
+Script: `prisma/_apply-batch92.ts`. Result: 55 full, 50 partial, 4 hidden.
+
+- Most Nebraska rows carried pro_abolition and single_issue because their pastors signed the 2024 Nebraska statement for equal protection. Each signer was checked against the church's current site. Where the signer still serves, the stances stay.
+- **Reset to unknown because the signer has gone** (rule of 2026-12-03): #180 Columbus First Baptist (Rob Clay; no senior pastor since 12 March 2026), #3653 Emmanuel Reformed, Sutton (Carl Gobelman, followed by Martin DeWitt), #4233 Alma Berean (Tom Walker), #4283 Valentine Berean (Scott McClellen, died 2026), #4295 Columbus Berean (Justin Bebb, followed by Jim Kluth), #4296 Hope EFC, Kearney (Eric Jones; interim now), #4321 Pleasant View (David Watson, followed by Bob Gannon).
+- **Stances from the churches' own words:**
+  - #4280 Heartland, Norfolk: the pastor's blog post "Engaging politics" (1 Nov 2026) → culture mixed, anti_crt. Its recorded website belonged to another church and was removed.
+  - #4311 → anti_crt. #4246, #4303 → dispensational. #4234, #4267, #4271, #4300, #4329 → premill. #4224, #4240, #4299, #4314 adopt the Baptist Faith and Message 2000 → complementarian, traditional.
+- **Hidden:** duplicates 1384→4320 and 1389→4301; #4305 (woman pastor); #4310 First Baptist, Norfolk (probably American Baptist; hidden until its denomination is known).
+- **Pastors corrected:** #182, #183, #4223, #4301. #1381 is vacant.

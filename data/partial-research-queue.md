@@ -2,7 +2,7 @@
 
 Generated 2026-12-25 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 573 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · BC 1 (1 partial) · CO 14 (14 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 38 (38 partial) · KS 21 (21 partial) · KY 98 (98 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 3 (3 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 12 (12 partial) · OK 16 (16 partial) · ON 4 (4 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
+**Totals:** 623 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · BC 1 (1 partial) · CO 14 (14 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 38 (38 partial) · KS 21 (21 partial) · KY 98 (98 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 53 (53 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 12 (12 partial) · OK 16 (16 partial) · ON 4 (4 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -827,12 +827,112 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#4008 Valley Community Fellowship Ch**, Mark Hogan — PARTIAL 2026-12-23 · flags: corrupted
   MALFORMED ROW: city and address are both "Mark Hogan" (a person's name) and there is no website; the "Pastor Mark Hogan" theologicalNotes were template text and are cleared. The congregation could not be identified.
 
-## NE — 3 rows, 3 partial
+## NE — 53 rows, 53 partial
 
+- **#180 Columbus First Baptist Church**, Columbus — PARTIAL 2026-12-25 · flags: founders_listed, pastor_vacant, stance_reverted
+  The 2024 Nebraska statement for equal protection was signed by Rob Clay. The church has been looking for a senior pastor since 12 March 2026 (Founders job listing), so ABOLITION and CULTURE go back to unknown (rule of 2026-12-03). The church site blocks aut…
+- **#1385 Grace Reformed Church Gretna**, Gretna — PARTIAL 2026-12-25 · flags: denom_verify
+  The recorded site does not answer, the PCA directory does not list it, and it shares an address with Grace Church PCA, Fremont (#1383); they were not merged, because nothing else ties them together.
 - **#2111 Faith**, Lincoln — PARTIAL 2026-12-23
   The site is minimal: services, a verse (Prov. 6:20–21), and "The Sunday Morning Worship Service is now streamed privately via Zoom". Sermon page: Rev. Roy Miller preaching through Revelation 22 and 1 and 5 (Oct.–Dec. 2026); audio only, no transcripts, and t…
 - **#2496 First Baptist Church**, Tekamah — PARTIAL 2026-12-23
   Facebook only (the row's website); Facebook blocks automated reading. A Baptist-history page says it was founded in 1858 ("the oldest Baptist Church in Nebraska"); 1116 K Street, Tekamah; a food pantry runs there on Sundays. No pastor named anywhere, and no…
+- **#3647 Omaha Reformed Church**, Omaha — PARTIAL 2026-12-25
+  The RCUS directory (read 2026-12-25) lists it, with no minister named. The site does not name the pastor who signed the 2024 Nebraska statement, so his ministry here could not be confirmed. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (2…
+- **#4226 Aurora Evangelical Free Church**, Aurora — PARTIAL 2026-12-25
+  The recorded site does not answer (2026-12-25).
+- **#4228 Ord Evangelical Free Church**, Ord — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4231 Sandhills Church of Hope**, Cody — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4232 Chalk Hills Community Church**, Scotia — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4235 Burwell Baptist Church**, Burwell — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4236 Syracuse Bible Church**, Syracuse — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4237 Zion Countryside Church**, Fairbury — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4242 Rock of Ages Lutheran Church**, Gordon — PARTIAL 2026-12-25
+  The site blocks automated reading.
+- **#4248 St. Paul Lutheran Church**, Wisner — PARTIAL 2026-12-25
+  The site gives only about 1047 characters of text. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is quoted here bears on a marker.
+- **#4251 New Breath Church**, Lincoln — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4252 Gandy Community Bible Church**, Gandy — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4255 Cornerstone Community Church**, Fairbury — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4256 Ridgeview Bible Church**, Chadron — PARTIAL 2026-12-25
+  The site does not name the pastor who signed the 2024 Nebraska statement, so his ministry here could not be confirmed.
+- **#4257 Mount Calvary Lutheran Church**, Fullerton — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4258 Living Water Evangelical Free Church**, South Sioux City — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4259 Pleasant Point Community Church**, Ellsworth — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4262 Living Life Reformed Church**, Firth — PARTIAL 2026-12-25
+  The recorded site does not answer (2026-12-25).
+- **#4263 GracePoint**, Ogallala — PARTIAL 2026-12-25
+  The site does not name the pastor who signed the 2024 Nebraska statement, so his ministry here could not be confirmed.
+- **#4265 Firth Bible Church**, Firth — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4266 Sandhills Community Bible Church**, Mullen — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4268 Trinity Lutheran Church**, Schuyler — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4269 Grace Community Fellowship**, Chappell — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4270 Lighthouse Baptist Church**, Loomis — PARTIAL 2026-12-25
+  The recorded site does not answer (2026-12-25).
+- **#4272 New Hope Church**, Ogallala — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4273 Stanton Evangelical Free Church**, Stanton — PARTIAL 2026-12-25
+  The site gives only a page of text, but it names Clint Hogrefe, who signed the 2024 Nebraska statement, as pastor.
+- **#4274 Hope Center Church**, Beaver Crossing — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4279 First Trinity Lutheran Church**, Beatrice — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4280 Heartland Church**, Norfolk — PARTIAL 2026-12-25
+  The recorded site belongs to another Heartland Church (a different pastor and staff), so it was taken off the row; the Norfolk church's own site was not found. Its pastor's public blog ("Engaging politics", 1 November 2026, read 2026-12-25) says: "Should Ch…
+- **#4281 Community Bible Church**, Central City — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4282 Saint Matthew Baptist Church**, Omaha — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4285 First Baptist Cairo**, Cairo — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4286 Berean Bible Church**, Broken Bow — PARTIAL 2026-12-25
+  The site does not name the pastor who signed the 2024 Nebraska statement, so his ministry here could not be confirmed. Its statement says members are "called to defend, protect, and value all human life".
+- **#4288 Bethlehem Lutheran Church**, Crete — PARTIAL 2026-12-25
+  The site does not name the pastor who signed the 2024 Nebraska statement, so his ministry here could not be confirmed.
+- **#4289 Grace Baptist Church**, Saint Paul — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4291 Alliance Evangelical Free Church**, Alliance — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4293 Faith Family Baptist Church**, Tekamah — PARTIAL 2026-12-25
+  First Baptist Church (#2496) is close by in Tekamah, but the names differ and nothing proves they are one church.
+- **#4304 Spirit of Faith Church**, Chadron — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4306 Freedom Baptist Church**, Stamford — PARTIAL 2026-12-25
+  The recorded site does not answer (2026-12-25).
+- **#4307 Lighthouse Church**, Auburn — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4308 Fellowship Bible Church**, Newman Grove — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4309 Victory Christian Fellowship**, Columbus — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4316 Shell Creek Baptist Church**, Columbus — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4325 St. John's Lutheran Church**, Beemer — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4326 Zion Lutheran Church**, Bancroft — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4330 Community of Believers Church**, Creighton — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4339 Tallin Church**, Gothenburg — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#4340 Amazing Grace Church**, Thedford — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
 - **#5721 Sovereign Grace Reformed Church**, Morrill — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
   The row's website (sovereigngracereformedchurch.wordpress.com) renders empty. A directory lists "Sovereign Grace Church", 313 Jirdon Avenue, Morrill, NE 69358, (308) 247-2741, with no denomination or pastor; the RCUS roster is the only source for the RCUS l…
 
