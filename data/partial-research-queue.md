@@ -2,7 +2,7 @@
 
 Generated 2026-12-25 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 623 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · BC 1 (1 partial) · CO 14 (14 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 38 (38 partial) · KS 21 (21 partial) · KY 98 (98 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 53 (53 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 12 (12 partial) · OK 16 (16 partial) · ON 4 (4 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
+**Totals:** 653 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · BC 1 (1 partial) · CO 14 (14 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 64 (64 partial) · KS 21 (21 partial) · KY 98 (98 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 53 (53 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 16 (16 partial) · OK 16 (16 partial) · ON 4 (4 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -307,8 +307,46 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6465 Treasure Valley RP Church**, Meridian — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   Treasure Valley Reformed Presbyterian Church (RPCNA mission work), 237 E State Ave, Meridian (meets at Compass Charter School). Pastor: Rev. Ryan Hemphill (RPCNA directory). Only a SermonAudio site (treasurevalleyrpc); its sermons were not searched in this …
 
-## IN — 38 rows, 38 partial
+## IN — 64 rows, 64 partial
 
+- **#120 Christ Reformed Baptist Church**, New Castle — PARTIAL 2026-12-25 · flags: family_integrated
+  The site blocks automated reading. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
+- **#954 Covenant Presbyterian Church**, Hammond — PARTIAL 2026-12-25 · flags: denom_verify
+  The recorded site does not answer (2026-12-25), and the PCA directory does not list this church.
+- **#956 Eunhye Korean Presbyterian Church of Indianapolis**, Indianapolis — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Paul Eun Sung Cho. The site answers with only a few lines of text.
+- **#966 Trinity Presbyterian Church**, DeMotte — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Stephan Van Eck. The recorded site does not answer (2026-12-25).
+- **#969 Westminster Presbyterian Church**, Vincennes — PARTIAL 2026-12-25 · flags: denom_verify
+  The recorded site does not answer (2026-12-25), and the PCA directory does not list this church.
+- **#2535 Gospel Avenue Bible Church**, Richmond — PARTIAL 2026-12-25
+  The recorded site does not answer (2026-12-25).
+- **#2546 Grace Baptist Church**, Warsaw — PARTIAL 2026-12-25
+  The site blocks automated reading.
+- **#2649 Green River Area Deaf Fellowship**, Evansville — PARTIAL 2026-12-25
+  The only web address is a Facebook page, which cannot be read here.
+- **#2893 Sovereign Grace Baptist Church**, Brownsburg — PARTIAL 2026-12-25 · flags: corrected
+  The recorded site does not answer (2026-12-25).
+- **#3115 Northside Reformed Baptist Church**, Highland — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#3606 Bloomington Reformed Presbyterian Church**, Bloomington — PARTIAL 2026-12-25 · flags: denom_verify
+  No website is recorded and none was found (2026-12-25). CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
+- **#3608 Reformed Presbyterian Church of Southside Indianapolis**, Indianapolis — PARTIAL 2026-12-25 · flags: denom_verify
+  The RPCNA directory (read 2026-12-25) lists it, with no minister named. No website is recorded and none was found (2026-12-25).
+- **#3681 Presbyterian Reformed Church of Jasper**, Jasper — PARTIAL 2026-12-25
+  The recorded site does not answer (2026-12-25).
+- **#3785 Reformed Presbyterian Church**, Lafayette — PARTIAL 2026-12-25 · flags: website_removed, denom_verify
+  No website is recorded and none was found (2026-12-25). CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
+- **#3786 Immanuel Church**, West Lafayette — PARTIAL 2026-12-25 · flags: denom_verify
+  No website is recorded and none was found (2026-12-25).
+- **#3787 Sycamore Reformed Presbyterian Church**, Kokomo — PARTIAL 2026-12-25 · flags: denom_verify
+  The site gives only about 38 characters of text. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
+- **#3817 Christ Reformed Presbyterian Church, RPCNA**, Indianapolis — PARTIAL 2026-12-25 · flags: denom_verify
+  No website is recorded and none was found (2026-12-25).
+- **#3949 Covenant Reformed Presbyterian Church**, Evansville — PARTIAL 2026-12-25 · flags: denom_verify
+  The site gives only about 1121 characters of text.
+- **#4006 Cornerstone Fellowship Church**, Newburgh — PARTIAL 2026-12-25
+  The recorded site does not answer (2026-12-25).
 - **#4486 University Lutheran Church**, West Lafayette — PARTIAL 2026-12-23 · flags: verify_pastor
   University Lutheran Church (LCMS mission congregation, 460 Northwestern Ave) names Senior Pastor DeBlieck and Associate Pastor Daniel Harrison — not the signer Justin Herman. NAME TRAP: heyjustinherman.com is a Pastor Justin Herman with no tie found to this…
 - **#4487 Christian Life Centre**, Shelbyville — PARTIAL 2026-12-23
@@ -385,6 +423,20 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   Possibly the same church as #4501 (newpalestinebiblechurch.org); Carthage is not established and signer Rex Smith is not on its leadership page. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only public act on r…
 - **#4544 Cruciform Church**, Indianapolis — PARTIAL 2026-12-23 · flags: stale_leadership
   SIGNER HAS MOVED: his own Substack says "Brandon Scalf is the Preaching Pastor at Heritage Church in Tulsa, Oklahoma". The current Cruciform pastor is not established. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row…
+- **#4693 Goshen First Brethren Church**, Goshen — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
+  No website is recorded and none was found (2026-12-25).
+- **#5260 Lakeshore Baptist Church**, Gary — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site gives only sermon titles and links. LEAD ONLY: "What God Says About Abortion" (David Green, 26 June 2022, two days after the Dobbs ruling); the sermon was not transcribed.
+- **#5431 Mount Moriah Baptist Church**, Otisco — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The recorded site does not answer (2026-12-25). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Nashville Statement → SEXUALITY traditional; the Baptist Faith and Message 2000 as its recorded confess…
+- **#5444 Colgate Baptist Church**, Clarksville — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site has been switched off by its host ("Customer Cancelled Site Disabled"), so the address was taken off the row. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER compl…
+- **#5628 The Remnant Reformed Baptist Church**, Scottsburg — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site blocks automated reading.
+- **#5687 Christ Fellowship Church**, Edinburgh — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed, name_collision
+  The site blocks automated reading. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Statement on Social…
+- **#6083 Fountain Square Presbyterian Church**, Indianapolis — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The PCA directory (read 2026-12-25) lists it with Rev. Pat Hickman. The site fails with a certificate error (2026-12-25).
 
 ## KS — 21 rows, 21 partial
 
@@ -1080,8 +1132,16 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6490 Great Basin RP Church**, Reno — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   Great Basin RP, 9725 S Virginia St, Reno (RPCNA, Pacific Coast Presbytery). No website; bulletins found are from 2021-2023. The RPCNA Testimony was not applied as a stance (no stance from the denomination). Sermons were not searched.
 
-## OH — 12 rows, 12 partial
+## OH — 16 rows, 16 partial
 
+- **#8 Heritage Baptist Church**, Newbury — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#1482 Centerpoint Christ Community Church**, Troy — PARTIAL 2026-12-25 · flags: denom_verify
+  The recorded site does not answer (2026-12-25).
+- **#1485 Faith Presbyterian Church**, Akron — PARTIAL 2026-12-25 · flags: denom_verify
+  The recorded site does not answer (2026-12-25).
+- **#1487 First Evangelical Presbyterian Church**, East Liverpool — PARTIAL 2026-12-25 · flags: denom_verify
+  The recorded web address now leads to an Indonesian gambling site, so it was taken off the row. The PCA directory does not list this church. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what i…
 - **#4427 Faith Baptist Church**, Sidney — PARTIAL 2026-12-23
   The listed site (sidneyfaith.weebly.com) renders only a shell (about 350 characters). WRONG-CHURCH TRAP: the dossier page fbcclintontwp.org is a different Faith Baptist. Signer Chad Inman not confirmed. The H.B. 370 signature is the row's only public act on…
 - **#4433 Agape Bible Fellowship**, Dayton — PARTIAL 2026-12-23

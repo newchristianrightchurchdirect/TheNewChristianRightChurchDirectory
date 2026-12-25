@@ -6944,7 +6944,7 @@ Script: `prisma/_apply-batch88.ts`. Result: 90 full, 46 partial, 9 hidden; #126 
   - #3592 River City Reformed, Little Rock: "The civil law expired with the Old Testament theocracy" → non_theonomic.
   - #2899 amill ("we prefer historic amillennialism"); #2827 amill (sermon "The Millennial Kingdom"); #4758, #4772, #4832 premill; #2678, #5151 dispensational (pre-tribulation rapture with Israel distinct from the church).
 - **Duplicates hidden:** 4013→2899, 6482→3801, 6477→3808, 6483→3811, 6484→3809, 4920→39, 5896→399, 3730→2999, 5781→3379.
-- **Renamed and corrected:** #399 is now Central Hope Church (was Central Presbyterian Mission). #3623 is in Harrison AR and belongs to the Heritage Reformed Congregations, not the URC. #6405's recorded address was a web-coding page and was removed. Pastors corrected on #5138 and #405; vacant pulpits noted on #399, #970, #5189, #5900.
+- **Renamed and corrected:** #399 is now Central Hope Church (was Central Presbyterian Mission). #3623 is in Harrison AR and belongs to the Heritage Reformed Congregations, not the URC. #6405's recorded web address was a web-coding page and was removed. Pastors corrected on #5138 and #405; vacant pulpits noted on #399, #970, #5189, #5900.
 - **#39 Christ Church Searcy** says it is merging with an Anglican (REC) church plant; its older stances were left but need another look later.
 
 ## 2026-12-25 — Batch 39 (the 1,000 run, part 4): WI (80) and AZ (88)
@@ -6959,7 +6959,7 @@ Script: `prisma/_apply-batch89.ts`. Result: 115 full, 41 partial, 11 hidden; #48
   - #5904 Barrio Nuevo → socialJustice mixed. #5020, #5428 → anti_crt.
   - Dispensational: #4750, #4798, #2868, #4759. Premill: #5697, #5690.
 - **Duplicates hidden:** 2074→6392, 3240→4220, 3726→3703, 3852→3851, 3372→284, 5906→427, 3757→2345, 3370→3354, 6450→3822, 4124→20, 4125→3.
-- **Corrections:** pastors on #266, #267, #419, #420, #2805; #4797 is Christian Reformed (was Baptist); #3703's address was the text of a news post and was removed; #4861's building is for sale, so the address was removed; #427 renamed; #3374 is in Laveen. Vacant pulpits noted on #417, #3911, #5637, #3822.
+- **Corrections:** pastors on #266, #267, #419, #420, #2805; #4797 is Christian Reformed (was Baptist); #3703's recorded web address was a news post about a criminal case and was removed; #4861's web address is for sale and was removed; #427 renamed; #3374 is in Laveen. Vacant pulpits noted on #417, #3911, #5637, #3822.
 
 ## 2026-12-25 — Batch 40 (the 1,000 run, part 5): NJ (101)
 
@@ -6988,7 +6988,7 @@ Script: `prisma/_apply-batch91.ts`. Result: 78 full, 14 partial, 12 hidden.
 - **Strong leads, not set:** #3638 Limon RCUS taught three lessons on Christian nationalism (videos could not be read); #2124.
 - **Duplicates hidden:** 5195→86 (now Calvary Covenant Church), 5483→88, 5478→5304, 5960→545, 2123→6543, 2125→3695, 3669→5753, 6456→3762, 6455→3764, 6415→3846, 4922→3269. Not merged: 2607 and 2878.
 - **Hidden:** #3748 Corona Presbyterian belongs to ECO, which ordains women.
-- **Corrections:** #2582's web address pointed to another church and was replaced with gracegreeley.org; #556's address now leads to a gambling site and was removed; #3765's address was wrong and was removed; pastors corrected on #550 and #555.
+- **Corrections:** #2582's web address pointed to another church and was replaced with gracegreeley.org; #556's address now leads to a gambling site and was removed; #3765's web address was not a real one and was removed; pastors corrected on #550 and #555.
 
 ## 2026-12-25 — Batch 42 (the 1,000 run, part 7): NE (109)
 
@@ -7001,3 +7001,22 @@ Script: `prisma/_apply-batch92.ts`. Result: 55 full, 50 partial, 4 hidden.
   - #4311 → anti_crt. #4246, #4303 → dispensational. #4234, #4267, #4271, #4300, #4329 → premill. #4224, #4240, #4299, #4314 adopt the Baptist Faith and Message 2000 → complementarian, traditional.
 - **Hidden:** duplicates 1384→4320 and 1389→4301; #4305 (woman pastor); #4310 First Baptist, Norfolk (probably American Baptist; hidden until its denomination is known).
 - **Pastors corrected:** #182, #183, #4223, #4301. #1381 is vacant.
+
+## 2026-12-25 — Batch 43 (the 1,000 run, part 8): IN (110) and OH (21)
+
+Script: `prisma/_apply-batch93.ts`. Result: 88 full, 30 partial, 12 hidden; #4942 Trinity Reformed, South Whitley (IN) held back until its audio is transcribed.
+
+- **Stances from the churches' own words:**
+  - #3133 Grace Church, North Vernon IN: its constitution says rulers must execute justice, including capital punishment, and "This also applies to those who provide or procure abortions" → pro_abolition, single_issue, complementarian, traditional.
+  - #3173 Reformation Baptist, Kokomo IN: "To uphold male leadership in the church, home and civil realm" → patriarchal, culture mixed.
+  - #4941 Christ Church Indy (CREC) lists "Dominion Eschatology" and "Patriarchal" among its distinctives → postmill, patriarchal. Culture was left unset. Christian nationalism and theonomy are likely, but it does not state them.
+  - #5409 Western Avenue, Connersville IN: the church is "the prophetic voice of God to the family and civil magistrate" → culture mixed.
+  - #961 New Life, Yorktown IN: the pastor's post on the midterm elections (6 Nov 2026) → culture mixed; his book review → anti_crt. He says postmillennialism "has gotten my attention" but does not say he holds it.
+  - #4766 Lakeview, Hamilton IN: carries the Manhattan Declaration text → culture mixed; premill.
+  - #3918, #5658 → anti_crt. #6420 → dispensational. #2947, #4813 → premill.
+  - #4862, #5041, #5127, #5358 adopt the Baptist Faith and Message 2000 → complementarian, traditional.
+- **Leads, not set:** #959 (lessons "Feminism and Patriarchy", "The Church and Politics"), #2842 (study "Postmillennialism"), #5260 ("What God Says About Abortion"), #211 OH ("Abortion is Murder"), #1494 OH ("Truly Pro-Life"), #6090.
+- **Duplicates hidden:** 6089→952, 3739→2096, 6086→2096, 2278→3228, 5115→2501, 6408→3617, 3692→4538, 6472→3761, 6470→3785, 4156→2654, 4157→2922, 1488→1489.
+- **Renamed:** #952 Midtown Church; #2096 King's Cross Church (was Hope); #2501 Trinity Baptist Church of Carmel (was First Baptist).
+- **Corrections:** #3617 is Protestant Reformed, not URC; pastors on #962, #965, #3784, #3788, #1493, #1489; #1487's web address now leads to a gambling site and #5444's site is switched off, so both were removed. #4538 needs a check that the Columbus congregation still meets.
+- **Contact data** carried from hidden duplicates to the kept rows after checking: #6392, #5746, #6206, #4320, #4301, #3379, #3621. #3703's address field held page text and was cleared.
