@@ -2,7 +2,7 @@
 
 Generated 2026-12-25 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 478 rows — AK 5 (5 partial) · AR 25 (25 partial) · BC 1 (1 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 38 (38 partial) · KS 21 (21 partial) · KY 98 (98 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 3 (3 partial) · NH 6 (6 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 12 (12 partial) · OK 16 (16 partial) · ON 4 (4 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WV 16 (16 partial) · WY 8 (8 partial)
+**Totals:** 519 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · BC 1 (1 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 38 (38 partial) · KS 21 (21 partial) · KY 98 (98 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 3 (3 partial) · NH 6 (6 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 12 (12 partial) · OK 16 (16 partial) · ON 4 (4 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -70,6 +70,53 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The PCA directory (read 2026-12-25) lists it with Rev. A. John D'Arezzo Jr.. No website is recorded and none was found (2026-12-25).
 - **#6405 Heritage Reformed Congregation of Conway**, Conway — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The recorded address (gmpg.org) is a web-coding page, not a church site, so it was removed. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
+
+## AZ — 22 rows, 22 partial
+
+- **#414 Covenant Community Church**, Scottsdale — PARTIAL 2026-12-25 · flags: denom_verify
+  The recorded site does not answer (2026-12-25).
+- **#421 Immanuel Presbyterian Church**, Mesa — PARTIAL 2026-12-25 · flags: denom_verify
+  The recorded site does not answer (2026-12-25).
+- **#423 Korean-American PC of Arizona Mission**, Peoria — PARTIAL 2026-12-25 · flags: denom_verify
+  No website is recorded and none was found (2026-12-25).
+- **#424 New City Phoenix**, Phoenix — PARTIAL 2026-12-25
+  The recorded web address opens a blank page. The `dispensational` entry on this row has no source and is weaker than the rest.
+- **#2376 Abounding Grace Baptist Church**, Phoenix — PARTIAL 2026-12-25
+  The site gives only about 2916 characters of text.
+- **#2710 Legacy Baptist Church**, Coolidge — PARTIAL 2026-12-25 · flags: family_integrated, founders_listed
+  The site gives only about 3915 characters of text. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Statement on Social Justice and the Gospel (Dallas, 2018) → SOCIAL JUSTICE anti_crt.
+- **#2888 Sovereign Grace Baptist Church**, Globe — PARTIAL 2026-12-25
+  Only a YouTube channel is recorded. LEAD ONLY: a video "We Vote God Appoints" (3 Nov 2024). CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here); SermonAudio (20 marker searches). Only what is quoted here b…
+- **#3414 Good News Presbyterian Church**, Chandler — PARTIAL 2026-12-25
+  The site gives only about 236 characters of text.
+- **#3707 San Tan Reformed Baptist Church at Frances Brandon Pickett Elementary School**, Queen Creek — PARTIAL 2026-12-25
+  The recorded site does not answer (2026-12-25).
+- **#3732 New Covenant Reformed Church**, Cochise County — PARTIAL 2026-12-25 · flags: city_is_county, founders_listed
+  The site blocks automated reading. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Statement on Social Justice and the Gospel (Dallas, 2018) → SOCIAL J…
+- **#3822 Phoenix Reformed Presbyterian Church**, Paradise Valley — PARTIAL 2026-12-25 · flags: in_transition, denom_verify, pastor_vacant
+  No website is recorded and none was found (2026-12-25).
+- **#3960 Korean American Presbyterian Church of Yuma**, Yuma — PARTIAL 2026-12-25 · flags: denom_verify
+  The site blocks automated reading.
+- **#3988 Golden Shores Community Baptist Church**, Jason Smathers — PARTIAL 2026-12-25
+  The recorded site does not answer (2026-12-25).
+- **#4706 Redemption Bible Church - Coolidge, Arizona**, Coolidge — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
+  The recorded site does not answer (2026-12-25).
+- **#4861 Cornerstone Bible Church**, Tucson — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
+  The recorded web address is now for sale, so it was taken off the row.
+- **#4918 Cross and Crown Reformed Church of Flagstaff**, Flagstaff — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
+  The CREC directory (read 2026-12-25) lists it with Michael Denna. No website is recorded and none was found (2026-12-25).
+- **#5192 Cottonwood Bible Church**, Cottonwood — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The recorded site does not answer (2026-12-25). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional.
+- **#5203 Douglas Reformed Church**, Douglas — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The recorded site does not answer (2026-12-25).
+- **#5364 Berean Baptist Fellowship Church**, Tucson — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The recorded site does not answer (2026-12-25). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Nashville Statement → SEXUALITY traditional; the Statement on Social Justice and the Gospel (Dallas, 20…
+- **#5443 Maranatha Baptist Church**, Globe — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  LEAD ONLY: a video "Why should abortion matter to the church". Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditio…
+- **#5534 Country Estates Southern Baptist Church**, Hereford — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  No website is recorded and none was found (2026-12-25). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; th…
+- **#6449 Christ the King Reformed Church**, Peoria — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The RPCNA directory (read 2026-12-25) lists it, with no minister named. No website is recorded and none was found (2026-12-25).
 
 ## BC — 1 rows, 1 partial
 
@@ -1010,6 +1057,47 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 
 - **#3693 Seattle Lamp First Presbyterian Church (시애틀남포제일장로교회)**, Seattle — PARTIAL 2026-12-23 · flags: corrupted, denom_verify
   MALFORMED ROW, MOVED NE -> WA: city "Location", website "https://Presbytery: Korean Southwest" (a presbytery name, not a URL), address 11508 Roosevelt Way — that is Roosevelt Way NE, Seattle, WA 98125 (the "NE" quadrant became the state). A Washington direc…
+
+## WI — 19 rows, 19 partial
+
+- **#2077 Korean Presbyterian Church of Milwaukee**, Milwaukee — PARTIAL 2026-12-25 · flags: denom_verify
+  The recorded site does not answer (2026-12-25).
+- **#2079 Madison Sah-lang Church**, Madison — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Byoungchan Choi. The recorded site does not answer (2026-12-25).
+- **#2080 Milwaukee Gospel Church**, Whitefish Bay — PARTIAL 2026-12-25 · flags: denom_verify
+  The recorded site does not answer (2026-12-25).
+- **#2082 Wausau Church Plant**, Weston — PARTIAL 2026-12-25 · flags: denom_verify
+  The recorded site does not answer (2026-12-25).
+- **#2173 Providence Reformed Church**, Eau Claire — PARTIAL 2026-12-25 · flags: denom_verify
+  No website is recorded and none was found (2026-12-25).
+- **#2182 Old Stockbridge**, Gresham — PARTIAL 2026-12-25 · flags: denom_verify
+  No website is recorded and none was found (2026-12-25).
+- **#2186 Grace Reformed**, Reedsburg — PARTIAL 2026-12-25 · flags: denom_verify
+  No website is recorded and none was found (2026-12-25).
+- **#2194 Menominee**, Zoar — PARTIAL 2026-12-25
+  The OPC directory (read 2026-12-25) lists it, with no minister named. No website is recorded and none was found (2026-12-25).
+- **#3703 Christ Reformed Baptist Church**, Hales Corners — PARTIAL 2026-12-25
+  The recorded web address was a news post about a criminal case, not the church's site, so it was removed. The row itself was marked "SOLD?"; whether the church still meets is not known.
+- **#3747 New Hope Orthodox Presbyterian**, EMAIL — PARTIAL 2026-12-25
+  The OPC directory (read 2026-12-25) lists it with Jared Van Noord. The site gives only about 1306 characters of text. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is quoted here bears on …
+- **#3870 Netherlands Reformed Congregation**, Sheboygan — PARTIAL 2026-12-25 · flags: website_removed
+  No website is recorded and none was found (2026-12-25).
+- **#4995 Christ the King Presbyterian Church**, Evansville — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
+  The CREC directory (read 2026-12-25) lists it, with no minister named. Only a Facebook page is known.
+- **#5014 Risen King Church**, Mondovi — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site blocks automated reading. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Nashville Statement → SEXUALITY traditional.
+- **#5372 Cornerstone Church Franklin**, Franklin — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The recorded site does not answer (2026-12-25).
+- **#5637 DeForest Evangelical Free Church**, DeForest — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed, pastor_vacant
+  The recorded site does not answer (2026-12-25). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Baptist Faith and Message 2000 as its recorded confession (Art. VI, Art. XVIII) → complementarian and t…
+- **#6396 Iglesia Presbiteriana Corpus Christi**, Waukesha — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The PCA directory (read 2026-12-25) lists it with Rev. Luis Garcia. No website is recorded and none was found (2026-12-25).
+- **#6400 Unidos Mission Church**, Green Bay — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The PCA directory (read 2026-12-25) lists it with Rev. Jonatan Azpilcueta. The site gives only about 1306 characters of text.
+- **#6614 Calvary\'s Cross Bible Study Orthodox Presbyterian Church**, Grantsburg — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The OPC directory (read 2026-12-25) lists it with Rev. Jim Hoekstra. The site blocks automated reading.
+- **#6615 Apple Valley Orthodox Presbyterian Church**, Neenah — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The OPC directory (read 2026-12-25) lists it with John A. Hartley. The site blocks automated reading.
 
 ## WV — 16 rows, 16 partial
 

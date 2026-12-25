@@ -6946,3 +6946,17 @@ Script: `prisma/_apply-batch88.ts`. Result: 90 full, 46 partial, 9 hidden; #126 
 - **Duplicates hidden:** 4013→2899, 6482→3801, 6477→3808, 6483→3811, 6484→3809, 4920→39, 5896→399, 3730→2999, 5781→3379.
 - **Renamed and corrected:** #399 is now Central Hope Church (was Central Presbyterian Mission). #3623 is in Harrison AR and belongs to the Heritage Reformed Congregations, not the URC. #6405's recorded address was a web-coding page and was removed. Pastors corrected on #5138 and #405; vacant pulpits noted on #399, #970, #5189, #5900.
 - **#39 Christ Church Searcy** says it is merging with an Anglican (REC) church plant; its older stances were left but need another look later.
+
+## 2026-12-25 — Batch 39 (the 1,000 run, part 4): WI (80) and AZ (88)
+
+Script: `prisma/_apply-batch89.ts`. Result: 115 full, 41 partial, 11 hidden; #4845 Five Solas Church (WI) held back until its sermon audio is transcribed.
+
+- **Stances from the churches' own words:**
+  - #3642 Salem Ebenezer, Manitowoc WI: "We stand for the abolition of all abortion and euthanasia" → pro_abolition, single_issue.
+  - #5171 Firm Foundation, Prescott Valley AZ: elder Tony de la Riva's "Eight More Thoughts on Christian Nationalism" (17 Oct 2024) → Christian nationalism critical, non_theonomic, premill; an article on critical race theory → anti_crt.
+  - #5348 Desert Hills, Glendale AZ: critical of Christian nationalism, but urged a vote in 2024 → culture mixed. Its prayer to "seek to abolish such murder from our land" is noted; abolition was not set from it.
+  - #5243 West Allis WI: its constitution calls for speaking out on abortion → culture mixed.
+  - #5904 Barrio Nuevo → socialJustice mixed. #5020, #5428 → anti_crt.
+  - Dispensational: #4750, #4798, #2868, #4759. Premill: #5697, #5690.
+- **Duplicates hidden:** 2074→6392, 3240→4220, 3726→3703, 3852→3851, 3372→284, 5906→427, 3757→2345, 3370→3354, 6450→3822, 4124→20, 4125→3.
+- **Corrections:** pastors on #266, #267, #419, #420, #2805; #4797 is Christian Reformed (was Baptist); #3703's address was the text of a news post and was removed; #4861's building is for sale, so the address was removed; #427 renamed; #3374 is in Laveen. Vacant pulpits noted on #417, #3911, #5637, #3822.
