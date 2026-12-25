@@ -2,7 +2,7 @@
 
 Generated 2026-12-25 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 559 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · BC 1 (1 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 38 (38 partial) · KS 21 (21 partial) · KY 98 (98 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 3 (3 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 12 (12 partial) · OK 16 (16 partial) · ON 4 (4 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
+**Totals:** 573 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · BC 1 (1 partial) · CO 14 (14 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 38 (38 partial) · KS 21 (21 partial) · KY 98 (98 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 3 (3 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 12 (12 partial) · OK 16 (16 partial) · ON 4 (4 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -122,6 +122,37 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 
 - **#3586 Vancouver Associated Presbyterian Church**, Vancouver — PARTIAL 2026-12-24 · flags: outside_us
   CORRECTION: this row was listed under Idaho by a garbled import of the ARP roster. It is a Canadian church. Whether the directory should carry Canadian churches is with the owner.
+
+## CO — 14 rows, 14 partial
+
+- **#540 Covenant Reformed Presbyterian Church**, Pueblo West — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Matthew Paul Eide. The site blocks automated reading.
+- **#543 Disciple Mission Church of Denver**, Denver — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Young Ki Pak. The site gives only about 7 characters of text.
+- **#552 Skyview Presbyterian Church**, Centennial — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Rick Vasquez. The site blocks automated reading.
+- **#556 Westside Church**, Colorado Springs — PARTIAL 2026-12-25 · flags: website_conflict, denom_verify
+  The recorded web address now leads to an Indonesian gambling site, so it was taken off the row.
+- **#2122 Emmanuel**, Castle Rock — PARTIAL 2026-12-25 · flags: denom_verify
+  The current Orthodox Presbyterian directory does not list it.
+- **#2607 Grace Covenant Church Gunnison**, Gunnison — PARTIAL 2026-12-25 · flags: founders_listed
+  It shares an address with #2878 (Sojourn Church), but the names and phones differ, so they were not merged.
+- **#2815 Ramah Baptist Fellowship**, Ramah — PARTIAL 2026-12-25 · flags: founders_listed
+  Only a Facebook page is recorded. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Statement on Social Justice and the Gospel (Dallas, 2018) → SOCIAL JUSTICE anti_crt.
+- **#2878 Sojourn Church**, Gunnison — PARTIAL 2026-12-25
+  It shares an address with #2607 (Grace Covenant).
+- **#3765 Springs Reformed Church**, Colorado Springs — PARTIAL 2026-12-25 · flags: denom_verify
+  The RPCNA directory (read 2026-12-25) lists it, with no minister named. The recorded web address is not a real address, so it was taken off the row. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted h…
+- **#4836 Reformation Baptist Church**, Greeley — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
+  The recorded site does not answer (2026-12-25).
+- **#4921 Christ Covenant Church**, Steamboat Springs — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
+  The CREC directory (read 2026-12-25) lists it, with no minister named. The CREC directory lists it as a mission of Providence Reformed Evangelical Church, Grand Junction.
+- **#5183 Crossroads Bible Church**, Aurora — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The recorded site does not answer (2026-12-25).
+- **#6419 Faithful and True Baptist Church**, Clifton — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The recorded site does not answer (2026-12-25).
+- **#6447 Grace Fellow Bible Presbyterian Church**, Windsor — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  No website is recorded and none was found (2026-12-25).
 
 ## CT — 10 rows, 10 partial
 

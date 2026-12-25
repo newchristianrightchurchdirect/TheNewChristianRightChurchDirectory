@@ -6973,3 +6973,19 @@ Script: `prisma/_apply-batch90.ts`. Result: 58 full, 40 partial, 3 hidden.
 - **Duplicates hidden:** 1406→6206 (Faith Presbyterian's address is now Hope Community), 1426→6208 (Redeemer Hoboken is now Redeemer Hudson), 6407→3621.
 - **Not merged:** #1413 Hebron and #1399 CCP Newark share an address, but the PCA lists them as separate congregations.
 - **Corrections:** pastors on #2201, #1417; #1428's web address belongs to someone else now and was removed; vacant pulpits noted on #2207, #2473, #3889.
+
+## 2026-12-25 — Batch 41 (the 1,000 run, part 6): CO (104)
+
+Script: `prisma/_apply-batch91.ts`. Result: 78 full, 14 partial, 12 hidden.
+
+- **Stances from the churches' own words or acts:**
+  - #89 Emmaus Road: testified on 23 February 2022 for HB22-1079, which would have treated the unborn child as a person from fertilization under the homicide laws (bill checked on leg.colorado.gov) → pro_abolition, single_issue.
+  - #2746 New City, Highlands Ranch: "faithful civic engagement in the politics of our state and nation"; partners with End Abortion Now → postmill, culture mixed.
+  - #4756 Gospel Church, Durango → postmill, culture mixed ("engaging in politics"), complementarian.
+  - #5304 Pueblo West: sermons "Ethnic Israel, Modern Israel, the True Israel" and "Why you would be sinning if you vote for a Democratic candidate in 2020" → Zionism no, culture mixed, traditional.
+  - #90 → anti_crt, dispensational. #2718 → dispensational, traditional, anti_crt. #2582, #5207, #5734 → dispensational. #2850 → amill.
+  - #5172, #2446, #5043, #5685, #5256, #3212: gender or sexuality from statements they adopt.
+- **Strong leads, not set:** #3638 Limon RCUS taught three lessons on Christian nationalism (videos could not be read); #2124.
+- **Duplicates hidden:** 5195→86 (now Calvary Covenant Church), 5483→88, 5478→5304, 5960→545, 2123→6543, 2125→3695, 3669→5753, 6456→3762, 6455→3764, 6415→3846, 4922→3269. Not merged: 2607 and 2878.
+- **Hidden:** #3748 Corona Presbyterian belongs to ECO, which ordains women.
+- **Corrections:** #2582's web address pointed to another church and was replaced with gracegreeley.org; #556's address now leads to a gambling site and was removed; #3765's address was wrong and was removed; pastors corrected on #550 and #555.
