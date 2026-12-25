@@ -6914,3 +6914,20 @@ Script: `prisma/_apply-batch86.ts` (every stance change is in StanceChange). Res
 - **Hidden, proven duplicates:** 1024→6106, 6485→3773, 3991→6424, 6107→1026, 4164→24, 3350→3351, 1018→6109, 4884→2626, 6508→3611.
 - **Corrections:** #3722 is in Vallejo, California (non-denominational), not Massachusetts or URC. #3704 Garnett Road is Southern Baptist, not URC. Pastors changed: #1028 Robert Hill, #1510 Jason Averill, #5242 Luke Holmes, #213 Brandon Quarles. Vacant: #1505, #5780, #6104, #6252.
 - **With the owner:** #5418 lists a woman as "Children's Minister"; the men there are titled "Pastor", so it stays listed.
+
+## 2026-12-25 — Batch 37 (the 1,000 run, part 2): OR (65) and LA (68)
+
+Script: `prisma/_apply-batch87.ts`. Same method as batch 36. Result: 78 full, 39 partial, 10 hidden; six rows (#134, #2305, #2771, #3121, #4948, #5144) held back until their sermon audio is transcribed.
+
+- **Stances from the churches' own words:**
+  - #5000 Coram Deo Baptist, Springfield OR: "the abolition of abortion should be immediate and without compromise ... equal justice should be applied to all image bearers" (Norman Statement) → pro_abolition, single_issue.
+  - #130 Christ Church, Lafayette LA: "Postmillennial Hope" → postmill (replaces the default); "Christ's authority over ... civil government" → culture mixed.
+  - #4949 Covenant Reformed, Sulphur LA: "the gospel will prevail, and that the world will be filled ..." → postmill.
+  - #3217 Reformation Church, Baker LA: hosts a pastors' petition to the governor for HB 466, HB 81 and HB 648 → single_issue, complementarian, traditional.
+  - #5380 Foundation Bible, Boring OR: rejects critical race theory; Christians "should actively work within the laws of the land to change a government that permits or promotes evil" → anti_crt, culture mixed.
+  - #3297 Christ the King, Coburg OR: "How to Vote" (2020) prioritises abortion as a voting issue → culture mixed.
+  - Dispensational: #5110, #5307, #5556. Premill: #5051.
+- **Duplicates hidden:** 5045→2572, 4190→3297, 4965→3297, 4191→3299, 4963→3299, 3882→5746, 131→130, 6100→999, 4005→2502, 5132→2771. The unsourced `postmill` on #4190 and #4191 was not carried over.
+- **Renamed:** #2572 Reformation Family Church (was Grace Bible Church); #999 Covenant Reformed Church (was John Knox Presbyterian).
+- **Hijacked websites removed from the live rows:** #1524 Hope Presbyterian and #1525 Intown Presbyterian, Portland. Both addresses now lead to Indonesian gambling sites.
+- **Corrections:** #3299 is in Medford, not Rogue River. CREC websites were added from the CREC directory. SermonAudio-hosted rows (#2787, #3121, #5132, #5340) had been crawled into other churches' pages; those pages and a wrong YouTube channel were thrown out before use.
