@@ -2,7 +2,7 @@
 
 Generated 2026-12-25 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 519 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · BC 1 (1 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 38 (38 partial) · KS 21 (21 partial) · KY 98 (98 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 3 (3 partial) · NH 6 (6 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 12 (12 partial) · OK 16 (16 partial) · ON 4 (4 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
+**Totals:** 559 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · BC 1 (1 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 38 (38 partial) · KS 21 (21 partial) · KY 98 (98 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 3 (3 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 12 (12 partial) · OK 16 (16 partial) · ON 4 (4 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -819,6 +819,89 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The row's domain (faithbiblechurchnh.org) now carries "Lakes Region Reformed Resources", an information site of Baptist tracts ("The Ideal Church Would Be a Baptist Church"), not a congregation's page with services or officers. Whether Faith Bible Church, B…
 - **#5727 Island Pond Baptist Church**, Hampstead — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site (IslandPondBC.com) is behind a Cloudflare check that the renderer cannot pass; its podcast is listed (sermons to May 2026) but not searchable here. 26 N Salem Road, Hampstead (SBC). NAME SEARCH: "Kyle Lewis" was searched with the church name agains…
+
+## NJ — 40 rows, 40 partial
+
+- **#190 Bread of Life Fellowship**, Wayne — PARTIAL 2026-12-25 · flags: family_integrated
+  The earlier stances on this row came from evidence and were left as they were. The site blocks automated reading. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
+- **#192 Englewood Baptist Church**, Englewood — PARTIAL 2026-12-25 · flags: family_integrated, founders_listed
+  The site gives only about 2041 characters of text. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
+- **#1396 Beloved Presbyterian**, Rutherford — PARTIAL 2026-12-25
+  The recorded site does not answer (2026-12-25).
+- **#1397 Calvary Presbyterian Church**, Allenwood — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Thomas Michael Harr Jr.. The recorded site does not answer (2026-12-25).
+- **#1398 Cherry Hill Associated Presbyterian Church**, Mount Laurel — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Kwonsub Park. No website is recorded and none was found (2026-12-25).
+- **#1400 Covenant Presbyterian Church**, Cape May — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Richard W. Sterling. The recorded site does not answer (2026-12-25).
+- **#1401 Covenant Presbyterian Church**, Cherry Hill — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Dr. Robert H. Orner. The site gives only about 721 characters of text. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is quoted here bears …
+- **#1404 Ebenezer Presbyterian Church**, Newark — PARTIAL 2026-12-25 · flags: denom_verify
+  No website is recorded and none was found (2026-12-25).
+- **#1407 Glory Community Church**, Cliffside Park — PARTIAL 2026-12-25 · flags: denom_verify
+  No website is recorded and none was found (2026-12-25).
+- **#1408 Good News Church**, New Brunswick — PARTIAL 2026-12-25
+  The recorded site does not answer (2026-12-25).
+- **#1411 Grace Presbyterian Church**, Mount Laurel — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Ted W. Trefsgar Jr.. The recorded site forwards to a SermonAudio page.
+- **#1413 Hebron Presbyterian Mission**, Newark — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Antonio J. Moura Goncalves. It shares the address 45 McWhorter St with #1399. The PCA directory lists it as a separate mission with its own pastor, so it was not merged.
+- **#1416 Hudson Korean Presbyterian Church**, Union City — PARTIAL 2026-12-25 · flags: denom_verify
+  The site blocks automated reading.
+- **#1418 Lighthouse Korean Presbyterian Church**, Palisades Park — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Woo Shin Lee. No website is recorded and none was found (2026-12-25).
+- **#1419 Living Hope Church**, Palisades Park — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#1422 New Hope Community Church**, Cherry Hill — PARTIAL 2026-12-25 · flags: denom_verify
+  No website is recorded and none was found (2026-12-25).
+- **#1423 New Life Presbyterian Church**, Middletown — PARTIAL 2026-12-25 · flags: denom_verify
+  The recorded site does not answer (2026-12-25).
+- **#1427 Redentor Presbyterian Church**, South River — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Williamys Lopes. The site gives only about 613 characters of text.
+- **#1428 Shore Points Presbyterian Church**, Marmora — PARTIAL 2026-12-25 · flags: denom_verify
+  The recorded web address now belongs to someone else, so it was taken off the row.
+- **#2198 Calvary**, Cape May Courthouse — PARTIAL 2026-12-25 · flags: denom_verify
+  No website is recorded and none was found (2026-12-25).
+- **#2200 Grace**, Fair Lawn — PARTIAL 2026-12-25 · flags: website_removed
+  The OPC directory (read 2026-12-25) lists it with John Keegan. The site gives only about 0 characters of text.
+- **#2204 Central Bible Church**, North Wildwood — PARTIAL 2026-12-25 · flags: denom_verify
+  No website is recorded and none was found (2026-12-25).
+- **#2205 Grace**, Pennsville — PARTIAL 2026-12-25 · flags: website_removed
+  The OPC directory (read 2026-12-25) lists it with Samuel Alvira. The site blocks automated reading.
+- **#2206 River Of Life**, Phillipsburg — PARTIAL 2026-12-25
+  The OPC directory (read 2026-12-25) lists it, with no minister named. No website is recorded and none was found (2026-12-25).
+- **#2209 Mt. Carmel**, Somerset — PARTIAL 2026-12-25
+  The OPC directory (read 2026-12-25) lists it with Gregory A. Pilato. The site gives only about 566 characters of text.
+- **#2211 Covenant**, Vineland — PARTIAL 2026-12-25 · flags: denom_verify
+  No website is recorded and none was found (2026-12-25).
+- **#2212 Immanuel**, West Collingswood — PARTIAL 2026-12-25
+  The OPC directory (read 2026-12-25) lists it, with no minister named. The site gives only about 235 characters of text.
+- **#2635 Grace Reformed Baptist Church**, Newark — PARTIAL 2026-12-25
+  The site gives only about 1661 characters of text.
+- **#2894 Harmony Bible Fellowship Church**, Harmony Township — PARTIAL 2026-12-25 · flags: founders_listed
+  The site blocks automated reading.
+- **#3205 Philadelphia Ministry**, Montclair — PARTIAL 2026-12-25
+  Only a link page is recorded. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here); SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
+- **#3583 Holy Fire Presbyterian Church**, Leonia — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#3864 Netherland Reformed Congregation**, Clifton — PARTIAL 2026-12-25 · flags: website_removed
+  No website is recorded and none was found (2026-12-25).
+- **#3865 Ebenezer Netherland Reformed**, Franklin Lakes — PARTIAL 2026-12-25 · flags: website_removed
+  No website is recorded and none was found (2026-12-25).
+- **#3932 Newton Covenant Reformed Church**, Newton — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#5518 Maranatha Community Church**, Fair Lawn — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The recorded site does not answer (2026-12-25).
+- **#6200 Ark Presbyterian Church**, Bergenfield — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The PCA directory (read 2026-12-25) lists it, with no minister named. The site gives only about 621 characters of text.
+- **#6201 Christ the King Presbyterian Mission**, Princeton — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  No website is recorded and none was found (2026-12-25).
+- **#6203 Ebenezer Presbyterian Church**, Mine Hill Township — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The PCA directory (read 2026-12-25) lists it with Rev. Fernando de Almeida. No website is recorded and none was found (2026-12-25).
+- **#6205 Glory Community Church**, Union City — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The PCA directory (read 2026-12-25) lists it with Rev. Samuel Sung. No website is recorded and none was found (2026-12-25).
+- **#6572 Christ The King Orthodox Presbyterian Church**, North Wildwood — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The site blocks automated reading.
 
 ## NM — 8 rows, 8 partial
 

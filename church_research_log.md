@@ -6960,3 +6960,16 @@ Script: `prisma/_apply-batch89.ts`. Result: 115 full, 41 partial, 11 hidden; #48
   - Dispensational: #4750, #4798, #2868, #4759. Premill: #5697, #5690.
 - **Duplicates hidden:** 2074→6392, 3240→4220, 3726→3703, 3852→3851, 3372→284, 5906→427, 3757→2345, 3370→3354, 6450→3822, 4124→20, 4125→3.
 - **Corrections:** pastors on #266, #267, #419, #420, #2805; #4797 is Christian Reformed (was Baptist); #3703's address was the text of a news post and was removed; #4861's building is for sale, so the address was removed; #427 renamed; #3374 is in Laveen. Vacant pulpits noted on #417, #3911, #5637, #3822.
+
+## 2026-12-25 — Batch 40 (the 1,000 run, part 5): NJ (101)
+
+Script: `prisma/_apply-batch90.ts`. Result: 58 full, 40 partial, 3 hidden.
+
+- **Stances from the churches' own words:**
+  - #3674 Grace Reformed, Jersey City: the pastor's paper "What Does God Require of Civil Government?" (July 2022) says "Righteousness is nothing less than adhering to the revealed Law of God", "God gave His Law as a rule for all nations", and "civil government is to favor the Christian faith"; it also says "no nation can perfectly reflect and replicate the Mosaic Law" → theonomy sympathetic, Christian nationalism sympathetic. It petitioned Governor Murphy in May 2020 to recognise church assembly → culture mixed.
+  - #2699 Island Bible Church, Beach Haven: "Pulpits and Politics" (6 Oct 2026) → culture mixed; dispensational.
+  - #5323 First Baptist, Asbury Park → dispensational, complementarian, traditional. #3126 The Rock adopts the Danvers, Nashville and Social Justice statements → complementarian, traditional, anti_crt. #5267, #2473 → traditional. #5056 "does not ordain women as pastors or elders" → complementarian.
+  - #1405 Fairfield: "Israel and the Church" (2019) rejects a restored national Israel in the millennium; this supports the amill entry already there.
+- **Duplicates hidden:** 1406→6206 (Faith Presbyterian's address is now Hope Community), 1426→6208 (Redeemer Hoboken is now Redeemer Hudson), 6407→3621.
+- **Not merged:** #1413 Hebron and #1399 CCP Newark share an address, but the PCA lists them as separate congregations.
+- **Corrections:** pastors on #2201, #1417; #1428's web address belongs to someone else now and was removed; vacant pulpits noted on #2207, #2473, #3889.
