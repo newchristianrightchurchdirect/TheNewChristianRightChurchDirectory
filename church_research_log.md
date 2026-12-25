@@ -6931,3 +6931,18 @@ Script: `prisma/_apply-batch87.ts`. Same method as batch 36. Result: 78 full, 39
 - **Renamed:** #2572 Reformation Family Church (was Grace Bible Church); #999 Covenant Reformed Church (was John Knox Presbyterian).
 - **Hijacked websites removed from the live rows:** #1524 Hope Presbyterian and #1525 Intown Presbyterian, Portland. Both addresses now lead to Indonesian gambling sites.
 - **Corrections:** #3299 is in Medford, not Rogue River. CREC websites were added from the CREC directory. SermonAudio-hosted rows (#2787, #3121, #5132, #5340) had been crawled into other churches' pages; those pages and a wrong YouTube channel were thrown out before use.
+
+## 2026-12-25 — Batch 38 (the 1,000 run, part 3): KS (70) and AR (76)
+
+Script: `prisma/_apply-batch88.ts`. Result: 90 full, 46 partial, 9 hidden; #126 New Hope Baptist (KS) held back until its sermon audio is transcribed.
+
+- **Stances from the churches' own words:**
+  - #2713 Lighthouse Baptist, St. George KS: on 11 July 2021 its members "unanimously voted to approve and adopt" the 2021 SBC abolition resolution as part of the church's doctrine ("we will not embrace an incremental approach to ending abortion") → pro_abolition, single_issue.
+  - #5119 Providence Community, Lenexa KS: "We reject the distinction between “political” issues and “religious” issues. If God has spoken on an issue, so must the church" → culture mixed.
+  - #4853 Christ the Redeemer, Manhattan KS ("transforming culture in order to bring all things under submission to Jesus Christ") and #4832 Cornerstone, Lowell AR (members should "exercise influence to direct the nation after the principles of Holy Scripture") → culture mixed.
+  - #6093 Kirk of the Plains: its page opposes the use of critical race theory in the PCA → anti_crt.
+  - #3592 River City Reformed, Little Rock: "The civil law expired with the Old Testament theocracy" → non_theonomic.
+  - #2899 amill ("we prefer historic amillennialism"); #2827 amill (sermon "The Millennial Kingdom"); #4758, #4772, #4832 premill; #2678, #5151 dispensational (pre-tribulation rapture with Israel distinct from the church).
+- **Duplicates hidden:** 4013→2899, 6482→3801, 6477→3808, 6483→3811, 6484→3809, 4920→39, 5896→399, 3730→2999, 5781→3379.
+- **Renamed and corrected:** #399 is now Central Hope Church (was Central Presbyterian Mission). #3623 is in Harrison AR and belongs to the Heritage Reformed Congregations, not the URC. #6405's recorded address was a web-coding page and was removed. Pastors corrected on #5138 and #405; vacant pulpits noted on #399, #970, #5189, #5900.
+- **#39 Christ Church Searcy** says it is merging with an Anglican (REC) church plant; its older stances were left but need another look later.
