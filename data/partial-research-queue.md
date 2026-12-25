@@ -2,7 +2,7 @@
 
 Generated 2026-12-25 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 653 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · BC 1 (1 partial) · CO 14 (14 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 64 (64 partial) · KS 21 (21 partial) · KY 98 (98 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 53 (53 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 16 (16 partial) · OK 16 (16 partial) · ON 4 (4 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
+**Totals:** 652 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · BC 1 (1 partial) · CO 14 (14 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 64 (64 partial) · KS 21 (21 partial) · KY 98 (98 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 53 (53 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 16 (16 partial) · OK 15 (15 partial) · ON 4 (4 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -1167,7 +1167,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#4477 Delaware Bible Church**, Delaware — PARTIAL 2026-12-23 · flags: verify_pastor
   delawarebible.org is behind a Cloudflare challenge (blocked to every fetch method). The dossier has "Scott Tiede returns to Bethel" (bethelbiblechurch.org) and a Delaware Gazette "heartfelt goodbye to Delaware", which suggest the signer has left; not confir…
 
-## OK — 16 rows, 16 partial
+## OK — 15 rows, 15 partial
 
 - **#213 Calvary Baptist Church**, Sand Springs — PARTIAL 2026-12-25
   The site blocks automated reading. SermonAudio holds only sermons of a former pastor, Robert Haling. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches); podcast feed (every episode title and summary). Only what is quoted h…
@@ -1197,8 +1197,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site gives only about 1 characters of text.
 - **#4890 Lindsey Chapel Baptist Church**, Eufaula — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
   Only a Facebook page is recorded.
-- **#4962 Trinity Reformed Church**, Tulsa — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
-  The CREC directory (read 2026-12-25) lists it, with no minister named. No website; the CREC directory lists it as a mission of Redeemer Reformed, Oklahoma City, with no pastor.
 - **#5601 First Baptist Church of Piedmont**, Piedmont — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site gives only about 2421 characters of text. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Bap…
 

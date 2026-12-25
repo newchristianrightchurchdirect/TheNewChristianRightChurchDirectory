@@ -7019,4 +7019,19 @@ Script: `prisma/_apply-batch93.ts`. Result: 88 full, 30 partial, 12 hidden; #494
 - **Duplicates hidden:** 6089→952, 3739→2096, 6086→2096, 2278→3228, 5115→2501, 6408→3617, 3692→4538, 6472→3761, 6470→3785, 4156→2654, 4157→2922, 1488→1489.
 - **Renamed:** #952 Midtown Church; #2096 King's Cross Church (was Hope); #2501 Trinity Baptist Church of Carmel (was First Baptist).
 - **Corrections:** #3617 is Protestant Reformed, not URC; pastors on #962, #965, #3784, #3788, #1493, #1489; #1487's web address now leads to a gambling site and #5444's site is switched off, so both were removed. #4538 needs a check that the Columbus congregation still meets.
-- **Contact data** carried from hidden duplicates to the kept rows after checking: #6392, #5746, #6206, #4320, #4301, #3379, #3621. #3703's address field held page text and was cleared.
+- **Contact data** carried from hidden duplicates to the kept rows after checking: #6392, #5746, #6206, #4320, #4301, #3379, #3621. #3703's address field held page text and now gives only the town.
+
+## 2026-12-25 — Batch 44 (the 1,000 run, last part): nine churches held back for their audio
+
+Scripts: `prisma/_apply-batch94.ts` (9 full) and `prisma/_apply-fixes-1225.ts` (3 follow-ups). Sermon audio was transcribed by machine and each quotation was checked against the transcript.
+
+- **#126 New Hope Baptist, Seneca KS** (Curtis Knapp; the row said Richmond): "I want them to ban it and criminalize it"; opposed the Value Them Both amendment for its exceptions → pro_abolition, single_issue. A sermon on the Old Testament law supports non_theonomic. His millennial view is not settled.
+- **#4845 Five Solas, Reedsburg WI:** answers "What is Theonomy?" with Greg Bahnsen's essay and no criticism → theonomy sympathetic. Election Day Sermon (3 Nov 2024): "a worthy ruler must be male ... Men rule, and women assist" → patriarchal. "Our society was originally founded and built by Christians and for Christians" → Christian nationalism sympathetic. Also anti_crt, Zionism no, culture mixed.
+- **#4942 Trinity Reformed, South Whitley IN:** open letter to the governor and legislators ("ban abortion ... You must treat it as murder") → pro_abolition. Teaching that government "must live in submission to the law of God" → theonomy and Christian nationalism sympathetic. "An optimistic eschatology" → postmill. The petition plus public teaching on several questions → transformationalist.
+- **#4948 Church of the Redeemer, West Monroe LA** (formerly Auburn Avenue; Steve Wilkins) → Federal Vision affirm, postmill, culture mixed. "should nations be Christian the answer is unequivocal Yes" → Christian nationalism sympathetic, though he calls nationalism "an idolatry".
+- **#3121 Grace Covenant, Monroe LA** (Rusty Grant), "Should We Embrace Christian Nationalism?" (15 Oct 2023): a qualified yes → sympathetic. Zionism no, culture mixed.
+- **#2771 Opelousas Bible, LA** (Vinson Tullos), "Equal Protection Under God's Law" (3 Feb 2026) → pro_abolition, single_issue; premill. His view of Israel makes the Zionism entry (no) doubtful, so it is flagged.
+- **#5144 Grace Bible, Talent OR** → dispensational, traditional, complementarian, culture mixed. It rejects every abortion exception but does not say what the law should do.
+- **#134 Evans Creek, LA:** submission to rulers; limited_mission. **#2305 Covenant OPC, Natchitoches LA:** the 2018 class audio is gone from its server, so it could not be heard.
+- **Follow-ups:** #5731 Sunnyside, Oklahoma City → patriarchal ("male leadership in every form of society"), Zionism no. #2760 Northwest Bible, Oklahoma City → culture mixed. #4962 Trinity Reformed, Tulsa → raised from partial to full; site found; traditional.
+- **Whole run (batches 36 to 44):** 1,000 churches. The separate web search of each pastor's name was replaced by podcast-directory, SermonAudio and blog searches, because the search tool returned nothing useful for small-church pastors. YouTube videos could not be opened, so only their titles were read.
