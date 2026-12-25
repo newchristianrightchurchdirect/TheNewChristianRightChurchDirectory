@@ -6893,3 +6893,24 @@ Scripts: `prisma/_apply-batch84.ts`, `prisma/_apply-batch85.ts` (every stance ch
 - **Denomination corrections:** #3634 Golden Valley is independent, not URCNA; #3622 HRC; #3683 Presbyterian Reformed; #5545 North American Baptist; #5112 FEC (policy on women pastors not found, so held partial).
 - **Pastor corrections:** #891 David Hutchinson, #894 Dan Reed, #1110 Adin Yoon, #2167 Brian Behl, #5752 Paul Freswick, #980 Matt Soergel, #1010 Vagner Miranda, #1014 Jon Storck (transitional). #4804: Ryan Martin left in 2021, successor unknown. #1011: Daniel Rogers left in 2018.
 - **With the owner:** Canadian rows; #977 Federal Vision; #4811 (2021 militia video, Star Tribune); #4704 CN level; #4880 Oneness; #5569 culture.
+
+## 2026-12-25 — Batch 36 (the 1,000 run, part 1): MA (44) and OK (64)
+
+Script: `prisma/_apply-batch86.ts` (every stance change is in StanceChange). Result: 69 full, 30 partial, 10 hidden (one of them, #1018, outside the 1,000). Denominational defaults were kept.
+
+- **Method for the whole 1,000 run:**
+  - Each site was crawled in full text, with statement PDFs and any page whose address names a marker, then searched for every marker word. It was not read word for word.
+  - YouTube is title-only. SermonAudio transcripts of the strongest titles were searched.
+  - **Substitution:** the pastor-name web search was NOT run. Trials on 2026-12-25 returned nothing useful for small-church pastors. A podcast-directory search (episode titles and summaries) and the SermonAudio search replace it. Each full note says so.
+  - Pastors were checked against the PCA, OPC, URCNA, CREC and RCUS directories.
+- **Stances from the churches' own words:**
+  - #5731 Sunnyside Baptist, Oklahoma City: pro_abolition ("the abolitionist position, which I fully affirm", podcast), culture mixed. Theonomy left unset.
+  - #4696 Christ the King Reformed, Littleton MA: postmill, patriarchal ("Biblical Patriarchy ... male rule"), culture mixed. CN is a lead only.
+  - #1505 Christ Presbyterian, Tulsa: socialJustice mixed (its 2021 blog calls CRT "reductionistic" and "not good enough" but not a threat).
+  - #5457: amill. #4721: premill, limited_mission ("A Political Distraction", 2024). #4806, #4830, #3722: dispensational.
+  - #2437 Covenant Baptist, Broken Arrow: the sermon "Abortion Is Murder" was read; it never calls for abolition, so nothing was set.
+- **Complementarian and/or traditional, own words:** #2570, #2760, #2829, #2900, #3000, #3098, #3110, #3611, #3704, #3722, #4785, #4830, #5242, #5418, #5487, #5615, #5662, #5778. Founders-listing affirmations were set as before, with the document named in each note.
+- **Hidden, out of scope:** #3105 Ruggles, Boston (American Baptist; ABCUSA ordains women).
+- **Hidden, proven duplicates:** 1024→6106, 6485→3773, 3991→6424, 6107→1026, 4164→24, 3350→3351, 1018→6109, 4884→2626, 6508→3611.
+- **Corrections:** #3722 is in Vallejo, California (non-denominational), not Massachusetts or URC. #3704 Garnett Road is Southern Baptist, not URC. Pastors changed: #1028 Robert Hill, #1510 Jason Averill, #5242 Luke Holmes, #213 Brandon Quarles. Vacant: #1505, #5780, #6104, #6252.
+- **With the owner:** #5418 lists a woman as "Children's Minister"; the men there are titled "Pastor", so it stays listed.

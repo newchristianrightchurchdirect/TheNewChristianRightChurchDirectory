@@ -1,8 +1,8 @@
 # Partial-research queue
 
-Generated 2026-12-24 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
+Generated 2026-12-25 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 364 rows — AK 5 (5 partial) · BC 1 (1 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 38 (38 partial) · KY 98 (98 partial) · MA 4 (4 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 3 (3 partial) · NH 6 (6 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 12 (12 partial) · ON 4 (4 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WV 16 (16 partial) · WY 8 (8 partial)
+**Totals:** 393 rows — AK 5 (5 partial) · BC 1 (1 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 38 (38 partial) · KY 98 (98 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 3 (3 partial) · NH 6 (6 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 12 (12 partial) · OK 16 (16 partial) · ON 4 (4 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WV 16 (16 partial) · WY 8 (8 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -454,7 +454,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#5786 Redeemer Community Church**, Murray — PARTIAL 2026-12-24 · flags: denominational_coverage, verify_stance, pastor_vacant
   Redeemer Community Church (ARP), 1714 Plainview Dr, Murray; the site gives about 1,000 characters and names no pastor.
 
-## MA — 4 rows, 4 partial
+## MA — 17 rows, 17 partial
 
 - **#1015 Christ the King Presbyterian Church in Boston**, East Boston — PARTIAL 2026-12-24 · flags: denom_verify
   No working website, social account or staff listing was found (searched 2026-12-24).
@@ -462,8 +462,34 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   No working website, social account or staff listing was found (searched 2026-12-24). The PCA roster names the minister.
 - **#1017 Christ the King Roslindale/West Rocbury**, West Roxbury — PARTIAL 2026-12-24 · flags: denom_verify
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only).
-- **#1018 Seven Hills Presbyterian Church**, Somerville — PARTIAL 2026-12-24 · flags: denom_verify
-  Now Seven Hills Presbyterian Church (sevenhillspres.org); only part of the new site was read.
+- **#1025 Igreja Presiteriana Cristo Rei**, Cambridge — PARTIAL 2026-12-25 · flags: website_removed, denom_verify
+  No website is recorded and none was found (2026-12-25).
+- **#1026 New Life Presbyterian Community Church**, Framingham — PARTIAL 2026-12-25 · flags: denom_verify
+  The PCA directory (read 2026-12-25) lists it with Rev. Manoel Oliveira. The recorded site does not answer (2026-12-25).
+- **#2223 First, North Shore**, Ipswich — PARTIAL 2026-12-25 · flags: denom_corrected, corrected
+  The PCA directory (read 2026-12-25) lists it with Rev. Stephen Edward Simmons. The recorded site does not answer (2026-12-25).
+- **#2685 Iglesia Bautista Biblica**, Lawrence — PARTIAL 2026-12-25
+  Only a Facebook page is recorded; a podcast feed titled "Iglesia Biblica Bautista El Faro" is similar in name but not proven to be this church.
+- **#2778 Pilgrim Reformed Bible Church**, Plymouth — PARTIAL 2026-12-25
+  No website; its SermonAudio page (pilgrimrbc) gives 363 Court St, Plymouth, and the 1689 Confession. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
+- **#2788 Providence Baptist Church**, Norfolk — PARTIAL 2026-12-25
+  No website; its SermonAudio page (pbcma) shows Mark Lukens preaching; office 80 Boardman St, meeting at Norfolk Grange. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
+- **#3114 Legacy Church**, Sutton — PARTIAL 2026-12-25 · flags: founders_listed
+  The site blocks automated reading. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Baptist Faith and M…
+- **#3351 Faith Orthodox Presbyterian Church**, Fall River — PARTIAL 2026-12-25 · flags: denom_verify
+  The recorded page is only an opc.org listing, and the church is not in the current OPC locator.
+- **#3983 Heritage Baptist Church-Worcester**, Worcester — PARTIAL 2026-12-25
+  No working site. Business listings give 480 W Boylston St; Mike Renihan appears as speaker on SermonAudio (unconfirmed).
+- **#4666 Vanguard Presbyterian Church**, Norwood — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
+  No website is recorded and none was found (2026-12-25).
+- **#5048 King of Grace Church**, Haverhill — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site blocks automated reading. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Baptist Faith and Message 2000 as its recorded confession (Art. VI, …
+- **#6106 Greater Springfield Korean Church**, Agawam — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The PCA directory (read 2026-12-25) lists it with Rev. Taehun Kim. The site gives only about 894 characters of text.
+- **#6108 Penuel Presbyterian Church**, Chelmsford — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The PCA directory (read 2026-12-25) lists it with Rev. Rodrigo de Azevedo. No website is recorded and none was found (2026-12-25).
+- **#6424 Pioneer Valley Baptist Chapel**, Chicopee — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The site blocks automated reading.
 
 ## ME — 8 rows, 8 partial
 
@@ -662,6 +688,41 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   Directories only: Plum Street Bible Church, 618 W Plum St, Wapakoneta ("Nondenominational", 419-738-3172). No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer Ronald Boyer not…
 - **#4477 Delaware Bible Church**, Delaware — PARTIAL 2026-12-23 · flags: verify_pastor
   delawarebible.org is behind a Cloudflare challenge (blocked to every fetch method). The dossier has "Scott Tiede returns to Bethel" (bethelbiblechurch.org) and a Delaware Gazette "heartfelt goodbye to Delaware", which suggest the signer has left; not confir…
+
+## OK — 16 rows, 16 partial
+
+- **#213 Calvary Baptist Church**, Sand Springs — PARTIAL 2026-12-25
+  The site blocks automated reading. SermonAudio holds only sermons of a former pastor, Robert Haling. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches); podcast feed (every episode title and summary). Only what is quoted h…
+- **#1506 Christ Presbyterian Church of Claremore**, Claremore — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. David Schwenk. No website is recorded and none was found (2026-12-25).
+- **#1509 Ethos Presbyterian Church**, Tulsa — PARTIAL 2026-12-25 · flags: denom_verify
+  Not in the PCA directory, and its address is RiverOaks Presbyterian's; whether it still meets is not known.
+- **#1513 Na Nu Rie Presbyterian Church of Lawton**, Lawton — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Yong Ho Chai. No website is recorded and none was found (2026-12-25).
+- **#2110 Westminster**, Bartlesville — PARTIAL 2026-12-25
+  The OPC directory (read 2026-12-25) lists it with Stated Supply, Timothy McClymonds. The site gives only about 1 characters of text.
+- **#2408 Providence Baptist Church**, Bixby — PARTIAL 2026-12-25 · flags: family_integrated
+  The recorded site does not answer (2026-12-25).
+- **#2563 Grace Baptist Church of Dewey**, Dewey — PARTIAL 2026-12-25
+  The recorded site does not answer (2026-12-25).
+- **#2822 Redeemer Bible Church**, Owasso — PARTIAL 2026-12-25 · flags: founders_listed
+  Only a Facebook page is recorded. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Baptist Faith and Me…
+- **#2873 Sherwood Baptist Church**, Newcastle — PARTIAL 2026-12-25
+  The site blocks automated reading.
+- **#3230 Dolberg Baptist Church**, Roff — PARTIAL 2026-12-25
+  No website is recorded and none was found (2026-12-25).
+- **#3804 Enid Reformed Church**, Enid — PARTIAL 2026-12-25 · flags: denom_verify
+  No site text, and it is not in the RPCNA presbytery lists.
+- **#4112 Areopagus Church**, Norman — PARTIAL 2026-12-25 · flags: denom_ambiguous
+  Only a Facebook page is recorded.
+- **#4794 Grace Family Bible Church**, Sand Springs — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
+  The site gives only about 1 characters of text.
+- **#4890 Lindsey Chapel Baptist Church**, Eufaula — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
+  Only a Facebook page is recorded.
+- **#4962 Trinity Reformed Church**, Tulsa — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
+  The CREC directory (read 2026-12-25) lists it, with no minister named. No website; the CREC directory lists it as a mission of Redeemer Reformed, Oklahoma City, with no pastor.
+- **#5601 First Baptist Church of Piedmont**, Piedmont — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
+  The site gives only about 2421 characters of text. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Bap…
 
 ## ON — 4 rows, 4 partial
 
