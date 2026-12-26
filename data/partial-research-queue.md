@@ -2,7 +2,7 @@
 
 Generated 2026-12-26 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 645 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · CO 14 (14 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 64 (64 partial) · KS 21 (21 partial) · KY 97 (97 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 13 (13 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 53 (53 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 16 (16 partial) · OK 15 (15 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
+**Totals:** 645 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · CO 14 (14 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 59 (59 partial) · KS 21 (21 partial) · KY 89 (89 partial) · LA 28 (28 partial) · MA 17 (17 partial) · MD 13 (13 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 13 (13 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 53 (53 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 16 (16 partial) · OK 15 (15 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -302,7 +302,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6465 Treasure Valley RP Church**, Meridian — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   Treasure Valley Reformed Presbyterian Church (RPCNA mission work), 237 E State Ave, Meridian (meets at Compass Charter School). Pastor: Rev. Ryan Hemphill (RPCNA directory). Only a SermonAudio site (treasurevalleyrpc); its sermons were not searched in this …
 
-## IN — 64 rows, 64 partial
+## IN — 59 rows, 59 partial
 
 - **#120 Christ Reformed Baptist Church**, New Castle — PARTIAL 2026-12-25 · flags: family_integrated
   The site blocks automated reading. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
@@ -342,82 +342,72 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site gives only about 1121 characters of text.
 - **#4006 Cornerstone Fellowship Church**, Newburgh — PARTIAL 2026-12-25
   The recorded site does not answer (2026-12-25).
-- **#4486 University Lutheran Church**, West Lafayette — PARTIAL 2026-12-23 · flags: verify_pastor
-  University Lutheran Church (LCMS mission congregation, 460 Northwestern Ave) names Senior Pastor DeBlieck and Associate Pastor Daniel Harrison — not the signer Justin Herman. NAME TRAP: heyjustinherman.com is a Pastor Justin Herman with no tie found to this…
-- **#4487 Christian Life Centre**, Shelbyville — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer Allan Springer not confirmed. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's o…
-- **#4488 Hope Church of Fort Wayne**, Fort Wayne — PARTIAL 2026-12-23
-  hopechurchfw.churchcenter.com renders a thin shell (about 1,400 characters) with no beliefs or staff. Signer Chris Stull not confirmed. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only public act on record, an…
-- **#4491 Whitesville Christian Church**, Darlington — PARTIAL 2026-12-23 · flags: stale_leadership
-  SIGNER RETIRED: the Journal Review ("Longtime pastor Whitacre retiring", April 2019) reports Mike Whitacre's retirement; the church site (Crawfordsville) now names Senior Pastor Andy Schindler. The site publishes no statement of faith. pro_abolition rests o…
-- **#4492 Spirit of Life Church**, Martinsville — PARTIAL 2026-12-23
-  slcmartinsville.org is behind a Cloudflare challenge (blocked to every fetch method). The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4493 WellSpring Church**, Greenwood — PARTIAL 2026-12-23
-  WRONG-CHURCH TRAP: wellspring.one is Wellspring Church, Toms River NJ (Lead Pastor Jordan Arce); wellspringchurchnc.org is Charlotte NC. The only Bob Goodrum found is the executive director of United Way of Johnson County — not shown to be this signer. The …
-- **#4496 Pleasant Heights Baptist Church**, Monrovia — PARTIAL 2026-12-23
-  WRONG-CHURCH TRAP: pleasantheights.com is Pleasant Heights Baptist Church, Columbia TN (Senior Pastor Maurice Hollingsworth), not this Monrovia row. No site found yet; signer Brandon Adkisson not confirmed. The Indiana "Pastors United Against Abortion" peti…
-- **#4497 First Baptist Church of Beech Grove**, Indianapolis — PARTIAL 2026-12-23
-  SIGNER NOT FOUND: the petition names Corbit White; the church staff page names Lead Pastor Michael (Mike) Gore and Pastor Emeritus Tom (lead 1978–2007 and 2020–2023; Dallas Theological Seminary). No beliefs page found. The Indiana "Pastors United Against Ab…
-- **#4500 Fountain of Life Bible Church**, Terre Haute — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer Guy Lipkins not confirmed. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only…
-- **#4501 New Pal Bible Church**, New Palestine — PARTIAL 2026-12-23
-  SAME CHURCH AS #4514 (the petition lists "New Pal Bible Church" with Marcus Schrader and "New Palestine Bible Church" with Brett Crump; one church, 5954 W 300 S). Its leadership page does not render names, so neither signer is confirmed. Its beliefs page is…
-- **#4503 The Bridge Church**, Evansville — PARTIAL 2026-12-23
-  The Reformed Baptist Network locator in the dossier does not list a Bridge Church in Evansville. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Indiana "Pastors United Again…
-- **#4504 Charity Baptist Church**, Indianapolis — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer Leo Mejia Alva not confirmed. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's o…
-- **#4505 Blue Ridge**, Shelbyville — PARTIAL 2026-12-23 · flags: verify_pastor
-  blueridgecuchurch.com (Christian Union) names Senior Pastor James Thurman (on staff since 2018) and Worship Pastor Steve Sering — not the signer Brandon Sutton. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only…
-- **#4507 Victory Christian Fellowship**, North Manchester — PARTIAL 2026-12-23
-  WRONG-CHURCH TRAP: vcflive.org (Lead Pastors Jim and Kelli McCann) is not shown to be the North Manchester church; older notices give this church as 112 W Main St / victorynm.org, and a 2022 Ink Free News item names Pastor Timothy Morbitzer. Signer Russell …
-- **#4508 College Park Castleton**, Indianapolis — PARTIAL 2026-12-23
-  WRONG-CHURCH TRAP: castletonnaz.org is Castleton Church of the Nazarene (Pastor Mike Dees). The row reads "College Park Castleton", which may be a campus of College Park Church, Indianapolis — not yet checked. Signer John Crowder not confirmed. The Indiana …
-- **#4509 Brandywine Community Church**, Greenfield — PARTIAL 2026-12-23
-  PETITION SIGNER IS NOT THE LEAD PASTOR: Matt Wickham is Pastor / Director of Groups and Men's Ministry; Senior Pastor Mark Wright did not sign. So pro_abolition rests on Matt Wickham; if he leaves, re-test it. Its short beliefs section was read; the lead pa…
-- **#4511 Sugar Grove Bible Church**, Greenfield — PARTIAL 2026-12-23
-  SIGNER NOT FOUND: the petition names Randall Badgley; the church site names "Pastor Steve & Deborah Hickey" ("This is our first time as pastors"). Whether Deborah Hickey holds the pastoral office is not clear from that page — if she does, the row is to be h…
-- **#4512 Indy Metro Church**, Indianapolis — PARTIAL 2026-12-23
-  Indy Metro Church names "Matt Kunkel" only as a co-leader of a missional community; he is not shown to be a pastor. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4514 New Palestine Bible Church**, New Palestine — PARTIAL 2026-12-23 · flags: duplicate_of:4501
-  DUPLICATE OF #4501 — same church (New Palestine Bible Church, 5954 W 300 S, New Palestine). Signer Brett Crump not yet confirmed (leadership names do not render). The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's on…
-- **#4515 Post Road Christian Church**, Indianapolis — PARTIAL 2026-12-23
-  prccindy.com's team page did not render; a 2024 lead-minister search posting and a "co-pastor" reference were found, but Phillip Christian is not confirmed. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only pub…
-- **#4516 Reformed Church of the Holy Trinity**, Mooresville — PARTIAL 2026-12-23
-  reformedholytrinity.org is behind a Cloudflare challenge. CROSS-REFERENCE: a James Brown is a supporting elder of Christ Church Columbus (#4495, Evangel Presbytery) — same name only. The Indiana "Pastors United Against Abortion" petition (abolition of abort…
-- **#4517 Redeemed Community Church**, New Palestine — PARTIAL 2026-12-23
-  WRONG-CHURCH TRAP: a February 2026 Faith on View article is about a different Redeemed Community Church (New York). The churchcenter page is a thin shell; signer Bryan Sullivan not confirmed. The Indiana "Pastors United Against Abortion" petition (abolition…
-- **#4519 St. Andrews Methodist Church**, Syracuse — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer Jim Tormey not confirmed. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only …
-- **#4520 Christian Fellowship Church**, Peru — PARTIAL 2026-12-23 · flags: verify_pastor
-  mflenar.podbean.com has sermons "preached by Pastor Matthew Flenar at Christian Fellowship Church, Peru, Indiana", the latest from March 2023. CROSS-REFERENCE: Harmony Frankfort (#4036) now credits a "Pastor Matt Flenar" — he may have moved. TRAP: christian…
-- **#4522 Harbour Shores Church**, Noblesville — PARTIAL 2026-12-23 · flags: duplicate_of:4525
-  DUPLICATE: same church as #4525 (Harbour Shores, 8011 E 216th St, Cicero); Chris Fritz is its Pastor for Preaching & Worship. Research lives on #4525. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only public ac…
-- **#4523 The Crossing**, Edinburgh — PARTIAL 2026-12-23
-  WRONG-CHURCH TRAP: thecrossingfc.org is The Crossing, Fort Collins CO. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Indiana "Pastors United Against Abortion" petition (abo…
-- **#4524 Bloomington Bible Church**, Bloomington — PARTIAL 2026-12-23
-  bloomingtonbible.org ("protestant, evangelical, reformed") renders its staff page empty; signer Stephen Baker not confirmed. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only public act on record, and it is one…
-- **#4529 Redemption Life Bible Church**, Muncie — PARTIAL 2026-12-23
-  WRONG-CHURCH TRAP: myredemption.cc is Redemption Church of Ron and Hope Carpenter (Greenville SC / San Jose), not Redemption Life Bible Church, Muncie. No site found for this row yet. The Indiana "Pastors United Against Abortion" petition (abolition of abor…
-- **#4530 Bethel Church**, Bluffton — PARTIAL 2026-12-23 · flags: duplicate_of:119
-  DUPLICATE: Bethel Reformed Baptist Church, 4500 E 300 S, Bluffton (#119); signer Scott Harvey is not its pastor. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4531 Ancient Landmark Baptist Church**, Idaville — PARTIAL 2026-12-23
-  WRONG-CHURCH TRAP: the dossier's albchurch.org pages are Our Lady of Shkodra Albanian Catholic Church, Hartsdale NY. The live site is behind a Cloudflare challenge. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's …
-- **#4532 Bethlehem Lutheran**, Ossian — PARTIAL 2026-12-23 · flags: verify_pastor
-  Bethlehem Lutheran Church & School (LCMS) names Senior Pastor Rev. Samuel Wirgau — not the signer Martin Moehring. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4533 Zion Lutheran Church**, Fort Wayne — PARTIAL 2026-12-23
-  WRONG-CHURCH TRAP: zlcb.org is Zion Lutheran Church, Bridgeville PA. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Indiana "Pastors United Against Abortion" petition (aboli…
-- **#4534 First Baptist Church of Greentown**, Elwood — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer Zachary Houghton not confirmed. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's…
-- **#4535 CityGate Indiana**, Evansville — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer Steve Ary not confirmed. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only p…
-- **#4539 Harvest Church**, Noblesville — PARTIAL 2026-12-23 · flags: verify_pastor
-  harvestindy.org names Lead Pastor Brian White and a teaching team — not the signer Bill Blake. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4541 Mitchell First Baptist**, Bedford — PARTIAL 2026-12-23
-  SIGNER NOT FOUND: the petition names Chance Summers; First Baptist Church of Mitchell (722 W. Frank St.) names Senior Pastor Reggie Clark (since August 2013) and Associate Pastor Dave Mikulsky. Not yet established that this is the petition's church (the row…
-- **#4542 New Palestine Bible Church**, Carthage — PARTIAL 2026-12-23
-  Possibly the same church as #4501 (newpalestinebiblechurch.org); Carthage is not established and signer Rex Smith is not on its leadership page. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row's only public act on r…
-- **#4544 Cruciform Church**, Indianapolis — PARTIAL 2026-12-23 · flags: stale_leadership
-  SIGNER HAS MOVED: his own Substack says "Brandon Scalf is the Preaching Pastor at Heritage Church in Tulsa, Oklahoma". The current Cruciform pastor is not established. The Indiana "Pastors United Against Abortion" petition (abolition of abortion) is the row…
+- **#4486 University Lutheran Church**, West Lafayette — PARTIAL 2026-12-25 · flags: verify_pastor
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4487 Christian Life Centre**, Shelbyville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4488 Hope Church of Fort Wayne**, Fort Wayne — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4491 Whitesville Christian Church**, Darlington — PARTIAL 2026-12-25 · flags: stale_leadership
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4492 Spirit of Life Church**, Martinsville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4493 WellSpring Church**, Greenwood — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4496 Pleasant Heights Baptist Church**, Monrovia — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4500 Fountain of Life Bible Church**, Terre Haute — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4503 The Bridge Church**, Evansville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4504 Charity Baptist Church**, Indianapolis — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4505 Blue Ridge**, Shelbyville — PARTIAL 2026-12-25 · flags: verify_pastor
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4507 Victory Christian Fellowship**, North Manchester — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4508 College Park Castleton**, Indianapolis — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4509 Brandywine Community Church**, Greenfield — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4512 Indy Metro Church**, Indianapolis — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4515 Post Road Christian Church**, Indianapolis — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4516 Reformed Church of the Holy Trinity**, Mooresville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4517 Redeemed Community Church**, New Palestine — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4519 St. Andrews Methodist Church**, Syracuse — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4520 Christian Fellowship Church**, Peru — PARTIAL 2026-12-25 · flags: verify_pastor
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4522 Harbour Shores Church**, Noblesville — PARTIAL 2026-12-25 · flags: duplicate_of:4525
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4523 The Crossing**, Edinburgh — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4524 Bloomington Bible Church**, Bloomington — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches); podcast fee…
+- **#4529 Redemption Life Bible Church**, Muncie — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4530 Bethel Church**, Bluffton — PARTIAL 2026-12-25 · flags: duplicate_of:119
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what i…
+- **#4531 Ancient Landmark Baptist Church**, Idaville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4532 Bethlehem Lutheran**, Ossian — PARTIAL 2026-12-25 · flags: verify_pastor
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4533 Zion Lutheran Church**, Fort Wayne — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4534 First Baptist Church of Greentown**, Elwood — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4535 CityGate Indiana**, Evansville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4539 Harvest Church**, Noblesville — PARTIAL 2026-12-25 · flags: verify_pastor
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4542 New Palestine Bible Church**, Carthage — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4544 Cruciform Church**, Indianapolis — PARTIAL 2026-12-25 · flags: stale_leadership
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
 - **#4693 Goshen First Brethren Church**, Goshen — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
   No website is recorded and none was found (2026-12-25).
 - **#5260 Lakeshore Baptist Church**, Gary — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
@@ -478,7 +468,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6430 Harvest Community Church**, Wichita — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   No website is recorded and none was found (2026-12-25).
 
-## KY — 97 rows, 97 partial
+## KY — 89 rows, 89 partial
 
 - **#127 Community Well Church**, Thelma — PARTIAL 2026-12-24
   Its only web page is on Facebook, which cannot be read from here.
@@ -498,8 +488,8 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site's domain has expired or is for sale; it is removed.
 - **#2742 Mt. Eden Baptist Church**, Shepherdsville — PARTIAL 2026-12-24
   No working website, social account or staff listing was found (searched 2026-12-24).
-- **#2901 Sovereign Grace Church**, Lawrenceburg — PARTIAL 2026-12-23 · flags: corrected
-  sovchurch.org is behind a Cloudflare challenge. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
+- **#2901 Sovereign Grace Church**, Lawrenceburg — PARTIAL 2026-12-25 · flags: corrected
+  The site blocks automated reading or refuses the request. The rest of what is known is in the earlier entries above.
 - **#3048 Oak Grove Baptist Church**, Louisville — PARTIAL 2026-12-24 · flags: website_removed
   No working website, social account or staff listing was found (searched 2026-12-24).
 - **#3116 Maranatha Baptist Church**, Oak Grove — PARTIAL 2026-12-24 · flags: founders_listed
@@ -508,150 +498,136 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site is an empty hosting page.
 - **#4034 High Point Baptist Church**, Mayfield — PARTIAL 2026-12-23 · flags: added_via_crosscheck, corrected
   No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4547 Barrett's Creek Baptist Church**, Grayson — PARTIAL 2026-12-23 · flags: verify_pastor
-  The church site names Senior Pastor Rob Shawhan — not the signer Dylan Alexander. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4553 Buffalo Lick Baptist Church**, Shelbyville — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4554 Buffalo Missionary Baptist Church**, Corbin — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4555 Bullitt Lick Baptist Church**, Shepherdsville — PARTIAL 2026-12-23 · flags: founders_listed
-  bullittlickbaptist.org rendered thin; signer Jim Orrick not on it. YouTube: Bible-survey and Reformation classes; marker searches empty. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one que…
-- **#4557 Calvary Baptist Church**, Grand Rivers — PARTIAL 2026-12-23
-  PASTOR CONFIRMED (the signer) from KBC and Baptist Press. No church website or statement of faith was found, so not full. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4562 Church of Christ**, Hueysville — PARTIAL 2026-12-23 · flags: duplicate_of:4596
-  DUPLICATE: the signer James Slone is an Elder/Pastor of Hueysville Church of Christ (#4596, hueysvillechurchofchrist.org). Research lives on #4596. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it…
-- **#4563 Clear Creek Missionary Baptist Church**, Mt. Vernon — PARTIAL 2026-12-23
-  myclearcreek.org rendered thin; signer James Kelly not on it. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4564 Clearfield Baptist Church**, Morehead — PARTIAL 2026-12-23 · flags: verify_pastor
-  KENTUCKY SECRETARY OF STATE FILINGS: a 2020 report names Steven Stanley as pastor/director (he also pastors Redeeming Grace Morehead, #4617); signer Luther Thomack not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only p…
-- **#4566 Community Well Church**, Paintsville — PARTIAL 2026-12-23
-  KENTUCKY SECRETARY OF STATE FILINGS: Robert Riddle is director/treasurer of The Community Well Church Inc. (2023). No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Kentucky HB…
-- **#4568 Crider Baptist Church**, Princeton — PARTIAL 2026-12-23
-  WRONG-CHURCH TRAP: the dossier's northsidebaptist.net is Northside Baptist Church, Princeton (Lead Pastor Kevin Harris), not Crider Baptist. Signer Justin Ramey not confirmed. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only …
-- **#4569 Cumberland Baptist Church**, Russell Springs — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4571 Evergreen Baptist Church**, Frankfort — PARTIAL 2026-12-23 · flags: verify_pastor
-  The site has a "Pastor Paul - Retired" page and mentions a "Pastor Darrin"; signer Ricky Simpson is not on it. LEADS: YouTube lessons include AIG-conference reviews ("Pro Life Movement and What is Woke?", "Should Christians Vote?"). The Kentucky HB 523 past…
-- **#4573 Fellowship Louisville**, Louisville — PARTIAL 2026-12-23 · flags: verify_pastor
-  Affiliated with "The Gospel Coalition, 9Marks, and The Southern Baptist Convention". Its beliefs (adapted from TGC): "The distinctive leadership role within the church given to qualified men is grounded in creation, fall, and redemption"; Adam and Eve's one…
-- **#4574 First Baptist Church**, Barlow — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4575 First Baptist Church**, Earlington — PARTIAL 2026-12-23
-  A 2024 KBC listing sought a bi-vocational pastor (BF&M 2000 required of candidates — not a church affirmation). Signer Jonathan Harralson not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and i…
-- **#4576 First Baptist Church**, Henderson — PARTIAL 2026-12-23
-  WRONG-CHURCH TRAP: the dossier's communitybaptistchurch.org is Community Baptist Church, 1026 Pebble Creek Dr, Henderson (a different church, which lists a woman reverend), not First Baptist Henderson. Signer Jacob Clutts not confirmed. The Kentucky HB 523 …
-- **#4577 First Baptist Church**, Hindman — PARTIAL 2026-12-23 · flags: in_transition
-  PETITION SIGNER IS NOT THE LEAD PASTOR: Steven Bell is worship and family ministry pastor (Kentucky Today, 2023); the senior pastor (Mike Caudill retired Nov 19, 2023; successor not established) did not sign. So pro_abolition rests on Steven Bell; if he lea…
-- **#4578 First Baptist Church**, Independence — PARTIAL 2026-12-23
-  PASTOR CONFIRMED (the signer). Confession: New Hampshire, with an added marriage and family article (text not captured); it teaches covenant theology from the Second London Confession ch. 7 and "we reject what is commonly called Dispensationalism" (no mille…
-- **#4579 First Baptist Church**, Kuttawa — PARTIAL 2026-12-23
-  PASTOR CONFIRMED (the signer). Basic beliefs page (no pastor-office or marriage article). Not full: its podbean sermon feed (kuttawafbc.podbean.com) was not searched for markers. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's on…
-- **#4580 First Baptist Church**, Paducah — PARTIAL 2026-12-23
-  PASTOR CONFIRMED (the signer). Not full: the "Our Beliefs" page was not captured by the crawl. LEADS: sermons "Marriage: The Design" and "Marriage: The Roles" (Matthew 19, Nov 2026) — titles only. Marker searches otherwise empty. NAME SEARCH: "Brian Arnold"…
-- **#4581 First Baptist Church**, Silver Grove — PARTIAL 2026-12-23
-  PASTOR CONFIRMED. Beliefs and socials not yet read. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4582 First Baptist Church**, West Liberty — PARTIAL 2026-12-23 · flags: verify_pastor
-  SermonAudio places evangelist Jason Tackett at his father's church in Morehead, not West Liberty; officers (Steele, Day, Gibson) do not include either signer. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on rec…
-- **#4584 Grace Baptist Church**, Murray — PARTIAL 2026-12-23
-  KENTUCKY SECRETARY OF STATE FILINGS: the 2024 report for Grace Baptist Church of Murray (617 S 9th St) is signed by Kim Reeder, pastor. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12…
-- **#4586 Grace Baptist Church**, West Liberty — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4587 Hardmoney Baptist Church**, Boaz — PARTIAL 2026-12-23
-  KENTUCKY SECRETARY OF STATE FILINGS: Faris Sahawneh signs as pastor on Hardmoney Southern Missionary Baptist Church filings 2014–2022. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-…
-- **#4588 Harmony Missionary Baptist Church**, Versailles — PARTIAL 2026-12-23
-  Independent; "We believe and adhere to the 1833 New Hampshire Confession of Faith". Signer Hunter Wood not on the site. YouTube @HMBC2007: expository titles; marker searches empty. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's …
-- **#4589 Harvest Church**, Eminence — PARTIAL 2026-12-23
-  Directories describe Harvest Community Church, Eminence as meeting in the Methodist building and as "a member of the Willow Creek Association and the SBC". Signer Boo Cartwright not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is th…
-- **#4590 Hellier Missionary Baptist Church**, Elkhorn City — PARTIAL 2026-12-23
-  KBC lists Jason Sykes as the church's contact; signer Rocky Slone not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4591 Heritage Baptist Church**, Lexington — PARTIAL 2026-12-23 · flags: founders_listed
-  hbclex.com carries the New Hampshire Confession; signer Daniel Akers is not on the captured pages. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4592 Heritage Church**, Shelbyville — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4593 Hites Run Baptist Church**, Hardinsburg — PARTIAL 2026-12-23
-  KENTUCKY SECRETARY OF STATE FILINGS: Director "Joey Harness" (2025), next door to the church — likely the signer. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Kentucky HB …
-- **#4594 Honey Hill Chapel**, Hawesville — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4596 Hueysville Church of Christ**, Hueysville — PARTIAL 2026-12-23
-  SIGNER CONFIRMED as one of three Elder/Pastors. Beliefs not captured, so not full. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4598 Kings Baptist Church**, Taylorsville — PARTIAL 2026-12-23
-  PETITION SIGNER IS NOT THE LEAD PASTOR: Jarrad Mattingly is the Worship Pastor; Senior Pastor Derrick Ousley did not sign. So pro_abolition rests on Jarrad Mattingly; if he leaves, re-test it. Beliefs not captured; YouTube is 2020-only. The Kentucky HB 523 …
-- **#4599 Lakeville Baptist Church**, Salyersville — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4601 Liberty Avenue Baptist Church**, Berea — PARTIAL 2026-12-23
-  A Foursquare-sourced MapQuest listing marks it "Closed" (unconfirmed). No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Kentucky HB 523 pastors' statement (abolition of aborti…
-- **#4603 Living Hope Baptist Church**, Hopkinsville — PARTIAL 2026-12-23
-  PASTOR CONFIRMED. Beliefs and socials not yet read. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4604 Locust Grove Baptist Church**, Girdler — PARTIAL 2026-12-23
-  KENTUCKY SECRETARY OF STATE FILINGS: David Barnard is sole officer (2022–2023). No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Kentucky HB 523 pastors' statement (abolition …
-- **#4605 Main Street Baptist Church**, Lexington — PARTIAL 2026-12-23
-  PASTOR CONFIRMED. Site not yet crawled for beliefs or socials. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4606 Mississippi Baptist Church**, Bardwell — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4607 Mt Washington Missionary Baptist Church**, Mt Washington — PARTIAL 2026-12-23 · flags: verify_pastor
-  Its YouTube lists "Preacher Zach Wilson" among guest preachers (and a "Pastor Tim Jones"), so the signer may not be the pastor. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4608 Nehemiah Christian Church**, Paducah — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4609 New Hope Baptist Church**, Stanford — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4610 New Liberty Baptist Church**, New Liberty — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4612 New Salem Baptist Church**, Hustonville — PARTIAL 2026-12-23 · flags: verify_pastor
-  Baptist Press names Jared Moore as pastor of New Salem Baptist, Hustonville (an SBC-president nominee); the signer "Jarib Burnett" was not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it i…
-- **#4614 Oak Grove Baptist Church**, Cadiz — PARTIAL 2026-12-23
-  Site links the Baptist Faith & Message, Little River Association, KBC and SBC (edition not captured); signer Nicholas Clark not on it. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one quest…
-- **#4615 Ottawa Baptist Church**, Brodhead — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4616 Pigeon Fork Baptist Church**, Waddy — PARTIAL 2026-12-23
-  KENTUCKY SECRETARY OF STATE FILINGS: Vernon R. Carpenter is registered agent; a 2024 filing names other officers. An SBC job board lists a part-time head-pastor opening at the church. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row…
-- **#4619 Roland Memorial Missionary Baptist Church**, Greenville — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4620 Rowan Community Church**, Morehead — PARTIAL 2026-12-23
-  PASTOR CONFIRMED (the signer); a Kentucky Baptist Convention church plant (342 University St). Not full: its "Governing Documents" were not read. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it i…
-- **#4621 Royal Spring Chapel**, Georgetown — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4622 Scaffold Cane Baptist Church**, Mt. Vernon — PARTIAL 2026-12-23 · flags: verify_pastor
-  A Rockcastle Association directory (date unknown) lists Pastor Chris Cobb; signer James Hardin not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4623 Second Baptist Church**, Princeton — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4624 Sexton Fork Baptist Church**, Burkesville — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4625 Sharpe Missionary Baptist Church**, Benton — PARTIAL 2026-12-23
-  A directory gives sharpebaptist.org (not yet read); signer Gregory Stinnett is not among 2024 officers. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4626 Sidney Missionary Baptist Church**, Sidney — PARTIAL 2026-12-23
-  KENTUCKY SECRETARY OF STATE FILINGS: Shawn Ward is a director (2024). No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Kentucky HB 523 pastors' statement (abolition of abortio…
-- **#4627 Slaty Point Baptist Church**, Morehead — PARTIAL 2026-12-23
-  Site points to "the Baptist Faith and Message" (edition unspecified); signer Rusty Hedrick not on it. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4628 Smithfield Baptist Church**, Smithfield — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4629 Smyrna Missionary Baptist Church**, Louisville — PARTIAL 2026-12-23
-  KENTUCKY SECRETARY OF STATE FILINGS: director Chris K. Graves (2023), 5700 Applegate Ln; signer Cameron Graves not named. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The Kent…
-- **#4630 Sola Church**, Richmond — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4632 Sovereign Way Reformed Church**, West Liberty — PARTIAL 2026-12-23
-  A SermonAudio broadcaster "sovereignway" and a 9Marks listing for "Sovereign Way Christian Church" exist; location not established. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4633 St. James Church**, Louisville — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4634 Suthards Baptist Church**, Dawson Springs — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4635 The Point Community Church**, Frankfort — PARTIAL 2026-12-23
-  KENTUCKY SECRETARY OF STATE FILINGS: the May 2023 annual report is signed by Andy Lawrence as "Lead Pastor". Sermon podcast exists; not yet searched. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and …
-- **#4636 The Solid Rock Baptist Church**, Benton — PARTIAL 2026-12-23 · flags: family_integrated
-  The only web presence found is its SermonAudio page (planted 2015; 3223 US Highway 641 North, Benton; "Group: Baptist"; ESV; 1,541 sermons, 920 by Kyle Reeder, who is listed without a title). No statement of faith, so no stance can be set. The Kentucky HB 5…
-- **#4637 Torch Community Church**, Florence — PARTIAL 2026-12-23
-  PASTOR CONFIRMED from WCPO. No site found yet. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one question.
-- **#4639 Union Missionary Baptist Church**, Marion — PARTIAL 2026-12-23
-  SermonAudio (broadcaster mmorrow): Union Missionary Baptist, 173 Levias Rd, Marion; KJV; founded 1810. Signer Matthew Fowler not found. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's only public act on record, and it is one ques…
-- **#4640 Unity Missionary Baptist Church**, Louisville — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4641 Victory Baptist Church**, Leburn — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4642 Watts Chapel Baptist Church**, Crab Orchard — PARTIAL 2026-12-23
-  A draft bio names Rev. Caleb Davis senior pastor of Watts Chapel (founder of 1613 Ministries) — unverified. KENTUCKY SECRETARY OF STATE FILINGS: Lonnie Pruitt is registered agent. The Kentucky HB 523 pastors' statement (abolition of abortion) is the row's o…
-- **#4643 Westwood Free Will Baptist Church**, Ashland — PARTIAL 2026-12-23
-  KENTUCKY SECRETARY OF STATE FILINGS: an older profile lists Dwayne Bryan as registered agent; 2022/2024 filings list others. No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). The K…
-- **#4644 White Oak Missionary Baptist Church**, Corbin — PARTIAL 2026-12-23
-  No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
+- **#4553 Buffalo Lick Baptist Church**, Shelbyville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4554 Buffalo Missionary Baptist Church**, Corbin — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4555 Bullitt Lick Baptist Church**, Shepherdsville — PARTIAL 2026-12-25 · flags: founders_listed
+  The signer, Jim Orrick, is not named on the pages that could be read. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY t…
+- **#4557 Calvary Baptist Church**, Grand Rivers — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4563 Clear Creek Missionary Baptist Church**, Mt. Vernon — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4564 Clearfield Baptist Church**, Morehead — PARTIAL 2026-12-25 · flags: verify_pastor
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4566 Community Well Church**, Paintsville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4568 Crider Baptist Church**, Princeton — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4569 Cumberland Baptist Church**, Russell Springs — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4571 Evergreen Baptist Church**, Frankfort — PARTIAL 2026-12-25 · flags: verify_pastor
+  WRONG WEBSITE REMOVED: evergreen-baptist.org is Evergreen Baptist Church near Seattle, Washington (area code 206), not the Frankfort church, so nothing read there counts. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos …
+- **#4573 Fellowship Louisville**, Louisville — PARTIAL 2026-12-25 · flags: verify_pastor
+  The leaders page shows no names, so the signer, Lee Nessmith, is still not confirmed. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here); podcast feed (every episode title and summary). Only what is quote…
+- **#4574 First Baptist Church**, Barlow — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4575 First Baptist Church**, Earlington — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4576 First Baptist Church**, Henderson — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4577 First Baptist Church**, Hindman — PARTIAL 2026-12-25 · flags: in_transition
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4581 First Baptist Church**, Silver Grove — PARTIAL 2026-12-25
+  The pastor (the signer) is confirmed, but the site has no statement of beliefs.
+- **#4582 First Baptist Church**, West Liberty — PARTIAL 2026-12-25 · flags: verify_pastor
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4584 Grace Baptist Church**, Murray — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4586 Grace Baptist Church**, West Liberty — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4587 Hardmoney Baptist Church**, Boaz — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4588 Harmony Missionary Baptist Church**, Versailles — PARTIAL 2026-12-25
+  The pastor page shows no name, so the signer, Hunter Wood, is still not confirmed. It holds the New Hampshire Confession. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is quoted here bears…
+- **#4589 Harvest Church**, Eminence — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4590 Hellier Missionary Baptist Church**, Elkhorn City — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4591 Heritage Baptist Church**, Lexington — PARTIAL 2026-12-25 · flags: founders_listed
+  The site does not name a pastor, so the signer, Daniel Akers, is still not confirmed. It holds the New Hampshire Confession. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Nashville Statement → SEXU…
+- **#4592 Heritage Church**, Shelbyville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4593 Hites Run Baptist Church**, Hardinsburg — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4594 Honey Hill Chapel**, Hawesville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4596 Hueysville Church of Christ**, Hueysville — PARTIAL 2026-12-25
+  Its site was crawled in full. SCOPE QUESTION: it is a Church of Christ, a body that does not hold Reformed doctrine; with the owner.
+- **#4598 Kings Baptist Church**, Taylorsville — PARTIAL 2026-12-25
+  The signer, Jarrad Mattingly, is the worship pastor; the senior pastor, Derrick Ousley, did not sign. The site has no statement of beliefs. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is…
+- **#4599 Lakeville Baptist Church**, Salyersville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4601 Liberty Avenue Baptist Church**, Berea — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4603 Living Hope Baptist Church**, Hopkinsville — PARTIAL 2026-12-25
+  The site gives only about 199 characters of text. The rest of what is known is in the earlier entries above.
+- **#4604 Locust Grove Baptist Church**, Girdler — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4606 Mississippi Baptist Church**, Bardwell — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4607 Mt Washington Missionary Baptist Church**, Mt Washington — PARTIAL 2026-12-25 · flags: verify_pastor
+  The site does not name a pastor, so the signer, Zach Wilson, is still not confirmed. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is quoted here bears on a marker.
+- **#4608 Nehemiah Christian Church**, Paducah — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4609 New Hope Baptist Church**, Stanford — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4610 New Liberty Baptist Church**, New Liberty — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4612 New Salem Baptist Church**, Hustonville — PARTIAL 2026-12-25 · flags: verify_pastor
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4614 Oak Grove Baptist Church**, Cadiz — PARTIAL 2026-12-25
+  The site has a "Pastor search committee survey" and does not name the signer, Nicholas Clark.
+- **#4615 Ottawa Baptist Church**, Brodhead — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4616 Pigeon Fork Baptist Church**, Waddy — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4619 Roland Memorial Missionary Baptist Church**, Greenville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4621 Royal Spring Chapel**, Georgetown — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4622 Scaffold Cane Baptist Church**, Mt. Vernon — PARTIAL 2026-12-25 · flags: verify_pastor
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4623 Second Baptist Church**, Princeton — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4624 Sexton Fork Baptist Church**, Burkesville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4625 Sharpe Missionary Baptist Church**, Benton — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4626 Sidney Missionary Baptist Church**, Sidney — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4627 Slaty Point Baptist Church**, Morehead — PARTIAL 2026-12-25
+  The staff page still holds the web designer's sample text ("connect@churchname.org"), so the pastor it names cannot be trusted and the signer, Rusty Hedrick, is not confirmed. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its vi…
+- **#4628 Smithfield Baptist Church**, Smithfield — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4629 Smyrna Missionary Baptist Church**, Louisville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4630 Sola Church**, Richmond — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4632 Sovereign Way Reformed Church**, West Liberty — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4633 St. James Church**, Louisville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4634 Suthards Baptist Church**, Dawson Springs — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4635 The Point Community Church**, Frankfort — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4636 The Solid Rock Baptist Church**, Benton — PARTIAL 2026-12-25 · flags: family_integrated
+  Its only web presence is a SermonAudio page (Kyle Reeder, 920 sermons) with no statement of faith. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
+- **#4637 Torch Community Church**, Florence — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4639 Union Missionary Baptist Church**, Marion — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what i…
+- **#4640 Unity Missionary Baptist Church**, Louisville — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4641 Victory Baptist Church**, Leburn — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4642 Watts Chapel Baptist Church**, Crab Orchard — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4643 Westwood Free Will Baptist Church**, Ashland — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
+- **#4644 White Oak Missionary Baptist Church**, Corbin — PARTIAL 2026-12-25
+  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
 - **#4689 Bethany Baptist Church**, Bowling Green — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, family_integrated, founders_listed
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement →…
 - **#4912 Christ Fellowship**, Louisville — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, family_integrated, name_collision, verify_pastor
@@ -659,8 +635,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#4945 Christ Church Owensboro**, Owensboro — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance
   No working website, social account or staff listing was found (searched 2026-12-24).
 - **#5321 White Sulphur Baptist**, Georgetown — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, founders_listed
-  Its only web page is on Facebook, which cannot be read from here.
-- **#5338 Barretts Creek Baptist Church**, Grayson — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, founders_listed
   Its only web page is on Facebook, which cannot be read from here.
 - **#5408 Campton Baptist Church**, Campton — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, founders_listed, verify_pastor
   The site gives about 2,000 characters and names no pastor. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional;…
@@ -770,6 +744,35 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The PCA directory (read 2026-12-25) lists it with Rev. Rodrigo de Azevedo. No website is recorded and none was found (2026-12-25).
 - **#6424 Pioneer Valley Baptist Chapel**, Chicopee — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The site blocks automated reading.
+
+## MD — 13 rows, 13 partial
+
+- **#1051 Gloria Korean Presbyterian Church**, Glen Burnie — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Sang Rok Lee. The PCA directory lists no website for it.
+- **#1058 Great Love Mission Church**, Rockville — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Eunsub Lee. Its site is short and mostly in Korean; it was not read for doctrine.
+- **#1059 Han-Sarang Evangelical Presbyterian Church**, Millersville — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Byungeun Benjamin Kim. The PCA directory lists no website for it.
+- **#1065 Light of the Gospel Church**, Glen Burnie — PARTIAL 2026-12-25 · flags: denom_verify
+  The PCA's own directory (read 2026-12-25) does not list this church. The PCA's list of past and present pastors (pcahistory.org, up to 2019) has it under Eldridge. No website is recorded and none was found (2026-12-25).
+- **#1079 Sungdo Presbyterian Church of Washington**, Derwood — PARTIAL 2026-12-25
+  The PCA directory (read 2026-12-25) lists it with Rev. Myung Shik Ju. Now listed as Sungdo Presbyterian Church of Washington. Its site (washingtonsungdoch.org) returned no readable text.
+- **#1089 WCI Presbyterian Church**, Cumberland — PARTIAL 2026-12-25 · flags: denom_verify
+  The PCA's own directory (read 2026-12-25) does not list this church. The PCA's list of past and present pastors (pcahistory.org, up to 2019) has it under Lavale. No website is recorded and none was found (2026-12-25).
+- **#2154 Living Hope**, Clarksville — PARTIAL 2026-12-25 · flags: denom_verify
+  The OPC's own locator (read 2026-12-25) does not list this church. Directories give 440 Darlington Rd as an address in Havre de Grace, used by another church, so the address is doubtful. No website is recorded and none was found by web search (2026-12-25).
+- **#3565 Iranian Christian Church**, Silver Spring — PARTIAL 2026-12-25 · flags: denom_corrected, corrected
+  The ARP directory (read 2026-12-25) lists it with Rev. Javad Pishghadamian. The ARP directory lists no website for it. It meets at the same address as #3564, but is its own congregation (Persian-language). No website was found by web search (2026-12-25).
+- **#4878 Church That Meets at Imran's House**, Thurmont — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
+  No website is recorded and none was found by web search (2026-12-25).
+- **#6110 Calvary Gospel Presbyterian Church**, Towson — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
+  The PCA directory (read 2026-12-25) lists it, with no minister named. The site blocks automated reading or refuses the request. It may be the same church as #1033 (Calvary Presbyterian, Towson, Korean-language), but that is not proven.
+- **#6111 Christ New Community**, Waldorf — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
+  The recorded site does not answer (2026-12-25). The PCA's own directory (read 2026-12-25) does not list this church.
+- **#6113 Covenant Presbyterian Church of Maryland**, Savage — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The PCA directory (read 2026-12-25) lists it with Rev. Dong Woo Kim. The site gives only about 1512 characters of text.
+- **#6118 Port Towns Church**, Bladensburg — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+  The PCA directory (read 2026-12-25) lists it, with no minister named. The site gives only about 103 characters of text.
 
 ## ME — 8 rows, 8 partial
 

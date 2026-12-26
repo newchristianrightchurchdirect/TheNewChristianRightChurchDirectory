@@ -7046,3 +7046,21 @@ Script: `prisma/_apply-rulings-1225.ts`.
 - **#5112 The Real Tree Church, Farmington MN:** the Fellowship of Evangelical Churches says "Ordination is granted to men" (fecministries.org/credential), so the church stays; raised from partial to full, limited_mission.
 - **Kept as they were:** #4701 hidden (rejects Calvinism), #4310 hidden, #39 listed, ECO (#3748) hidden.
 - **Protestant Reformed rows:** #6410-6414 and #6418 stay `limited_mission`. The `quietist` entries on the other Protestant Reformed rows rest on the denomination's teaching, not on proof from each church. With the owner.
+
+## 2026-12-25 — Research batch 45: Maryland and Colorado (first of the 2,911)
+
+Script: `prisma/_apply-batch95.ts`. 54 rows: 33 full, 13 partial, 8 hidden as duplicates. Each row's note holds its quotes and sources.
+
+- **Duplicates hidden (kept row in brackets):** #6114 (#1075, now Fair Hill Church, Elkton), #6112 (#2155 Columbia Presbyterian, which is PCA, not OPC), #6116 (#1058), #6120 (#1079 Sungdo), #6115 (#1054 Grace Presbyterian, Davidsonville), #6121 (#1086 Trinity, now at trinitypreschurch.net), #2152 (#4163), #2158 (#2159). Not proven, both kept: #1033 and #6110.
+- **#5617 Dundalk First Baptist** → single_issue ("homicide is always a public matter, never a private", Christopher Gudmundsson, 2022).
+- **#5692 Central Baptist, Rockville** and **#5208 Grace Fellowship, Centreville** → dispensational, Zionism yes (both expect the kingdom promised to the nation of Israel).
+- **Gender and sexuality from the churches' own statements or recorded affirmations:** #2754, #4692, #5069, #5170, #5191, #5206, #5264, #5498, #5638, #5830; sexuality only: #2378, #5055.
+
+## 2026-12-25 — Research batch 46: Indiana and Kentucky petition rows
+
+Script: `prisma/_apply-batch96.ts`. 112 rows: 8 full, 99 partial, 5 hidden. Most of these churches have no website; two earlier passes found none, and they were not searched a third time.
+
+- **Hidden:** #4511 Sugar Grove Bible, Greenfield IN (husband and wife share the pastor's office). Duplicates: #4514 (#4501), #5338 (#4547), #4578 (#2982), #4562 (#4596).
+- **Stance reverted** (the pastor who signed the petition is no longer there): #4497 Beech Grove, #4541 Mitchell, #4547 Barrett's Creek → abolition unknown, limited_mission.
+- **#2982 First Baptist, Independence KY** → pro_abolition, single_issue; the signature was recorded on the duplicate.
+- **#4571 Evergreen Baptist, Frankfort KY:** the website on record belonged to a church of the same name near Seattle; removed.
