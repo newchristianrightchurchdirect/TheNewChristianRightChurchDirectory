@@ -7335,3 +7335,12 @@ Scripts: `prisma/_apply-upd.ts` (upd115). Sources: captions of 174 YouTube video
 - **#6439 Bible Presbyterian Church of Olympia, Olympia WA** → Christian nationalism critical, Zionism no.
 - **Checked, not changed:** #2316 (rejects Wolfe's Christian nationalism and dislikes the term, but wants the state to acknowledge Christ), #4617 and #5169 (one stance each left unknown, see notes), #5462, #5078, #5037, #3019, #2748, #4972, #4762 and #5443 (guest speakers), #5405 (the videos are not the church's own).
 - **#3136 Moorpark CA** renamed from Grace Bible Church to Logos Reformed Baptist Church, pastor Braden Patterson (its new site logosrbc.com says so; upd116).
+
+## 2026-12-26 — 43 more sermon recordings
+
+Scripts: `prisma/_apply-upd.ts` (upd117). Machine transcripts of the churches' own recordings; quotes and links are in the notes.
+
+- **#5991 Greater Hope, Mulberry FL** → eschatology amill. **#4653 Christ Reformed Presbyterian, Lakeland FL** → eschatology postmill.
+- **Confirmed as already recorded:** #2930 (abolition), #4909, #5169, #5235.
+- **Checked, not changed:** #2246 Grace OPC, Modesto (a 2010 class argues for postmillennialism, but it is 16 years old), #2373 Trinity, North Bay (the talk against Christian nationalism was by a visiting speaker, Alan Strange), #5240 (leans to a pre-tribulation rapture but does not teach it as settled).
+- **YouTube:** the run was refused again on 2026-12-26; 153 videos at 93 churches are still unread.
