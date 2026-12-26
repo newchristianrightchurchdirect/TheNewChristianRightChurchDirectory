@@ -7075,3 +7075,61 @@ Script: `prisma/_apply-rulings-1225b.ts`.
 - **#4704 Reformation Church, Washington IA:** Christian nationalism `affirm` confirmed.
 - **Protestant Reformed churches:** 25 rows quietist → unknown (#3615-3617, #3833-3851, #3853-3855). The entry rested on the denomination's teaching; it goes back only with proof from the church itself.
 - **#1524, #1525, #556:** no longer in the PCA directory (read 2026-12-25); their old web addresses lead to gambling sites.
+
+## 2026-12-25 — Research batch 47: Mississippi
+
+Script: `prisma/_apply-batch97.ts`. 83 rows: 21 full, 55 partial, 7 hidden. Many PCA country churches there have no website; the PCA directory supplied pastors and addresses.
+
+- **Duplicates hidden (kept row in brackets):** #6146 (#1165), #6152 (#1203), #6148 (#3408, a PCA church, not ARP), #5784 (#3413, an ARP church, not URC), #6155 (#1212), #5164 (#4770), #5527 (#2548).
+- **#4714 George County Baptist, Lucedale** → dispensational, Zionism yes, complementarian, traditional, each from its own statement.
+- **Gender and sexuality from the churches' own statements:** #2707, #5383, #5643, #5094, #2991; sexuality only: #3396, #1241.
+- **#1169:** the recorded website belongs to #1171 and was removed. **#1258 Wesson** may be closed (flagged).
+
+## 2026-12-25 — Research batch 48: Alabama
+
+Script: `prisma/_apply-batch98.ts`. 92 rows: 54 full, 28 partial, 10 hidden.
+
+- **Hidden:** #3323 (Stuttgart, Germany); #3831 Selma RPCNA (closed; last service 3 May 2026, gentlereformation.com/2026/06/10/there-is-still-work-to-be-done/). Duplicates: #5870 (#288), #5871 (#289), #5877 (#318), #5882 (#347), #5889 (#355), #5888 (#378), #5787 (#3409), #3587 (#3412).
+- **#4915 Immanuel Reformed, Hoover** (Peter Leithart, a signer of the Joint Federal Vision Profession) → Federal Vision affirm.
+- **#2737 Morningview, Montgomery** → non_theonomic, culture mixed. **#5878 First Presbyterian, Montgomery** → anti_crt. **#2836 Reformation Baptist, Wetumpka** → anti_crt, complementarian, traditional.
+- **Possibly closed (flagged):** #2294 and #2303, both missing from the OPC list.
+
+## 2026-12-25 — Research batch 49: Ohio
+
+Script: `prisma/_apply-batch99.ts`. 99 rows: 63 full, 26 partial, 10 hidden.
+
+- **#3203 Trinity Church of Medina** → patriarchal ("a biblically patriarchal relationship"), Christian nationalism sympathetic ("make a Christian nation"), Zionism no, traditional, culture mixed. **#5289 Christ the Lord, Dayton** → patriarchal.
+- **#4455 Norton Baptist** (kept row; read through its duplicate #5574) → transformationalist: an open letter asking city leaders to refuse a drag queen story hour permit, a public answer to the Respect for Marriage Act, and the H.B. 370 signature. Also premill, complementarian, traditional, anti_crt.
+- **#5482 Grace Brethren Chapel, Gibsonburg** → dispensational, Zionism yes. **#5250, #5578, #3146** → premill (nothing plain about Israel's future read on #5250).
+- **Hidden:** #2709 Laurel Valley Baptist ("Pastored by Darren Edgington and his wife, Crystal"); #3344 (closed). Duplicates: #2273 (#4404), #5353 (#3131), #3366 (#4352), #5513 (#4364), #5574 (#4455), #4466 (#4383), #3605 (#6506), #3942 (#4425, now Ascension Reformed).
+
+## 2026-12-25 — Research batch 50: Missouri
+
+Script: `prisma/_apply-batch100.ts`. 105 rows: 75 full, 20 partial, 10 hidden.
+
+- **Hidden:** #4815 Christ the King, Springfield (closed, by its own site). Duplicates (kept row in brackets): #3741 (#1120), #6137 (#1132), #6563 (#2172), #4899 (#2657), #5481 (#3054), #4745 (#3164), #5709 and #3861 (#3637), #3943 (#5750).
+- **#4702 Strasburg Baptist** → anti_crt, complementarian, traditional, culture mixed. **#5276 Liberty, O'Fallon** → complementarian, traditional, culture mixed.
+- **#3155** → amill. **#2897** → premill. **#3108, #5653** → anti_crt. **#2594, #2881, #4774** → dispensational, Zionism yes (their statements have Israel restored to the land).
+- **#3054 The Assignment Church:** website and pastor carried over from its hidden duplicate #5481.
+- **Open:** #1140 not shown to be PCA; #3348 may be closed; #2896 without a pastor since September 2026.
+
+## 2026-12-25 — Research batch 51: Illinois
+
+Script: `prisma/_apply-batch101.ts`. 113 rows: 75 full, 29 partial, 9 hidden.
+
+- **#5530 Grace Redeemer, Winfield** → pro_abolition, single_issue: it hosted "End Abortion Now" with Jeff Durbin, Brian Gunter and Wes Fuller (February 2026) on the first abolition bill in Illinois, and preached "Equal Protection for the Unborn" (18 January 2026).
+- **#4659 Resurrection, Peoria** → postmill, theonomy sympathetic. **#4940 Cornerstone Reformed, Carbondale** → Christian nationalism sympathetic. **#4765 Outpost** → anti_crt. **#4735, #5379** → dispensational (Zionism not set).
+- **#2190 Grace, Springfield:** denomination corrected from OPC to Baptist; premill.
+- **Duplicates hidden:** #3783 (#906), #6075 (#923), #3912 (#5756), #6080 (#939), #3375 (#6554), #3997 (#2920), #3706 (#2680), #2177 (#6552), #935 (#6077).
+- **Possibly closed:** #3281, #2192, #909, #903.
+
+## 2026-12-25 — Research batch 52: Washington
+
+Script: `prisma/_apply-batch102.ts`. 115 rows: 87 full, 21 partial, 7 hidden.
+
+- **Hidden:** #2041 All Souls, Seattle (women as "Priest" and "Pastor of Community" on its about page); #4022 Action International Ministries (a mission agency, not a church). Duplicates: #4994 (#29), #2055 (#6386), #3995 (#3070), #3618 (#6409), #3030 (#4769, renamed Redeemer Covenant).
+- **#4990 Emmanuel, Bothell** → postmill, Christian nationalism sympathetic, transformationalist: it hosted "How to Win in Washington State" with the Family Policy Institute (15 November 2025) and wrote "We cannot make America great again without making America Christian again".
+- **#5405 Master's Bible, Vancouver** → transformationalist, theonomy sympathetic, anti_crt: "Political Christianity" conference (February 2025) and its November 2025 article on law and the state. Its statement restores Israel to the land → Zionism yes.
+- **#4991 Holy Covenant, Mead** → postmill, theonomy sympathetic (general equity), Zionism no, culture mixed. **#4823 Evergreen, Cashmere** → culture mixed. **#4891 Redeemer, Lynnwood** → Christian nationalism sympathetic.
+- **anti_crt from their own statements:** #3069, #3233, #3072. **premill:** #5288, #5699.
+- **Hijacked address removed:** reformedspokane.org (#3618/#6409) now carries pages about chemicals. **#3972 Lynden American Reformed** held another church's website; corrected.
