@@ -7133,3 +7133,54 @@ Script: `prisma/_apply-batch102.ts`. 115 rows: 87 full, 21 partial, 7 hidden.
 - **#4991 Holy Covenant, Mead** → postmill, theonomy sympathetic (general equity), Zionism no, culture mixed. **#4823 Evergreen, Cashmere** → culture mixed. **#4891 Redeemer, Lynnwood** → Christian nationalism sympathetic.
 - **anti_crt from their own statements:** #3069, #3233, #3072. **premill:** #5288, #5699.
 - **Hijacked address removed:** reformedspokane.org (#3618/#6409) now carries pages about chemicals. **#3972 Lynden American Reformed** held another church's website; corrected.
+
+## 2026-12-25 — Research batch 53: Tennessee
+
+Script: `prisma/_apply-batch103.ts`. 127 rows: 86 full, 36 partial, 5 hidden.
+
+- **#4973 Saint Peter, Bristol** → single_issue (Laurence Windham told the Washington County, Virginia board: "Make the ordinance clear: No Abortions").
+- **#5083 The Master's Church, Kingsport** → Zionism yes, premill, anti_crt, culture mixed. **#2316 Cornerstone OPC, Chattanooga** → amill, anti_crt, culture mixed. **#2443 Covenant Baptist, Maryville** → patriarchal. **#2725 Maynardville** → postmill (carried from #4201). **#5007 Thousand Hills** → anti_crt, complementarian, traditional. **#5330** → anti_crt. **#3107** → premill.
+- **#4972 Pilgrim Hill:** its staff page now names Clint Lum. **#3733:** denomination corrected from URC to Reformed Baptist. **#1814** possibly closed.
+- **Duplicates hidden:** #2296 (#6595), #4905 (#4019), #5789 (#3402), #3714 (#2441), #5068 (#2990).
+- **Open:** #4688 House of Prayer, Primm Springs is listed as Pentecostal/Charismatic.
+
+## 2026-12-25 — Research batch 54: New York
+
+Script: `prisma/_apply-batch104.ts`. 135 rows: 74 full, 44 partial, 17 hidden (all duplicates).
+
+- **#3160 Faithful Stones, Buffalo** → pro_abolition, theonomy sympathetic, anti_crt, complementarian, transformationalist ("Equal Justice for the Unborn", 19 July 2024; "Vote NO on Proposal 1", 24 October 2024; clinic outreach).
+- **#3216 Christ Community, Clyde** → Christian nationalism affirm ("America needs Christian Nationalism"), pro_abolition, Zionism no, culture mixed.
+- **#4957 Covenant Reformed, Warsaw** → Federal Vision affirm (it affirms the Joint Federal Vision Statement), anti_crt. **#2414** → anti_crt. **#2457** → culture mixed. **#2683** → premill.
+- **#3820 Coldenham-Newburgh:** minister Colin Samul (RPCNA directory).
+- **Duplicates hidden (kept row in brackets):** #1447 (#6124), #2232 and #2233 (#6578), #2115 (#6576), #4730 (#3089), #3332 (#6577), #6432 (#1458), #6500 (#3769), #6502 (#3771), #6494 (#3820), #6497 (#3825), #6504 (#3829), #3770 (#6496), #3818 (#6503), #3607 (#6492), #3891 (#5770), #3292 (#4178).
+- **Open:** #5825 Hyo Shin (a "Pastor Grace Choe" directs its school); #1471 not shown to be PCA.
+
+## 2026-12-25 — Research batch 55: South Carolina
+
+Script: `prisma/_apply-batch105.ts`. 141 rows: 76 full, 49 partial, 16 hidden (all duplicates).
+
+- **#2608 Grace Covenant, Rock Hill** → pro_abolition, single_issue: rally at the State Capitol (4 May 2021), testimony for the 2025 Unborn Child Protection Act; its elder Mark Corral leads Equal Protection South Carolina.
+- **#1648 Antioch, Woodruff** → single_issue: petitions to lawmakers to prohibit abortion (30 June 2022, 7 February 2026). They do not speak of equal penalties, so abolition is unchanged.
+- **#2995 Grace Reformed, Fountain Inn** → theonomy sympathetic, Christian nationalism sympathetic, transformationalist ("National Rebellion and the Judgment of God", 30 October 2026).
+- **#5549 Immerse** → postmill, anti_crt, traditional. **#3688 Living Hope BPC, Greer** → theonomy sympathetic, culture mixed. **#5585 Emmanuel, Mauldin** → culture mixed. **#5496 Second Baptist, Belton** → complementarian. **#4999 Saving Grace** → dispensational (Zionism not set).
+- **Duplicates hidden:** #3423 (#6295), #3338 (#1703), #6278 (#1647), #6425 (#1729), #3994 (#2554), #1709 (#6291), #2334 (#6592), #3476 (#3694), #3430 and #5800 (#3956), #5855 (#3526), #5794 (#3503), #5813 (#3443), #5801 (#3460), #5856 (#3498), #3440 (#5848). City, address or site corrected on #3956, #3526, #3503, #3443.
+- **Hijacked or dead addresses removed:** #1698, #3429, #3449. **#1665** held the site of another church.
+
+## 2026-12-25 — Same-address check of the whole directory
+
+Scripts: `prisma/_apply-batchD1.ts` and `prisma/_apply-upd.ts`. Every visible row was compared by street number, street, state, name and pastor.
+
+- **20 more duplicates hidden:** #5782 (#3591), #6493 (#3819), #6215 (#1442), #4395 (#2719), #4461 (#4415), #6413 (#3838), #6414 (#3842), #6411 (#3836), #6410 (#3835), #6421 (#4002), #6417 (#3853), #6412 (#3837), #2217 (#62), #2111 (#282), #4052 (#126), #4169 (#2146), #4162 (#130), #6446 (#1435), #3877 (#5748), #3284 (#4942).
+- **#2719 Redemption Bible, Bellefontaine** → complementarian (Danvers, by its Founders listing).
+- **Sermons transcribed:** #2581 Grace Chapel, Argo → culture mixed (lesser magistrates, 12 January 2023). #4916 Trinity Reformed, Huntsville → Christian nationalism sympathetic, culture mixed (13 July 2024). #5530 Grace Redeemer: two sermons confirm pro_abolition.
+
+## 2026-12-25 — Research batch 56: Pennsylvania
+
+Script: `prisma/_apply-batch106.ts`. 167 rows: 103 full, 46 partial, 18 hidden (all duplicates).
+
+- **#2698 Immanuel Free Reformed, Stevens** (William Einwechter) → theonomic, postmill, Christian nationalism sympathetic, transformationalist: he wrote "Ethics and God's Law: An Introduction to Theonomy" and is an officer of the National Reform Association.
+- **#5666 Messiah Bible, Zelienople** → dispensational, Zionism yes, anti_crt. **#4969 Ruler of Kings, Carlisle** → postmill, patriarchal, culture mixed. **#5592 Fellowship, Dallas** → anti_crt.
+- **#5583 Cedar Crest, Allentown** → single_issue (it asked members to write to the city council, August 2022). **#2770 Olney Baptist** → single_issue (weekly at an abortion clinic). **#6260 Christ Reformed, Alexandria** → culture mixed.
+- **#4341 Covenanted Reformed Presbyterian, Prosper TX** (Brian Schwertley) → postmill, Christian nationalism sympathetic; theonomic confirmed. Its Pennsylvania row #3684 was an error and is hidden.
+- **Duplicates hidden:** #6510 (#3795), #6511 (#3779), #6514 and #3970 (#3794), #6515 (#3781), #6516 (#3776), #6520 (#3826), #6521 (#3793), #6522 (#3832), #6525 (#3778), #6513 (#3780), #6523 (#3792), #3933 (#5771), #5116 (#5291), #3657 (#5714), #3887 (#5749), #3020 (#4898).
+- **Possibly closed (not in the OPC list now):** #2100, #2102, #2106, #2274, #2291. **Broken entries with no church name:** #4026, #4027.
