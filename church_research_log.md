@@ -7334,4 +7334,4 @@ Scripts: `prisma/_apply-upd.ts` (upd115). Sources: captions of 174 YouTube video
 - **#6385 St. Andrews Presbyterian Church Yakima, Yakima WA** → eschatology postmill.
 - **#6439 Bible Presbyterian Church of Olympia, Olympia WA** → Christian nationalism critical, Zionism no.
 - **Checked, not changed:** #2316 (rejects Wolfe's Christian nationalism and dislikes the term, but wants the state to acknowledge Christ), #4617 and #5169 (one stance each left unknown, see notes), #5462, #5078, #5037, #3019, #2748, #4972, #4762 and #5443 (guest speakers), #5405 (the videos are not the church's own).
-- **#3136 Grace Bible Church, Moorpark CA** now appears to be Logos Reformed Baptist Church; name not changed until confirmed.
+- **#3136 Moorpark CA** renamed from Grace Bible Church to Logos Reformed Baptist Church, pastor Braden Patterson (its new site logosrbc.com says so; upd116).
