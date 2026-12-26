@@ -45,7 +45,7 @@ model Church {
   // EVIDENCE-ONLY - do not default by broad denomination (PCA/OPC/SBC each contain all three). The two
   // reliable tells are CREC/Moscow-orbit membership (transformationalist) and a published Dallas Statement
   // affirmation (limited_mission at most - it rules transformationalist OUT).
-  researchStatus   String   @default("not_researched") // "researched" | "blocked" | "not_researched"
+  researchStatus   String   @default("not_researched") // "researched" | "blocked" | "not_researched" | "no_public_info"
   researchNote     String?  // if blocked: why (dead site, JS-rendered, 403, bad record); else research source/date
   recordFlag       String?  // data-quality tags, ';'-separated: "duplicate_of:<id>" | "closed" | "in_transition" | "denom_corrected" | "denom_ambiguous" | "corrected"
   // Provenance for anything sitting at approved=false. "public_form" means a visitor submitted

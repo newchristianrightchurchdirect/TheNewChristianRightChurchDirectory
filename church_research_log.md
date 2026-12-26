@@ -7662,3 +7662,140 @@ Scripts: `prisma/_apply-batch121.ts`, `prisma/_apply-upd.ts` (upd121). 530 parti
 - **#2418 Coastside Baptist Church, Half Moon Bay CA** → HIDDEN: CLOSED. Its site says "We no longer have meeting times"; pastor Michael D. Orlicky served until February 2025, and the site now only keeps past sermons.
 - **Wrong or dead website removed:** #1509 Ethos (machine-made text), #3782 Tusca Area (unrelated site), #4242 Rock of Ages, Gordon NE (an ELCA church elsewhere), #4732 Heritage Reformed, Waterville ME (domain for sale), #2480 Faith Bible, Bow NH (an information site).
 - **#53 Christ Church Las Vegas:** abortion law, end times, theonomy and Federal Vision set back to unknown; those defaults came from another denomination.
+
+## 2026-12-26 — Batch 122: churches whose sites were found today, with about 20 Korean sites
+
+Scripts: `prisma/_apply-batch122.ts`, `prisma/_apply-upd.ts`
+
+**Full record:**
+
+- **#275 Laramie Faith Community Church, Laramie WY** → culture limited_mission, eschatology dispensational, zionism yes.
+- **#5038 The Grace Place Church, Brunswick GA** → culture limited_mission.
+- **#6378 The Lord Presbyterian Church, Springfield VA** → culture limited_mission.
+- **#6106 Greater Springfield Korean Church, Agawam MA** → culture limited_mission, sexuality traditional.
+- **#3747 New Hope Orthodox Presbyterian, Green Bay WI** → culture limited_mission.
+- **#2635 Grace Reformed Baptist Church, Newark NJ** → culture limited_mission.
+- **#2079 Madison Sah-lang Church, Madison WI** → culture limited_mission.
+- **#5443 Maranatha Baptist Church, Globe AZ** → culture limited_mission, gender complementarian, sexuality traditional.
+- **#5601 First Baptist Church of Piedmont, Piedmont OK** → culture limited_mission, gender complementarian, sexuality traditional, social justice anti_crt.
+- **#4248 St. Paul Lutheran Church, Wisner NE** → no stance changed.
+- **#5672 Marshall First Baptist Church, Marshall AR** → culture limited_mission.
+- **#5260 Lakeshore Baptist Church, Gary IN** → culture limited_mission.
+- **#6400 Unidos Mission Church, Green Bay WI** → culture limited_mission.
+- **#4741 Lafayette Bible Fellowship, Alburnett IA** → culture limited_mission.
+- **#5013 Alexandria Baptist Church, Alexandria LA** → culture limited_mission, gender complementarian.
+- **#6200 Ark Presbyterian Church, Bergenfield NJ** → culture limited_mission.
+- **#1440 Las Vegas Presbyterian Church, Las Vegas NV** → culture limited_mission.
+- **#3813 Clarinda Reformed Presbyterian, Clarinda IA** → culture limited_mission.
+- **#3902 Hills United Reformed Church, Martin Township MN** → culture limited_mission.
+- **#5708 St. Paul’s Evangelical Reformed Church, Hamburg MN** → culture limited_mission.
+- **#5809 New Days Mission, Duluth GA** → culture limited_mission.
+- **#2822 Redeemer Bible Church, Owasso OK** → culture limited_mission, gender complementarian, sexuality traditional, social justice anti_crt.
+- **#2883 Southeast Community Church, Columbia SC** → culture limited_mission.
+- **#3047 First Baptist Church, Newton NC** → culture limited_mission, gender complementarian, sexuality traditional.
+- **#1375 Wayside Presbyterian Church, Chocowinity NC** → culture limited_mission.
+- **#2693 Iglesia Esperanza Viva, Roselle IL** → culture limited_mission.
+- **#5452 Rochelle Baptist Church, Rochelle TX** → culture limited_mission, gender complementarian, sexuality traditional, social justice anti_crt.
+- **#5371 First Baptist Church of Cherokee, Cherokee KS** → culture limited_mission, gender complementarian, sexuality traditional.
+- **#5485 Trinity Reformed Baptist Church, Dayton TN** → culture limited_mission, gender complementarian, sexuality traditional.
+- **#693 Panama City Korean Church, Panama City FL** → culture limited_mission.
+- **#5631 First Baptist Church of Woodlawn, Woodlawn TN** → culture limited_mission, sexuality traditional, gender complementarian.
+- **#3561 Progressive Presbyterian Church, Princeton NC** → culture limited_mission.
+- **#5571 Long Branch Baptist Church, Lumberton NC** → culture limited_mission, gender complementarian, sexuality traditional.
+- **#5034 Christ Community Church, Lecanto FL** → culture limited_mission.
+- **#3168 Hope Fellowship Church, Oakwood GA** → culture limited_mission, sexuality traditional.
+- **#6113 Covenant Presbyterian Church of Maryland, Savage MD** → culture limited_mission.
+- **#4834 Living Water Community Church, Tracy CA** → culture limited_mission.
+- **#4682 Maple Grove Baptist Church, Hays NC** → culture limited_mission.
+- **#5803 Tri-State Community Church, East Liverpool OH** → culture limited_mission.
+- **#5916 Disciple Community Church, Irvine CA** → culture limited_mission.
+- **#956 Eunhye Korean Presbyterian Church of Indianapolis, Indianapolis IN** → culture limited_mission.
+- **#5948 Rodem Church, Fair Oaks CA** → culture limited_mission.
+- **#5995 Iglesia Rey de Gloria, Miami FL** → culture limited_mission.
+- **#5818 JuAhn Community Church, Wallingford PA** → culture limited_mission.
+- **#3988 Golden Shores Community Baptist Church, Topock AZ** → culture limited_mission.
+- **#6066 Canaan Presbyterian Church of Chicago, Glenview IL** → culture limited_mission.
+- **#5953 Shalom Church of Southern California, Torrance CA** → culture limited_mission.
+- **#5929 Il Shin Presbyterian Church, Buena Park CA** → culture limited_mission.
+- **#6238 Sekwang Korean Presbyterian Church, Armonk NY** → culture limited_mission.
+- **#5874 Christ Presbyterian Church of Auburn, Auburn AL** → culture limited_mission.
+- **#6220 Christ's Church Hudson Valley, Pine Bush NY** → culture limited_mission.
+- **#6383 Pullman Korean Presbyterian Church, Pullman WA** → culture limited_mission.
+- **#1471 New York Presbyterian Church, Long Island City NY** → culture limited_mission.
+- **#2028 The Church for All Nations, Vienna VA** → culture limited_mission.
+- **#6025 Christ Covenant Presbyterian Church, Peachtree Corners GA** → culture limited_mission.
+- **#6365 Cornerstone Presbyterian Church, Vienna VA** → culture limited_mission.
+- **#1185 First Presbyterian Church, Philadelphia MS** → culture limited_mission.
+- **#3959 Korean-American Presbyterian Church of Cleveland, Cleveland OH** → culture limited_mission.
+- **#5937 Onjeonhan Church, Sacramento CA** → culture limited_mission.
+- **#3334 Church Hill Presbyterian, Richmond VA** → culture limited_mission.
+- **#5819 Jesuwon Community Church, Horsham PA** → culture limited_mission.
+- **#6590 Living Hope Fellowship, Sharon PA** → culture limited_mission.
+- **#1878 Grace Presbyterian Church, McAllen TX** → culture limited_mission.
+- **#2049 Crossroads @ Lake Stevens, Lake Stevens WA** → culture limited_mission.
+- **#1401 Covenant Presbyterian Church, Cherry Hill NJ** → culture limited_mission.
+- **#6585 Harvest Bible Study Orthodox Presbyterian Church, Chambersburg PA** → culture limited_mission.
+- **#3169 The Way Reformed Baptist Church, Branson MO** → culture limited_mission, gender complementarian, sexuality traditional.
+- **#5360 Common Ground Church, Lake Elmo MN** → culture limited_mission, gender complementarian, sexuality traditional.
+
+**Duplicates hidden (kept row in brackets):** #1917 (#6339).
+
+- **Websites removed:** #3949 and #6240 (the recorded addresses were not theirs; #6240's real site was found later, see batch 123).
+
+## 2026-12-26 — Record repairs: denomination labels, towns and street addresses
+
+Scripts: `prisma/_apply-upd.ts`, `prisma/_fix-addr-1226.ts` (old values: `data/addr-fix-2026-12-26.json`)
+
+- **"URC" labels that the URCNA's own directory does not support (35 rows):** relabelled and flagged for checking; the default zionism "no" that rested on the label went back to unknown in 31 of them: #3317 (Reformed), #3327 (Baptist), #3348 (Reformed), #3398 (Reformed), #3404 (Reformed), #3414 (Reformed), #3441 (Reformed), #3486 (Reformed), #3494 (Reformed), #3516 (Reformed), #3540 (ARP (Associate Reformed Presbyterian Church)), #3549 (Reformed), #3554 (Reformed), #3557 (Reformed), #3573 (Reformed), #3583 (Reformed), #3627 (RCUS (Reformed Church in the United States)), #3636 (Reformed), #3641 (Reformed), #3662 (Netherlands Reformed Congregations), #3670 (Reformed), #3676 (Reformed), #3679 (Reformed), #3681 (Presbyterian Reformed Church), #3700 (Reformed), #3702 (Reformed), #3708 (Baptist), #3710 (Reformed), #3712 (Reformed), #3713 (Baptist), #3717 (Reformed), #3721 (Reformed), #3723 (Reformed), #3724 (Reformed), #3729 (Reformed).
+- **Towns or addresses corrected:** #3747 New Hope Orthodox Presbyterian, Green Bay WI; #5631 First Baptist Church of Woodlawn, Woodlawn TN; #4682 Maple Grove Baptist Church, Hays NC; #3988 Golden Shores Community Baptist Church, Topock AZ; #3755 Escondido Orthodox Presbyterian Church, Escondido CA; #6136 New City Fellowship, St. Louis MO; #275 Laramie Faith Community Church, Laramie WY; #3549 First Presbyterian Church, Hardeeville SC.
+- **Street addresses cleaned (176 rows):** leftovers from page scraping (names, phone numbers, service times) taken out of the address field. No stance touched.
+- **Phone numbers or pastors that belonged to another church removed:** #14 (belongs to #3477), #971 (Grace ARP, Winter Springs FL), #3259 (#1449), #3317 pastor (#746).
+
+## 2026-12-26 — Batches 123 to 126: missing sites found, twins and closed churches
+
+Scripts: `prisma/_apply-batch123.ts` to `_apply-batch126.ts`, `prisma/_apply-upd.ts`
+
+- **#5054 Doxa Church, Spartanburg SC** → culture mixed, gender complementarian, sexuality traditional.
+- **#2697 Immanuel Baptist Church, Chicago IL** → culture limited_mission, social justice mixed.
+- **#3765 Springs Reformed Church, Colorado Springs CO** → culture mixed, Christian nationalism sympathetic.
+- **#4955 Reformed Church of the Sierras, Carson City NV** → culture mixed, sexuality traditional.
+- **#6240 Stony Brook Presbyterian Church, Stony Brook NY** → culture limited_mission.
+
+**Duplicates hidden (kept row in brackets):** #6010 (#684), #5564 (#3082), #3951 (#4147), #3305 (#4202), #3281 (#4152), #1898 (#6335), #3573 (#5808).
+
+
+- **#1698 Kingstree Presbyterian Church, Kingstree SC** → culture limited_mission.
+
+
+- **#6402 Kanawha Salines Presbyterian Church, Charleston WV** → culture mixed, Christian nationalism sympathetic, sexuality traditional.
+- **#1343 Village Presbyterian Church, Clemmons NC** → culture limited_mission.
+- **#5463 Gospel Life Church, Decatur TX** → culture limited_mission, gender complementarian, sexuality traditional, social justice anti_crt.
+- **#2347 Christ And Heaven, Garden Grove CA** → culture limited_mission.
+- **#993 DeRidder Presbyterian Church, DeRidder LA** → culture limited_mission, sexuality traditional, gender complementarian.
+
+- **#995 First Reformed Presbyterian Church, Moss Bluff LA** → HIDDEN: NO LONGER MEETS. Its own site says: "We have canceled all weekly services. I am saddened to announce that the mission church plant is now closed" and sends everyone to DeRidder Presbyterian Church (#993); page of 31 July 2021.
+
+- **#3260 St. Elijah's Reformed Worship, Newark CA** → HIDDEN: NO LONGER MEETS. Its own site says: "St. Elijah's Reformed is no longer meeting."
+
+- **#4129 St. Elijahs Reformed Worship, Newark CA** → HIDDEN: NO LONGER MEETS. The church's own site says: "St. Elijah's Reformed is no longer meeting." This row is the same church as #3260.
+
+- **#4967 Christ Covenant Church, Shippensburg PA** → HIDDEN: NO LONGER MEETS. Its own site says: "Christ Covenant Church is no longer meeting in Shippensburg. We have joined forces with Ruler of Kings in Carlisle" (#4969).
+
+
+- **#4273 Stanton Evangelical Free Church, Stanton NE** → culture single_issue.
+
+- **#3765:** Edwin Blackwood, [Government is God's](https://www.sermonaudio.com/sermons/910241752173680) (8 Sept 2024, transcript).
+- **#6402:** Andrew Styer, Romans 13:1-7 part 2 (14 June 2026, transcript; [audio](https://www.buzzsprout.com/269019/episodes/19348863-06-14-2026-romans-13-1-7-godly-government-godly-citizens-pt-2.mp3)).
+- **#4273:** pastor's blog, 1,175 posts searched; pro_abolition and single_issue confirmed ([2015 post](https://pastorclinthogrefe.blogspot.com/2015/07/truth-and-morality.html)).
+- **#1343** was New Hope Presbyterian Church; it now meets as Village Presbyterian Church. **#5463** was Gospel Life Baptist Church. **#272** was Redeeming Grace Reformed Baptist, Wheeling WV; its address now leads to Hilltop Covenant Community Church, Shadyside OH. **#2778** has a new site and stays partial until its sermons are read.
+
+## 2026-12-26 — "No public information found" (756 churches)
+
+Scripts: `prisma/_apply-npi.ts`, `lib/record-flags.ts`
+
+Owner ruling 2026-12-26: a church that was searched and has nothing public is marked "No public information found" (flag `no_public_info`, researchStatus `no_public_info`) instead of partly researched. Each row's note says what was searched. No stance was changed.
+
+- **Searched:** church map data (Overture, OpenStreetMap), the denominations' own directories, web addresses built from the church's name and town, SermonAudio's list of churches. General web searches were tried for only six of them and found nothing, so they were not run for the rest.
+- **168 dead web addresses** were taken off the record; the old address is kept in the note.
+- **Not marked:** churches with sermons, a podcast or a video channel still to be read, Facebook-only churches, sites that refuse automated reading, and sites that only failed for the moment.
+- **Rows:** #4, #8, #13, #14, #148, #247, #270, #272, #398, #414, #421, #423, #485, #556, #561, #567, #579, #629, #632, #634, #640, #675, #699, #705, #712, #743, #744, #748, #752, #774, #780, #786, #787, #792, #807, #813, #814, #816, #819, #823, #831, #834, #835, #846, #849, #851, #863, #867, #868, #869, #875, #877, #878, #883, #892, #896, #897, #900, #903, #909, #922, #939, #942, #954, #971, #1000, #1005, #1007, #1008, #1015, #1016, #1017, #1025, #1059, #1065, #1089, #1108, #1113, #1140, #1147, #1148, #1149, #1152, #1153, #1154, #1165, #1169, #1182, #1192, #1194, #1198, #1201, #1203, #1207, #1211, #1213, #1221, #1222, #1225, #1227, #1229, #1230, #1234, #1235, #1236, #1238, #1239, #1244, #1245, #1247, #1248, #1249, #1252, #1256, #1257, #1258, #1269, #1276, #1300, #1304, #1310, #1322, #1342, #1346, #1355, #1359, #1370, #1396, #1398, #1400, #1404, #1407, #1413, #1418, #1419, #1423, #1428, #1439, #1448, #1454, #1462, #1470, #1474, #1477, #1482, #1487, #1506, #1509, #1513, #1524, #1526, #1529, #1543, #1557, #1582, #1627, #1649, #1653, #1654, #1656, #1663, #1665, #1705, #1710, #1716, #1723, #1767, #1769, #1814, #1845, #1849, #1860, #1867, #1872, #1874, #1879, #1881, #1882, #1883, #1884, #1886, #1887, #1888, #1891, #1895, #1899, #1901, #1902, #1906, #1922, #1923, #1925, #1934, #1935, #1937, #1943, #1946, #1962, #1966, #1967, #1974, #1982, #1989, #2000, #2011, #2014, #2031, #2032, #2033, #2039, #2050, #2059, #2060, #2063, #2064, #2065, #2080, #2082, #2083, #2088, #2091, #2092, #2100, #2102, #2106, #2110, #2117, #2122, #2154, #2170, #2173, #2182, #2186, #2192, #2194, #2198, #2204, #2206, #2211, #2212, #2220, #2224, #2236, #2240, #2244, #2255, #2258, #2274, #2276, #2280, #2288, #2289, #2290, #2291, #2294, #2303, #2306, #2320, #2336, #2338, #2363, #2366, #2374, #2377, #2395, #2408, #2412, #2435, #2454, #2460, #2480, #2486, #2504, #2517, #2534, #2555, #2556, #2563, #2593, #2604, #2629, #2631, #2677, #2701, #2731, #2734, #2742, #2831, #2835, #2840, #2854, #2862, #2878, #2887, #2889, #2893, #2909, #2928, #2964, #2975, #2983, #3006, #3041, #3044, #3048, #3052, #3053, #3099, #3116, #3119, #3156, #3166, #3180, #3181, #3183, #3210, #3230, #3237, #3259, #3263, #3279, #3313, #3317, #3346, #3348, #3349, #3379, #3380, #3387, #3390, #3398, #3401, #3404, #3408, #3413, #3414, #3422, #3424, #3426, #3428, #3429, #3436, #3437, #3441, #3444, #3449, #3453, #3463, #3465, #3469, #3484, #3486, #3494, #3496, #3499, #3502, #3511, #3516, #3539, #3542, #3544, #3547, #3549, #3554, #3557, #3559, #3562, #3563, #3569, #3572, #3574, #3583, #3604, #3610, #3627, #3636, #3662, #3670, #3681, #3689, #3696, #3703, #3705, #3708, #3710, #3712, #3713, #3715, #3719, #3720, #3724, #3742, #3756, #3782, #3786, #3798, #3803, #3804, #3817, #3858, #3863, #3864, #3865, #3869, #3870, #3871, #3872, #3873, #3874, #3875, #3876, #3932, #3945, #3946, #3949, #3950, #3958, #3961, #3962, #3963, #3964, #3965, #3980, #3982, #3983, #3990, #3998, #4000, #4006, #4008, #4009, #4012, #4014, #4016, #4018, #4029, #4228, #4231, #4232, #4242, #4251, #4252, #4255, #4258, #4266, #4268, #4274, #4280, #4281, #4282, #4288, #4293, #4304, #4306, #4307, #4316, #4325, #4326, #4330, #4339, #4340, #4427, #4433, #4443, #4447, #4452, #4460, #4464, #4472, #4475, #4487, #4488, #4493, #4496, #4500, #4503, #4505, #4508, #4516, #4517, #4519, #4520, #4523, #4529, #4532, #4533, #4534, #4535, #4539, #4544, #4553, #4554, #4557, #4563, #4564, #4566, #4568, #4571, #4575, #4582, #4584, #4586, #4587, #4589, #4590, #4592, #4593, #4594, #4606, #4608, #4610, #4612, #4615, #4616, #4619, #4622, #4623, #4624, #4625, #4626, #4629, #4630, #4632, #4633, #4634, #4640, #4641, #4642, #4643, #4644, #4647, #4649, #4650, #4652, #4662, #4665, #4666, #4694, #4705, #4706, #4716, #4717, #4732, #4734, #4738, #4739, #4763, #4777, #4794, #4796, #4809, #4816, #4820, #4821, #4822, #4828, #4839, #4858, #4861, #4865, #4875, #4878, #4885, #4892, #4908, #4918, #4921, #4925, #4933, #4936, #4954, #4971, #4995, #5053, #5077, #5080, #5096, #5118, #5121, #5128, #5131, #5133, #5134, #5140, #5145, #5149, #5173, #5183, #5188, #5190, #5192, #5225, #5228, #5239, #5241, #5248, #5249, #5259, #5351, #5364, #5393, #5410, #5413, #5431, #5444, #5450, #5459, #5465, #5488, #5501, #5505, #5518, #5528, #5534, #5541, #5558, #5561, #5562, #5566, #5580, #5586, #5591, #5596, #5602, #5612, #5613, #5614, #5637, #5642, #5644, #5647, #5659, #5669, #5696, #5721, #5726, #5736, #5737, #5739, #5745, #5768, #5773, #5774, #5775, #5785, #5790, #5795, #5802, #5804, #5805, #5807, #5816, #5820, #5821, #5822, #5824, #5826, #5827, #5828, #5829, #5831, #5833, #5842, #5846, #5847, #5859, #5862, #5863, #5865, #5884, #5891, #5893, #5899, #5909, #5915, #5920, #5922, #5927, #5930, #5932, #5941, #5952, #5954, #5981, #5984, #5985, #5986, #5989, #5998, #6008, #6018, #6019, #6021, #6023, #6028, #6029, #6034, #6036, #6040, #6045, #6048, #6051, #6053, #6057, #6081, #6108, #6111, #6150, #6175, #6180, #6181, #6186, #6201, #6205, #6217, #6222, #6224, #6225, #6227, #6239, #6242, #6291, #6300, #6301, #6308, #6319, #6332, #6336, #6344, #6347, #6348, #6357, #6363, #6368, #6369, #6379, #6382, #6384, #6396, #6419, #6422, #6427, #6430, #6434, #6436, #6443, #6444, #6447, #6503, #6555, #6583, #6584, #6593, #6599, #6606, #6607.
