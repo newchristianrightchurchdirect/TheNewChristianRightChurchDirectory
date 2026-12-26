@@ -1,8 +1,8 @@
 # Partial-research queue
 
-Generated 2026-12-25 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
+Generated 2026-12-26 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 652 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · BC 1 (1 partial) · CO 14 (14 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 64 (64 partial) · KS 21 (21 partial) · KY 98 (98 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 14 (14 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 53 (53 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 16 (16 partial) · OK 15 (15 partial) · ON 4 (4 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
+**Totals:** 645 rows — AK 5 (5 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · CO 14 (14 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IN 64 (64 partial) · KS 21 (21 partial) · KY 97 (97 partial) · LA 28 (28 partial) · MA 17 (17 partial) · ME 8 (8 partial) · MI 7 (7 partial) · MN 13 (13 partial) · MT 10 (10 partial) · ND 4 (4 partial) · NE 53 (53 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 8 (8 partial) · NV 12 (12 partial) · OH 16 (16 partial) · OK 15 (15 partial) · OR 11 (11 partial) · RI 2 (2 partial) · SC 1 (1 partial) · SD 17 (17 partial) · UT 11 (11 partial) · VT 6 (6 partial) · WA 1 (1 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -117,11 +117,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   No website is recorded and none was found (2026-12-25). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; th…
 - **#6449 Christ the King Reformed Church**, Peoria — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The RPCNA directory (read 2026-12-25) lists it, with no minister named. No website is recorded and none was found (2026-12-25).
-
-## BC — 1 rows, 1 partial
-
-- **#3586 Vancouver Associated Presbyterian Church**, Vancouver — PARTIAL 2026-12-24 · flags: outside_us
-  CORRECTION: this row was listed under Idaho by a garbled import of the ARP roster. It is a Canadian church. Whether the directory should carry Canadian churches is with the owner.
 
 ## CO — 14 rows, 14 partial
 
@@ -483,7 +478,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6430 Harvest Community Church**, Wichita — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   No website is recorded and none was found (2026-12-25).
 
-## KY — 98 rows, 98 partial
+## KY — 97 rows, 97 partial
 
 - **#127 Community Well Church**, Thelma — PARTIAL 2026-12-24
   Its only web page is on Facebook, which cannot be read from here.
@@ -659,8 +654,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
 - **#4689 Bethany Baptist Church**, Bowling Green — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, family_integrated, founders_listed
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement →…
-- **#4880 New Covenant Fellowship**, Bowling Green — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, family_integrated, denom_verify
-  Its own page gives the way of salvation as "Repent ... Be water baptized in the name of Jesus Christ; Receive the Holy Spirit", the Oneness (Acts 2:38) pattern of #4611. Probably out of scope; with the owner before hiding.
 - **#4912 Christ Fellowship**, Louisville — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, family_integrated, name_collision, verify_pastor
   The site gives about 4,000 characters and names no elder.
 - **#4945 Christ Church Owensboro**, Owensboro — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance
@@ -814,7 +807,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6421 Iglesia Biblica de la Gracia, Grand Rapids**, Kentwood — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   Iglesia Bíblica de la Gracia, Grand Rapids (Spanish-language; Reformed Baptist Network). Its SermonAudio page (ibggr) loads, but the marker scan returned nothing usable; no pastor is named.
 
-## MN — 14 rows, 14 partial
+## MN — 13 rows, 13 partial
 
 - **#1107 Christ Church**, Mankato — PARTIAL 2026-12-24 · flags: denom_verify
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only).
@@ -832,8 +825,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   No working website, social account or staff listing was found (searched 2026-12-24).
 - **#4954 Emmanuel Reformed Church**, North Branch — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance
   No working website, social account or staff listing was found (searched 2026-12-24).
-- **#5112 The Real Tree Church**, Farmington — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, founders_listed, denom_verify
-  Pages, channel and pastor were read; nothing on any other marker. HELD PARTIAL on the denomination: it belongs to the Fellowship of Evangelical Churches (FEC, Fort Wayne), and no FEC policy on ordaining women was found. Settle that first (owner rule). Its F…
 - **#5360 Common Ground Church**, Lake Elmo — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, founders_listed
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement →…
 - **#5708 St. Paul’s Evangelical Reformed Church**, Hamburg — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, verify_pastor
@@ -1199,17 +1190,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   Only a Facebook page is recorded.
 - **#5601 First Baptist Church of Piedmont**, Piedmont — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site gives only about 2421 characters of text. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Bap…
-
-## ON — 4 rows, 4 partial
-
-- **#3445 Faith Presbyterian Church**, Tillsonburg — PARTIAL 2026-12-24 · flags: outside_us
-  CORRECTION: this row was listed under Idaho by a garbled import of the ARP roster. It is a Canadian church. Whether the directory should carry Canadian churches is with the owner. The stored street belonged to another church and is cleared.
-- **#3448 Grace Presbyterian Church**, Woodstock — PARTIAL 2026-12-24 · flags: outside_us
-  CORRECTION: this row was listed under Idaho by a garbled import of the ARP roster. It is a Canadian church. Whether the directory should carry Canadian churches is with the owner. Read: gracepresbyterian.ca. "Those called to these offices are men"; "every h…
-- **#3534 Reformed Hungarian Church**, North York — PARTIAL 2026-12-24 · flags: outside_us
-  CORRECTION: this row was listed under Idaho by a garbled import of the ARP roster. It is a Canadian church. Whether the directory should carry Canadian churches is with the owner.
-- **#3588 HOPE Presbyterian Church**, Kingston — PARTIAL 2026-12-24 · flags: outside_us
-  CORRECTION: this row was listed under Idaho by a garbled import of the ARP roster. It is a Canadian church. Whether the directory should carry Canadian churches is with the owner. The stored street belonged to another church and is cleared.
 
 ## OR — 11 rows, 11 partial
 

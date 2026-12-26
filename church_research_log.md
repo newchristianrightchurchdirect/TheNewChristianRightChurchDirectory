@@ -7035,3 +7035,14 @@ Scripts: `prisma/_apply-batch94.ts` (9 full) and `prisma/_apply-fixes-1225.ts` (
 - **#134 Evans Creek, LA:** submission to rulers; limited_mission. **#2305 Covenant OPC, Natchitoches LA:** the 2018 class audio is gone from its server, so it could not be heard.
 - **Follow-ups:** #5731 Sunnyside, Oklahoma City → patriarchal ("male leadership in every form of society"), Zionism no. #2760 Northwest Bible, Oklahoma City → culture mixed. #4962 Trinity Reformed, Tulsa → raised from partial to full; site found; traditional.
 - **Whole run (batches 36 to 44):** 1,000 churches. The separate web search of each pastor's name was replaced by podcast-directory, SermonAudio and blog searches, because the search tool returned nothing useful for small-church pastors. YouTube videos could not be opened, so only their titles were read.
+
+## 2026-12-25 — Owner rulings after the 1,000 run
+
+Script: `prisma/_apply-rulings-1225.ts`.
+
+- **Zionism:** a church that expects a future for the nation of Israel is marked `yes`. Applied to 26 rows, each with its own words quoted in the row: #9, #90, #269, #2396, #2582, #2699, #2771, #2868, #3722, #4246, #4434, #4558, #4759, #4830, #4874, #5015, #5079, #5110, #5144, #5151, #5207, #5307, #5323, #5448, #5556, #5734. The report had named about 23 rows. Six of them (#4303, #4750, #4798, #4806, #6420 and #2678) are dispensational but say nothing plain about Israel's future, so they were not marked. #2718 is the same. On #2678 and #2718 the old default "no" was removed (now `unknown`).
+- **Hidden, outside the United States:** #3445, #3448, #3534, #3586, #3588 (Canadian ARP). The directory is for American churches only.
+- **Hidden:** #4880 New Covenant Fellowship, Bowling Green KY (Oneness). #5418 Eastwood Baptist, Tulsa (a woman has the title "Children's Minister", although the men are titled "Pastor").
+- **#5112 The Real Tree Church, Farmington MN:** the Fellowship of Evangelical Churches says "Ordination is granted to men" (fecministries.org/credential), so the church stays; raised from partial to full, limited_mission.
+- **Kept as they were:** #4701 hidden (rejects Calvinism), #4310 hidden, #39 listed, ECO (#3748) hidden.
+- **Protestant Reformed rows:** #6410-6414 and #6418 stay `limited_mission`. The `quietist` entries on the other Protestant Reformed rows rest on the denomination's teaching, not on proof from each church. With the owner.
