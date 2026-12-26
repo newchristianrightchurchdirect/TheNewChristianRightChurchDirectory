@@ -7344,3 +7344,16 @@ Scripts: `prisma/_apply-upd.ts` (upd117). Machine transcripts of the churches' o
 - **Confirmed as already recorded:** #2930 (abolition), #4909, #5169, #5235.
 - **Checked, not changed:** #2246 Grace OPC, Modesto (a 2010 class argues for postmillennialism, but it is 16 years old), #2373 Trinity, North Bay (the talk against Christian nationalism was by a visiting speaker, Alan Strange), #5240 (leans to a pre-tribulation rapture but does not teach it as settled).
 - **YouTube:** the run was refused again on 2026-12-26; 153 videos at 93 churches are still unread.
+
+## 2026-12-26 — Last batch of sermon recordings
+
+Scripts: `prisma/_apply-upd.ts` (upd118). Machine transcripts of the churches' own recordings; quotes and links are in the notes.
+
+- **#4658 Redeemer Presbyterian, Elk Grove CA** → abolition pro_abolition (row still partial).
+- **#3132 ThornCrown Covenant Baptist, El Paso TX** → abolition pro_abolition (accepts lesser laws only as a step while working for full abolition).
+- **#1858 Christ the King, El Paso TX** · **#2397 Christ Community, San Jose CA** · **#1911 Redeemer, McKinney TX** · **#3326 Christ Church, Katy TX** (row still partial) → eschatology amill.
+- **#3895 Trinity United Reformed, Concord CA** → theonomy non_theonomic.
+- **#4982 Trinity Reformed, Muldoon TX** → Christian nationalism sympathetic, culture mixed.
+- **#5052 Doxa Church, Rocklin CA** → culture mixed.
+- **#2605 Grace Covenant, Weatherford TX** · **#4978 Christ Fellowship, Taylor TX** → social justice anti_crt.
+- **Checked, not changed:** #2806 (the Revelation 20 series is by a visiting speaker, Sam Waldron), #5085 (the speaker describes his own change of view, no church position), #2824 and #2428 (talks from 2012 to 2014, too old), #1861 (reports on Christian nationalism without taking a side), #2410 (surveys the views only), #2720 (tells hearers to study it themselves).
