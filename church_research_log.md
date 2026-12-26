@@ -7184,3 +7184,61 @@ Script: `prisma/_apply-batch106.ts`. 167 rows: 103 full, 46 partial, 18 hidden (
 - **#4341 Covenanted Reformed Presbyterian, Prosper TX** (Brian Schwertley) → postmill, Christian nationalism sympathetic; theonomic confirmed. Its Pennsylvania row #3684 was an error and is hidden.
 - **Duplicates hidden:** #6510 (#3795), #6511 (#3779), #6514 and #3970 (#3794), #6515 (#3781), #6516 (#3776), #6520 (#3826), #6521 (#3793), #6522 (#3832), #6525 (#3778), #6513 (#3780), #6523 (#3792), #3933 (#5771), #5116 (#5291), #3657 (#5714), #3887 (#5749), #3020 (#4898).
 - **Possibly closed (not in the OPC list now):** #2100, #2102, #2106, #2274, #2291. **Broken entries with no church name:** #4026, #4027.
+
+## 2026-12-25 — Research batch 57: Georgia
+
+Script: `prisma/_apply-batch107.ts`. 200 rows: 108 full, 81 partial, 11 hidden (all duplicates).
+
+- **#2839 Reformation Baptist, Dalton** → theonomy non_theonomic (paper "Theonomy & the 1689", June 2026). **#4902 Sovereign Grace Baptist, Brunswick** → Christian nationalism critical, non_theonomic, culture mixed ("Baptist Nationalism and The Holidays", 21 December 2026).
+- **#4023 Berean Covenant** → Zionism yes, premill, culture mixed. **#5251 Berean Bible Baptist, Atlanta** → dispensational, Zionism yes. **#4907 Grace Bible, Fairburn** → premill.
+- **#5544 and #5312** → anti_crt, traditional, complementarian. **#3221 and #5554** → traditional, complementarian.
+- **#3977 Independent Presbyterian, Savannah:** site ipcsav.org added; ministers Terry L. Johnson, Timothy D. Shaw, Evan J. Gear. **#3317:** wrong site removed. **#2338** is now Christ OPC, Marietta.
+- **Duplicates hidden (kept row in brackets):** #5387 (#3178), #3718 (#2644), #745 (#6021), #861 (#6051), #881 (#6057), #4664 (#755), #5268 (#5683), #3418 (#5806), #2583 (#2733), #3488 (#3513), #2314 (#4144).
+- **Open:** #3952 "RPCUS in Atlanta" describes Chalcedon (#3274). Unread leads: #4929, #5381, #2575, #4715, #2702.
+
+## 2026-12-25 — Research batch 58: North Carolina
+
+Script: `prisma/_apply-batch108.ts`. 221 rows: 129 full, 73 partial, 19 hidden (18 duplicates, 1 not Reformed).
+
+- **Hidden, not Reformed: #4711 Temple Baptist, Jacksonville** (it rejects Calvinism).
+- **#2838 Reformation Baptist, Youngsville** → patriarchal, culture mixed. **#2676 Hope Baptist, Wake Forest** and **#2886 Southside, Concord** → single_issue (abortion ministry with Love Life). **#2818 Red Oak** → culture mixed.
+- **#2382, #2943, #5022** → complementarian, traditional, anti_crt. **#3091** → complementarian, anti_crt. **#5143 Faith Bible, Sanford** → Zionism no. **#5608 and #4831** → premill.
+- **#3680** → Presbyterian Reformed Church (Timothy J. Worrell). **#4831:** address removed (a gambling page is on its front). **#3537:** address corrected to 405 Salisbury Street, Kernersville. **#4668, #4684:** SermonAudio sites added.
+- **Duplicates hidden:** #3746 (#2319), #2315 (#6569), #3598 (#3461), #3489 and #3597 (#5857), #3512 (#5795), #5814 (#3427), #5844 (#3520), #5845 (#3455), #5817 (#3446), #5793 (#3519), #5866 (#3537), #2853 (#3010), #2325 (#6568), #6488 (#3797), #3999 (#2931), #3504 (#3531), #3716 (#2764).
+- **Possibly closed:** #2318 (dissolved 31 December 2013 by the OPC registry), #2320, #2336, #3569. Unread leads: #2448, #2549, #2721.
+
+## 2026-12-25 — Research batch 59: Virginia
+
+Script: `prisma/_apply-batch109.ts`. 230 rows: 152 full, 62 partial, 16 hidden (all duplicates).
+
+- **#5235 Village Church, Richmond** → culture mixed (ballot series, October 2026, "Vote NO"). **#5599 Life Community, Alexandria** → culture mixed. **#5087 Reasoning Tree** → amill.
+- **#5328 Redeemer Bible, Chesterfield** → dispensational, Zionism yes. **#5095 Calvary Memorial, Roanoke** → dispensational. **#2833** → premill.
+- **#2767 Occoquan** → complementarian, traditional, anti_crt. **#2672** → traditional, anti_crt. **#1996 and #4749** → anti_crt.
+- **#4654:** minister Adam Brink, SermonAudio site added. **#1975, #4651:** sites added. **#3742:** address removed (for sale).
+- **Duplicates hidden:** #4843 (#4973), #4782 (#4984), #4691 (#4986), #5836 (#3543), #2335 (#6610), #1956 (#6363), #2007 (#6372), #1942 (#6353), #1958 (#6364), #2164 (#4212), #2323 (#4210), #3312 (#4213), #3199 (#5086), #3328 (#1965), #3602 (#5834), #2016 (#6354).
+- **Unread leads:** #5302, #5216, #3236, #4986.
+
+## 2026-12-25 — Research batch 60: Florida
+
+Script: `prisma/_apply-batch110.ts`. 276 rows: 196 full, 64 partial, 16 hidden.
+
+- **Hidden: #4851 Law of Liberty Baptist** (not Reformed). **#3324 Boatswain Bay** (Grand Cayman, outside the United States).
+- **#2645 Gracepointe, Summerfield** → patriarchal, Christian nationalism sympathetic, culture mixed. **#2936 Shepherd's Church, Baker** → pro_abolition ("equal protection from conception"). **#2930 The Cross, Pensacola** → pro_abolition, single_issue. **#3584, #4909, #5616** → single_issue.
+- **#5588, #5656, #5542** → dispensational, Zionism yes. **#2860 Riverbend** → premill, Zionism yes. **#5240, #2932** → premill. **#5210 Northwest Baptist** → Zionism no. **#2488** → anti_crt.
+- **Duplicates hidden:** #633 (#5986), #2300 (#3271), #2307 (#6547), #2739 (#4793), #4893 (#602), #2692 (#100), #5227 (#2493), #2865 (#5129), #3940 (#5767), #6460 (#3827), #4860, #4137 and #3967 (#4653), #2687 (#5156).
+- **Hijacked or parked addresses removed:** #5614 AL, #5158 NY, #2117 NY, #6384 WA. **#5812, #2923, #5841:** sites added.
+- **Possibly closed:** #2306, #632, #675, #699, #712. Unread leads: #2703, #3040, #4900, #5169, #6013, #5494, #3220, #2411, #5333, #5159, #2665, #2885, #5979, #5181, #5767.
+
+## 2026-12-25 — Research batch 61: California
+
+Script: `prisma/_apply-batch111.ts`. 284 rows: 190 full, 73 partial, 21 hidden.
+
+- **Hidden, outside the United States:** #3333 (Lecce, Italy), #3699 (Izmir, Turkey).
+- **#2542 Grace Baptist, Lompoc** → pro_abolition, anti_crt, single_issue. **#2516 First Family, Antioch** → pro_abolition, single_issue. **#2397, #2935** → single_issue.
+- **#2779 Pittsburg Baptist** → postmill, theonomy sympathetic, culture mixed. **#3700 Emmanuel Grace, Citrus Heights** → theonomy sympathetic, Christian nationalism sympathetic, culture mixed.
+- **#2714, #5106, #5603, #2507, #5044, #5399, #5154** → dispensational, Zionism yes. **#5204, #2453** → premill, Zionism yes. **#5352** → Zionism yes, anti_crt. **#5500, #4728** → premill. **#5740, #5722** → amill.
+- **#5153** → premill, complementarian, traditional, anti_crt. **#2466, #5078** → complementarian, traditional, anti_crt. **#5136, #3214, #2417** → anti_crt. **#3672, #5766** → Federal Vision critical.
+- **#3976** renamed Puritan Reformed Presbyterian Church, San Diego; culture mixed. **#3613** renamed All Saints Reformed Presbyterian. **#3676** state corrected to Georgia.
+- **Duplicates hidden:** #2465 and #4028 (#1), #2350 (#6539), #3667 (#5755), #3754 (#6538), #3969 (#3954), #3934 (#5740), #3984 (#3193), #3745 (#2351), #3626 (#3898), #3987 (#2576), #6452 and #3603 (#3612), #6451 (#3613), #4655 (#3976), #4126 (#2344), #4130 (#3261), #4128 (#3256), #4132 (#3263).
+- **Sermons transcribed by machine and read:** **#6466 Westminster RP** → pro_abolition, theonomy sympathetic, Christian nationalism sympathetic, culture mixed. **#4800 Church of Christian Liberty, IL** → postmill, culture mixed. **#4765** no stance.
+- **Open:** #3957 The Promise, Hemet is said to be RCA (not confirmed); #3260's true address may be in Gardena.
