@@ -7064,3 +7064,14 @@ Script: `prisma/_apply-batch96.ts`. 112 rows: 8 full, 99 partial, 5 hidden. Most
 - **Stance reverted** (the pastor who signed the petition is no longer there): #4497 Beech Grove, #4541 Mitchell, #4547 Barrett's Creek → abolition unknown, limited_mission.
 - **#2982 First Baptist, Independence KY** → pro_abolition, single_issue; the signature was recorded on the duplicate.
 - **#4571 Evergreen Baptist, Frankfort KY:** the website on record belonged to a church of the same name near Seattle; removed.
+
+## 2026-12-25 — Owner answers to the open questions
+
+Script: `prisma/_apply-rulings-1225b.ts`.
+
+- **#3674 Grace Reformed, Jersey City NJ** and **#2746 New City, Highlands Ranch CO** → transformationalist. #3674 meets the usual test (public speech plus a petition to the governor). #2746 rests on the owner's judgment: no petition or public act of its own was found.
+- **#977 Christ Covenant, Versailles KY:** Federal Vision critical → unknown (the "critical" was a PCA default).
+- **#4811 Cornerstone, Alexandria MN:** stays listed. The January 2021 "arm up" video is recorded with its press sources; the church removed the video.
+- **#4704 Reformation Church, Washington IA:** Christian nationalism `affirm` confirmed.
+- **Protestant Reformed churches:** 25 rows quietist → unknown (#3615-3617, #3833-3851, #3853-3855). The entry rested on the denomination's teaching; it goes back only with proof from the church itself.
+- **#1524, #1525, #556:** no longer in the PCA directory (read 2026-12-25); their old web addresses lead to gambling sites.
