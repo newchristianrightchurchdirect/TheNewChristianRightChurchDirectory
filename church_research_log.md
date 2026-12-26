@@ -7268,4 +7268,4 @@ Scripts: `prisma/_apply-batch113.ts` and `prisma/_apply-upd.ts`.
 - **#5416 CityView, Fort Worth** stays: the church's staff photograph shows that its elder Kim Harless is a man, and it left Acts 29 in part over ambiguity on women preaching.
 - **Zionism recheck of dispensational rows:** #5499 City of Faith NM and #5095 Calvary Memorial VA → yes (both expect Israel restored to its land). #91 CT and #156 MN → unknown (dispensational, but silent on Israel; the old "no" was a default for Reformed churches).
 - **Eschatology error corrected:** #83 Branches CA and #181 Emmaus NE → unknown (their own notes call them non-dispensational, and their sites do not teach it).
-- **Open:** #111, #123, #138, #154, #159, #333, #424 are marked dispensational with no source found.
+- **Eschatology set to unknown (owner ruling):** #111, #123, #138, #154, #159, #333, #424 were marked dispensational with no source.
