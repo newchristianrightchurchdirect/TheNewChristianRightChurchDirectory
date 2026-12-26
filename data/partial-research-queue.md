@@ -2,7 +2,7 @@
 
 Generated 2026-12-26 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 1414 rows — AK 5 (5 partial) · AL 28 (28 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · CA 73 (73 partial) · CO 14 (14 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · FL 64 (64 partial) · GA 81 (81 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IL 29 (29 partial) · IN 59 (59 partial) · KS 21 (21 partial) · KY 89 (89 partial) · LA 28 (28 partial) · MA 17 (17 partial) · MD 13 (13 partial) · ME 8 (8 partial) · MI 5 (5 partial) · MN 13 (13 partial) · MO 19 (19 partial) · MS 55 (55 partial) · MT 10 (10 partial) · NC 73 (73 partial) · ND 4 (4 partial) · NE 52 (52 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 7 (7 partial) · NV 12 (12 partial) · NY 42 (42 partial) · OH 30 (30 partial) · OK 15 (15 partial) · OR 11 (11 partial) · PA 46 (46 partial) · RI 2 (2 partial) · SC 50 (50 partial) · SD 17 (17 partial) · TN 36 (36 partial) · TX 82 (82 partial) · UT 11 (11 partial) · VA 62 (62 partial) · VT 6 (6 partial) · WA 21 (21 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
+**Totals:** 1407 rows — AK 5 (5 partial) · AL 28 (28 partial) · AR 25 (25 partial) · AZ 22 (22 partial) · CA 72 (72 partial) · CO 14 (14 partial) · CT 10 (10 partial) · DC 1 (1 partial) · DE 10 (10 partial) · FL 64 (64 partial) · GA 80 (80 partial) · HI 5 (5 partial) · IA 24 (23 partial) · ID 18 (18 partial) · IL 29 (29 partial) · IN 59 (59 partial) · KS 21 (21 partial) · KY 88 (88 partial) · LA 28 (28 partial) · MA 17 (17 partial) · MD 13 (13 partial) · ME 8 (8 partial) · MI 5 (5 partial) · MN 13 (13 partial) · MO 19 (19 partial) · MS 55 (55 partial) · MT 10 (10 partial) · NC 73 (73 partial) · ND 4 (4 partial) · NE 52 (52 partial) · NH 6 (6 partial) · NJ 40 (40 partial) · NM 7 (7 partial) · NV 12 (12 partial) · NY 41 (41 partial) · OH 30 (30 partial) · OK 15 (15 partial) · OR 11 (11 partial) · PA 44 (44 partial) · RI 2 (2 partial) · SC 50 (50 partial) · SD 17 (17 partial) · TN 35 (35 partial) · TX 82 (82 partial) · UT 11 (11 partial) · VA 62 (62 partial) · VT 6 (6 partial) · WA 21 (21 partial) · WI 19 (19 partial) · WV 16 (16 partial) · WY 8 (8 partial)
 
 
 ## AK — 5 rows, 5 partial
@@ -177,7 +177,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6449 Christ the King Reformed Church**, Peoria — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The RPCNA directory (read 2026-12-25) lists it, with no minister named. No website is recorded and none was found (2026-12-25).
 
-## CA — 73 rows, 73 partial
+## CA — 72 rows, 72 partial
 
 - **#2244 Grace**, Madera — PARTIAL 2026-12-25 · flags: website_removed, denom_verify, possibly_closed
   The OPC's own locator (read 2026-12-25) does not list this church. The address, 17755 Road 26, belongs to Grace Community Church, Madera; no Orthodox Presbyterian church was found there, and the OPC history registry has none.
@@ -229,8 +229,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The recorded site does not answer (2026-12-25).
 - **#3873 Netherlands Reformed Congregation**, Artesia — PARTIAL 2026-12-25 · flags: website_removed
   Church lists give 11953 186th Street, Artesia; no website of its own was found.
-- **#3957 The Promise**, Hemet — PARTIAL 2026-12-25
-  Church lists give 2010 W. Menlo Ave, Hemet, and call it a church of the RCA; this was not confirmed. If it is right, the church belongs to a denomination that ordains women.
 - **#3962 Korean American Presbyterian Church**, Los Angeles — PARTIAL 2026-12-25 · flags: denom_verify, possibly_closed
   The PCA's own directory (read 2026-12-25) does not list this church. It is not in the PCA directory now.
 - **#3963 S.D BANSUK Presbyterian Church**, San Diego — PARTIAL 2026-12-25 · flags: denom_verify, possibly_closed
@@ -539,7 +537,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6437 Esperanca Bible Presbyterian Church**, Orlando — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The site gives only about 1134 characters of text.
 
-## GA — 81 rows, 81 partial
+## GA — 80 rows, 80 partial
 
 - **#743 Atlanta Matupi Community Church**, Stone Mountain — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it with Rev. Dr. Aung Lai Matu. The PCA directory lists no website for it.
@@ -631,8 +629,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The recorded site does not answer (2026-12-25).
 - **#3951 Zion Presbyterian Church**, Juliette — PARTIAL 2026-12-25 · flags: corrected, denom_verify
   The recorded site does not answer (2026-12-25). The PCA's own directory (read 2026-12-25) does not list this church.
-- **#3952 RPCUS in Atlanta**, Atlanta — PARTIAL 2026-12-25 · flags: possibly_closed
-  The old record held notes in place of a web address: "established in 1983; Holds to the original WCF; Theonomic; Joe Morecraft". That describes Chalcedon Presbyterian (#3274, Cumming) and its former denomination, the RPCUS (dissolved 2020). No separate chur…
 - **#4001 Heritage Church**, Fayette County — PARTIAL 2026-12-25 · flags: city_is_county
   Its name and town match nothing but Heritage Baptist, Fayetteville (#2660), which is not proven to be the same.
 - **#4705 Eldora Baptist Church**, Ellabell — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
@@ -1033,7 +1029,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6430 Harvest Community Church**, Wichita — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   No website is recorded and none was found (2026-12-25).
 
-## KY — 89 rows, 89 partial
+## KY — 88 rows, 88 partial
 
 - **#127 Community Well Church**, Thelma — PARTIAL 2026-12-24
   Its only web page is on Facebook, which cannot be read from here.
@@ -1117,8 +1113,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
 - **#4594 Honey Hill Chapel**, Hawesville — PARTIAL 2026-12-25
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4596 Hueysville Church of Christ**, Hueysville — PARTIAL 2026-12-25
-  Its site was crawled in full. SCOPE QUESTION: it is a Church of Christ, a body that does not hold Reformed doctrine; with the owner.
 - **#4598 Kings Baptist Church**, Taylorsville — PARTIAL 2026-12-25
   The signer, Jarrad Mattingly, is the worship pastor; the senior pastor, Derrick Ousley, did not sign. The site has no statement of beliefs. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is…
 - **#4599 Lakeville Baptist Church**, Salyersville — PARTIAL 2026-12-25
@@ -1986,7 +1980,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6490 Great Basin RP Church**, Reno — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   Great Basin RP, 9725 S Virginia St, Reno (RPCNA, Pacific Coast Presbytery). No website; bulletins found are from 2021-2023. The RPCNA Testimony was not applied as a stance (no stance from the denomination). Sermons were not searched.
 
-## NY — 42 rows, 42 partial
+## NY — 41 rows, 41 partial
 
 - **#1448 Comunidade Crista Presbiteriana**, Mineola — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it with Rev. Eliel Assis. The PCA directory lists no website for it.
@@ -2032,8 +2026,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The ARP directory (read 2026-12-25) lists it with Rev. Hong Kim. The site blocks automated reading or refuses the request.
 - **#5824 New Vision Church (ARPC)**, Flushing — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
   The ARP directory (read 2026-12-25) lists it with Rev. Dr. John Hwang. The ARP directory lists no website for it.
-- **#5825 Hyo Shin Bible Presbyterian Church**, Flushing — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant, women_office_check
-  The ARP directory (read 2026-12-25) lists it with Rev. Kwangsun Kim. The site gives only about 1460 characters of text. Its site is only a home page. It names "Pastor Grace Choe" as director of its school; whether that is a woman in pastoral office was not …
 - **#5826 Flock Presbyterian Church (ARPC)**, Whitestone — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
   The ARP directory (read 2026-12-25) lists it with REv. Jin Kim. The ARP directory lists no website for it.
 - **#5827 All Nations Mission Church of NY**, Little Neck — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
@@ -2194,7 +2186,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6583 Klamath Reformed Church**, Klamath Falls — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   No website; it is not in the current OPC locator, and a web search found no trace of it.
 
-## PA — 46 rows, 46 partial
+## PA — 44 rows, 44 partial
 
 - **#1529 All Nations Church**, Philadelphia — PARTIAL 2026-12-25 · flags: denom_verify
   The PCA's own directory (read 2026-12-25) does not list this church. The PCA history site lists an All Nations Church in Philadelphia. A web search for it (2026-12-25) found no website.
@@ -2248,10 +2240,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   Its denomination's own list (read 2026-12-25) does not show this church. The RPCNA lists it at Beaver, with Jonathan Watt as pastor; its site tuscachurch.org has no statement on the markers.
 - **#4012 Reibers Reformed Baptist Church**, Spring Township — PARTIAL 2026-12-25
   Only an old union church of this kind of name was found, not a Reformed Baptist one.
-- **#4026 Glenside**, Cheltenham Township — PARTIAL 2026-12-25 · flags: website_removed, corrupted
-  This entry is broken: its "address" is a line of a blog post, and no church name is recorded. No church could be matched to it.
-- **#4027 Elverson**, Elverson — PARTIAL 2026-12-25 · flags: website_removed, corrupted
-  This entry is broken: its "address" is a line of a blog post, and no church name is recorded. No church could be matched to it.
 - **#4652 Bible Reformed Presbyterian Church of Wyoming Valley**, Forty Fort — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
   A web search for it (2026-12-25) found no website.
 - **#4673 Grace Presbyterian Church**, Hanover — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
@@ -2436,7 +2424,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6593 Murdock Memorial Orthodox Presbyterian Church**, Bancroft — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   Murdock Memorial OPC, Bancroft: no website found. The OPC registry lists pastors through Young-Jun Son (2005); no current pastor found.
 
-## TN — 36 rows, 36 partial
+## TN — 35 rows, 35 partial
 
 - **#1767 Bridge International Fellowship**, Nashville — PARTIAL 2026-12-25 · flags: denom_verify
   The PCA's own directory (read 2026-12-25) does not list this church. A web search for it (2026-12-25) found no website. The PCA history site lists it as a Nashville congregation.
@@ -2474,8 +2462,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site blocks automated reading or refuses the request. Its denomination's own list (read 2026-12-25) does not show this church. A Baptist church on the Founders list, wrongly entered as URC. Its Founders Ministries listing (the church's own recorded affi…
 - **#4660 Reformed Faith Presbyterian Church**, Clarksville — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
   It has only a SermonAudio page (rfpc). CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
-- **#4688 THE HOUSE OF PRAYER * AKA THE HILLTOP FELLOWSHIP**, Primm Springs — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
-  Hilltop House of Prayer (hilltoptlh.org) says it is looking for a new place to meet; whether it is the same group was not proven.
 - **#4788 Grace Chapel Primitive Baptist Church**, Memphis — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
   It has only a SermonAudio page (gracechapelpbc). A Primitive Baptist directory names Zack Guess and Isaac Guess as pastors. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
 - **#4971 King's Cross Reformed**, Columbia — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance

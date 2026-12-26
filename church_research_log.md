@@ -7258,3 +7258,14 @@ Script: `prisma/_apply-batch112.ts`. 366 rows: 255 full, 82 partial, 29 hidden i
 - **Sermon transcribed by machine and read: #4659 Resurrection Presbyterian, Peoria IL** → patriarchal ("patriarchy is the natural, it is God-ordained state for the righteous world", 29 September 2022).
 - **Open:** #5416 CityView lists "Kim Harless, Elder"; the site does not say whether this is a man or a woman.
 - **Unread leads:** #4975, #4979, #4981, #4761, #5010, #5085, #1853, #3213, #3029, #5462, #2410, #3025.
+
+## 2026-12-26 — Owner rulings after the 2,911 run
+
+Scripts: `prisma/_apply-batch113.ts` and `prisma/_apply-upd.ts`.
+
+- **Hidden by owner ruling:** #4596 Hueysville Church of Christ KY (not Reformed), #4688 House of Prayer TN (Pentecostal/Charismatic), #4026 and #4027 PA (broken entries with no church name), #3952 "RPCUS in Atlanta" (it describes #3274 Chalcedon).
+- **#3957 The Promise, Hemet CA** hidden: its own FaithStreet profile gives the denomination as RCA, which ordains women. **#5825 Hyo Shin, Flushing NY** hidden: its staff page lists a woman as "Pastor Grace Choe" over the elementary department.
+- **#5416 CityView, Fort Worth** stays: the church's staff photograph shows that its elder Kim Harless is a man, and it left Acts 29 in part over ambiguity on women preaching.
+- **Zionism recheck of dispensational rows:** #5499 City of Faith NM and #5095 Calvary Memorial VA → yes (both expect Israel restored to its land). #91 CT and #156 MN → unknown (dispensational, but silent on Israel; the old "no" was a default for Reformed churches).
+- **Eschatology error corrected:** #83 Branches CA and #181 Emmaus NE → unknown (their own notes call them non-dispensational, and their sites do not teach it).
+- **Open:** #111, #123, #138, #154, #159, #333, #424 are marked dispensational with no source found.
