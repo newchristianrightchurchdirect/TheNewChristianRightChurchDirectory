@@ -7269,3 +7269,69 @@ Scripts: `prisma/_apply-batch113.ts` and `prisma/_apply-upd.ts`.
 - **Zionism recheck of dispensational rows:** #5499 City of Faith NM and #5095 Calvary Memorial VA → yes (both expect Israel restored to its land). #91 CT and #156 MN → unknown (dispensational, but silent on Israel; the old "no" was a default for Reformed churches).
 - **Eschatology error corrected:** #83 Branches CA and #181 Emmaus NE → unknown (their own notes call them non-dispensational, and their sites do not teach it).
 - **Eschatology set to unknown (owner ruling):** #111, #123, #138, #154, #159, #333, #424 were marked dispensational with no source.
+
+## 2026-12-26 — Stances from the churches' own videos and sermon recordings
+
+Scripts: `prisma/_apply-upd.ts` (upd115). Sources: captions of 174 YouTube videos and machine transcripts of 164 sermons, all from the churches' own channels and sites. Quotes, dates and links are in each record's research note. New culture values replace the limited_mission default. About 150 videos are still unread because YouTube limited the run.
+
+- **#426 Rincon Mountain Presbyterian Church, Tucson AZ** → Christian nationalism critical.
+- **#2387 Beryl Baptist Church, Vilonia AR** → abolition pro_abolition, culture single_issue.
+- **#2401 Christ Church Carpinteria, Carpinteria CA** → culture single_issue.
+- **#2427 Cornerstone Baptist Church, Wylie TX** → culture mixed.
+- **#2506 First Baptist Church of Fortuna, Fortuna CA** → Christian nationalism sympathetic, culture mixed.
+- **#2549 Grace Baptist Church, Mebane NC** → Christian nationalism critical, culture mixed.
+- **#2575 Grace Bible Church, Mountain City GA** → culture mixed.
+- **#2581 Grace Chapel Reformed Baptist Church, Argo AL** → abolition pro_abolition, theonomy non_theonomic.
+- **#2721 Main Street Baptist Church, Spindale NC** → abolition pro_abolition, culture single_issue.
+- **#2728 Mercy Baptist Church, West Chester OH** → culture single_issue.
+- **#2888 Sovereign Grace Baptist Church, Globe AZ** → culture mixed.
+- **#2935 The Response Church (San Diego Reformed Church), La Mesa CA** → abolition pro_abolition.
+- **#3095 Liberty Baptist Church, Norwalk CA** → abolition pro_abolition, culture single_issue.
+- **#3112 Grace Baptist Church, Shrewsbury MA** → eschatology dispensational, Zionism yes.
+- **#3136 Grace Bible Church, Moorpark CA** → eschatology amill.
+- **#3371 Reformation Orthodox Presbyterian Church, Mesa AZ** → theonomy theonomic, culture mixed.
+- **#4605 Main Street Baptist Church, Lexington KY** → Christian nationalism critical, Zionism yes.
+- **#4617 Redeeming Grace Church, Morehead KY** → theonomy non_theonomic.
+- **#4749 Christ Covenant Fellowship, Lynchburg VA** → abolition pro_abolition, culture single_issue.
+- **#4840 Covenant Family Church, Wentzville MO** → theonomy sympathetic, Zionism no, culture mixed.
+- **#4900 Southside Baptist Church, Winter Haven FL** → abolition pro_abolition, culture single_issue.
+- **#4929 King's Kirk Presbyterian Church, Cartersville GA** → abolition pro_abolition, culture single_issue.
+- **#4970 Beverly Heights Presbyterian Church, Pittsburgh PA** → Christian nationalism sympathetic, culture mixed.
+- **#4979 Cornerstone Reformed Church, Terrell TX** → eschatology postmill, theonomy theonomic, culture mixed.
+- **#5169 MissionWay Church, Jacksonville FL** → culture single_issue.
+- **#5181 Grace Fellowship Church, Bradenton FL** → culture single_issue.
+- **#5204 Redeemer Bible Church, San Jose CA** → culture single_issue.
+- **#5302 Poquoson Baptist Church, Poquoson VA** → culture single_issue.
+- **#5494 Beulah Baptist, Winter Garden FL** → Zionism yes, culture mixed.
+- **#5649 Bethel Baptist Church, Gladstone MO** → culture single_issue.
+- **#5656 Community Baptist Church, Bunnell FL** → culture single_issue.
+- **#5725 Brookville First Baptist Church, Brookville PA** → culture single_issue.
+- **#5762 Pocono Reformed Bible Church, Stroudsburg PA** → culture single_issue.
+- **#5757 Grace Reformed Bible Church, Newton NJ** → eschatology amill.
+- **#5979 Christchurch Miami, Miami FL** → Christian nationalism critical.
+- **#6103 Center Grace Church, Beverly MA** → Christian nationalism critical, eschatology amill, theonomy non_theonomic, culture mixed.
+- **#6352 Jordan Valley Church PCA, West Jordan UT** → Christian nationalism critical, theonomy non_theonomic, culture mixed; now researched.
+- **#2238 Presbyterian Church Of Cape Cod, West Barnstable MA** → eschatology amill.
+- **#4866 Puritan Reformed Church, Phoenix AZ** → eschatology postmill.
+- **#2027 Tabernacle Presbyterian Church, Waynesboro VA** → eschatology amill.
+- **#2266 Reformation, Olympia WA** → eschatology amill.
+- **#2324 Sandy Springs, Maryville TN** → eschatology amill.
+- **#2382 Barberville Baptist Church, Waynesville NC** → eschatology postmill.
+- **#2449 Covenant Reformed Baptist Church, Portsmouth OH** → abolition pro_abolition, theonomy sympathetic, culture single_issue.
+- **#2622 Grace Heritage Church, Auburn AL** → theonomy non_theonomic.
+- **#2767 Occoquan Bible Church, Woodbridge VA** → culture single_issue.
+- **#2846 Reformed Baptist Church of Franconia, Franconia Township PA** → culture mixed.
+- **#3089 Horicon Baptist Church, Brant Lake NY** → Christian nationalism critical.
+- **#3646 Peace Reformed Church, Napoleon OH** → theonomy non_theonomic, Christian nationalism critical.
+- **#4879 Westside Baptist Church, Bremerton WA** → Zionism no.
+- **#5054 Doxa Church, Spartanburg SC** → social justice anti_crt.
+- **#5117 Southside Baptist Church, Gallatin TN** → culture single_issue.
+- **#5279 Poplar Springs Baptist Church, Hiram GA** → culture single_issue.
+- **#5331 Freedom Bible Church, Evans GA** → eschatology amill.
+- **#5617 Dundalk’s First Baptist Church, Dundalk MD** → Zionism no.
+- **#6231 Redeemer East Harlem, New York NY** → Christian nationalism critical.
+- **#6297 Redeeming Grace PCA, Lake Wylie SC** → eschatology amill.
+- **#6385 St. Andrews Presbyterian Church Yakima, Yakima WA** → eschatology postmill.
+- **#6439 Bible Presbyterian Church of Olympia, Olympia WA** → Christian nationalism critical, Zionism no.
+- **Checked, not changed:** #2316 (rejects Wolfe's Christian nationalism and dislikes the term, but wants the state to acknowledge Christ), #4617 and #5169 (one stance each left unknown, see notes), #5462, #5078, #5037, #3019, #2748, #4972, #4762 and #5443 (guest speakers), #5405 (the videos are not the church's own).
+- **#3136 Grace Bible Church, Moorpark CA** now appears to be Logos Reformed Baptist Church; name not changed until confirmed.
