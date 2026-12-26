@@ -7242,3 +7242,19 @@ Script: `prisma/_apply-batch111.ts`. 284 rows: 190 full, 73 partial, 21 hidden.
 - **Duplicates hidden:** #2465 and #4028 (#1), #2350 (#6539), #3667 (#5755), #3754 (#6538), #3969 (#3954), #3934 (#5740), #3984 (#3193), #3745 (#2351), #3626 (#3898), #3987 (#2576), #6452 and #3603 (#3612), #6451 (#3613), #4655 (#3976), #4126 (#2344), #4130 (#3261), #4128 (#3256), #4132 (#3263).
 - **Sermons transcribed by machine and read:** **#6466 Westminster RP** → pro_abolition, theonomy sympathetic, Christian nationalism sympathetic, culture mixed. **#4800 Church of Christian Liberty, IL** → postmill, culture mixed. **#4765** no stance.
 - **Open:** #3957 The Promise, Hemet is said to be RCA (not confirmed); #3260's true address may be in Gardena.
+
+## 2026-12-25 — Research batch 62: Texas (last state of the 2,911 run)
+
+Script: `prisma/_apply-batch112.ts`. 366 rows: 255 full, 82 partial, 29 hidden in this batch (#5489 and #6325 were already hidden).
+
+- **Hidden, women with the title of minister:** #2588 Grace Church, Salado; #4733 Lexington Baptist, Corpus Christi; #5675 Bayshore Baptist, La Porte.
+- **#5277 Heritage Baptist, Josephine** → pro_abolition (it rejects "any position that allows exceptions to the legal protection of our preborn neighbors"), complementarian, traditional, anti_crt. **#3215 One:16** → single_issue (preaching outside abortion clinics).
+- **#4676 Midland Reformed** → patriarchal, culture mixed. **#4975 All Saints, Fort Worth** → anti_crt, culture mixed. **#4675 Grace Covenant, Live Oak** → culture mixed.
+- **#5581 City View, Frisco** → amill, non_theonomic. **#6343 Woodlands Reformed** → Zionism no.
+- **#5018 Katy Bible, #5236 Grace Bible Boerne, #5655 Valley Community McAllen** → dispensational, Zionism yes. **#2464 Denton Bible, #4755 Regency, #4857 Fairpark** → premill.
+- **#2427, #3103** → complementarian, traditional, anti_crt. **#3123** → traditional, anti_crt. **#3234** → complementarian, traditional. **#3139, #2973, #3132** → anti_crt.
+- **Duplicates hidden (kept row in brackets):** #2627 and #5102 (#32), #3308 and #4208 (#4978), #3353 (#2364), #2367 (#6600), #4010 (#2558), #3697 (#3687), #4025 (#2663), #3685 (#1870), #3343 (#3359), #3004 (#2906), #3709 and #4011 (#2609), #3326 (#1846), #3322 (#4020), #1842 (#6319), #6326 (#1867), #1933 (#6347), #5320 (#4708), #2521 (#5213), #3399 (#5779), #2360 (#6602), #2372 (#6603), and before this #5489 (#5085), #6325 (#1866).
+- **Addresses corrected:** #2364, #4978, #4020. **Possibly closed:** #2366 Jersey Village OPC, #1906, #1860, #1872, #1895, #1901, #1879, #1925.
+- **Sermon transcribed by machine and read: #4659 Resurrection Presbyterian, Peoria IL** → patriarchal ("patriarchy is the natural, it is God-ordained state for the righteous world", 29 September 2022).
+- **Open:** #5416 CityView lists "Kim Harless, Elder"; the site does not say whether this is a man or a woman.
+- **Unread leads:** #4975, #4979, #4981, #4761, #5010, #5085, #1853, #3213, #3029, #5462, #2410, #3025.
