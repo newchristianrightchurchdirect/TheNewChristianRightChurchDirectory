@@ -7510,3 +7510,155 @@ Scripts: `prisma/_apply-batch119.ts`, `prisma/_apply-upd.ts` (upd119, upd120). A
 - **#2288 Grace OPC, Philadelphia PA** → culture and sexuality back to unknown; **#1888 Korean Presbyterian, Houston TX**, **#1276 Charlotte Presbyterian NC**, **#2353 Redeemer OPC, Santa Maria CA**, **#3296 Knox OPC, Mount Vernon OH**, **#6438 Tampa Bible Presbyterian FL**, **#579 Manor Presbyterian, New Castle DE** → culture back to unknown. All seven had been read from the website of another church with the same or a similar name. They are partial again.
 - **#1654, #485, #629, #1343, #14, #3259** → another church's website removed, partial again. Their stances are denominational defaults and were not changed. **#1451 Covenant of Grace, Briarwood NY** → right website recorded, partial until it is read.
 - **#1901, #1879, #1902, #1989** → website or pastor of another church removed. **#3728, #4901, #3361, #5472** → address or city corrected. **#4530** → the mark "duplicate of #119" removed, because it was not shown.
+
+## 2026-12-26 — More missing websites found, batch 120
+
+Scripts: `prisma/_apply-batch120.ts`, `prisma/_apply-upd.ts` (upd120 phone/website fixes). Sites found through OpenStreetMap, e-mail domains and tested domain guesses.
+
+**Full record:**
+
+- **#4621 Royal Spring Chapel, Georgetown KY** → culture transformationalist, gender complementarian, sexuality traditional, theonomy theonomic, Christian nationalism sympathetic.
+- **#4265 Firth Bible Church, Firth NE** → gender complementarian, eschatology premill, zionism yes.
+- **#5867 Christ Covenant Church, Greensboro NC** → culture mixed, social justice anti_crt.
+- **#4736 Dominion Church, Anderson SC** → culture mixed.
+- **#2895 Sovereign Grace Baptist Church, Abingdon VA** → culture limited_mission.
+- **#2648 Great Bethel Baptist Church, Uniontown PA** → culture limited_mission.
+- **#5167 FBC Markham, Markham TX** → culture limited_mission, gender complementarian, sexuality traditional, social justice anti_crt.
+- **#5281 Oak Forest Baptist Church, Fletcher NC** → culture limited_mission, gender complementarian, sexuality traditional, social justice anti_crt.
+- **#5321 White Sulphur Baptist, Georgetown KY** → culture limited_mission, gender complementarian, sexuality traditional.
+- **#4259 Pleasant Point Community Church, Ellsworth NE** → sexuality traditional.
+- **#4269 Grace Community Fellowship, Chappell NE** → no stance changed.
+- **#5641 Calvary Bible Church, Duffield VA** → culture limited_mission, gender complementarian, sexuality traditional, social justice anti_crt.
+- **#4236 Syracuse Bible Church, Syracuse NE** → no stance changed.
+- **#4683 Redeemer Baptist Church, Front Royal VA** → culture limited_mission.
+- **#4844 Faith Chapel of Chillicothe, Chillicothe OH** → culture limited_mission.
+- **#4952 Christ Church Elk River, Elk River MN** → culture limited_mission.
+- **#4577 First Baptist Church, Hindman KY** → gender complementarian, sexuality traditional.
+- **#5016 Forest Hill Baptist Church, Parrottsville TN** → culture limited_mission.
+- **#5895 Taylor Presbyterian Church, Dothan AL** → culture limited_mission.
+- **#4983 Trinity Reformed Presbyterian Church, Magnolia TX** → culture limited_mission.
+- **#6125 All Saints Community, Minneapolis MN** → culture limited_mission.
+- **#5783 Faith Presbyterian Church, Leakesville MS** → culture limited_mission.
+- **#2613 Grace Fellowship, Ferguson Township PA** → culture limited_mission.
+- **#5850 Shem Creek Presbyterian, Mount Pleasant SC** → culture limited_mission.
+- **#2353 Redeemer, Santa Maria CA** → culture limited_mission.
+- **#3809 Winchester Reformed Presbyterian Church, RPCNA, Winchester KS** → culture limited_mission.
+- **#1451 Covenant of Grace Church, Briarwood NY** → culture limited_mission.
+- **#5860 First Presbyterian Church Frostproof, Frostproof FL** → culture limited_mission.
+
+**Still partial:** #5410, #5937, #3398, #3429, #6426.
+
+**Duplicates hidden (kept row in brackets):** #3416 (#3473), #3393 (#3466), #3300 (#60), #1341 (#6187), #1311 (#6194).
+
+- **#2318 Christ, Etowah NC** → HIDDEN: CLOSED. The OPC history registry says this congregation was dissolved on 31 December 2013.
+
+- **#1376 West Hills Presbyterian Church, Henderson NC** → HIDDEN: CLOSED. Its map listing (1354 Ruin Creek Rd, Henderson) is marked permanently closed, and the PCA directory (read 2026-12-25) does not list it.
+
+- **#1051 Gloria Korean Presbyterian Church, Glen Burnie MD** → HIDDEN: CLOSED. Its map listing (320 Oak Manor Dr, Glen Burnie) is marked permanently closed, and it has no working website.
+
+- **#1525 Intown Presbyterian Church, Portland OR** → HIDDEN: CLOSED. Its map listing (1015 SW 18th Ave, Portland) is marked permanently closed, its web address now shows gambling pages, and the PCA directory does not list it.
+
+- **#1456 Faith Church of Westchester, White Plains NY** → HIDDEN: CLOSED. Its map listing (White Plains) is marked permanently closed, and no working website was found.
+
+- **#4531 Ancient Landmark Baptist Church, Idaville IN** → HIDDEN: NOT REFORMED. Its statement of faith says: "We reject all forms of Calvinism".
+- **Corrected:** #3436 The Bridge (thebridgearp.org now shows an outdoor-gear site; removed); #1152 and #1474 (phone numbers of other churches removed).
+
+## 2026-12-26 — Recorded sites read again, batch 121
+
+Scripts: `prisma/_apply-batch121.ts`, `prisma/_apply-upd.ts` (upd121). 530 partial churches with a recorded website were tried again, 160 of them with a real browser; 86 could now be read.
+
+**Full record:**
+
+- **#5065 Grace Church, South Windsor CT** → culture limited_mission, gender complementarian, sexuality traditional, social justice anti_crt, eschatology dispensational, zionism yes.
+- **#5374 Hillside Church, San Jose CA** → culture limited_mission, gender complementarian, sexuality traditional, social justice anti_crt, eschatology premill.
+- **#4917 Covenant Reformed Church, Fairbanks AK** → culture mixed, sexuality traditional.
+- **#4947 Christ Presbyterian, Baton Rouge LA** → culture mixed, Christian nationalism sympathetic.
+- **#4937 The King's Congregation, Meridian ID** → culture mixed.
+- **#3191 First Baptist Church of Milton, Lafayette LA** → culture mixed, gender complementarian, sexuality traditional.
+- **#53 Christ Church Las Vegas, Las Vegas NV** → culture mixed, abolition unknown, eschatology unknown, theonomy unknown, Federal Vision unknown.
+- **#3201 Reformed Baptist Church of Douglas County, Roseburg OR** → culture single_issue, sexuality traditional, abolition pro_abolition, gender complementarian.
+- **#5215 Redeemer Community Church, Las Vegas NV** → culture single_issue, sexuality traditional.
+- **#5160 Redemption Hill Church, Clive IA** → culture limited_mission.
+- **#2873 Sherwood Baptist Church, Newcastle OK** → culture limited_mission, sexuality traditional.
+- **#5097 Grace Baptist Church, Parkersburg WV** → culture limited_mission, gender complementarian, sexuality traditional, social justice anti_crt.
+- **#195 Grace Bible Fellowship, Silver City NM** → culture limited_mission, gender complementarian, sexuality traditional, social justice anti_crt.
+- **#5040 The Church of New Life, Middlebury CT** → culture limited_mission, social justice anti_crt.
+- **#1001 Parish Church, Lafayette LA** → culture limited_mission.
+- **#5048 King of Grace Church, Haverhill MA** → culture limited_mission, gender complementarian, sexuality traditional.
+- **#2781 Port Cities Reformed Baptist Church, Lewiston ID** → culture limited_mission, sexuality traditional.
+- **#2376 Abounding Grace Baptist Church, Phoenix AZ** → culture limited_mission.
+- **#3114 Legacy Church, Sutton MA** → culture limited_mission, gender complementarian, sexuality traditional.
+- **#5186 Mountain View Baptist Church, Roswell NM** → culture limited_mission.
+- **#2546 Grace Baptist Church, Warsaw IN** → culture limited_mission.
+- **#5261 Riverside Baptist Church, Albuquerque NM** → culture limited_mission, gender complementarian, sexuality traditional.
+- **#4263 GracePoint, Ogallala NE** → no stance changed.
+- **#3177 Lighthouse Bible Church, Topeka KS** → culture limited_mission.
+- **#2205 Grace, Pennsville NJ** → culture limited_mission.
+- **#5539 Pearl Street Reformed Baptist Church, Paola KS** → culture limited_mission, gender complementarian, sexuality traditional, social justice anti_crt.
+- **#552 Skyview Presbyterian Church, Centennial CO** → culture limited_mission.
+- **#5687 Christ Fellowship Church, Edinburgh IN** → culture limited_mission, gender complementarian, sexuality traditional, social justice anti_crt.
+- **#6203 Ebenezer Presbyterian Church, Mine Hill Township NJ** → culture limited_mission.
+- **#5414 Reconciled Church, Owenton KY** → culture limited_mission, gender complementarian, sexuality traditional.
+- **#4912 Christ Fellowship, Louisville KY** → culture limited_mission.
+- **#5693 FIRST BAPTIST CHURCH OF JACKSON, Jackson LA** → culture limited_mission.
+- **#5970 Good News Church, Hockessin DE** → culture limited_mission.
+- **#981 Grace & Peace Church, Bowling Green KY** → culture limited_mission.
+- **#6060 Cornerstone Presbyterian Church, Ackley IA** → culture limited_mission.
+- **#5629 1st Baptist church North Pole, North Pole AK** → culture limited_mission, gender complementarian, social justice anti_crt, sexuality traditional.
+- **#4939 Valley Covenant Church, Lewiston ID** → culture limited_mission.
+- **#1760 Lennox Ebenezer Presbyterian Church, Lennox SD** → culture limited_mission.
+- **#2093 Covenant Presbyterian Church, Lander WY** → culture limited_mission.
+- **#4935 King's Covenant Church, Nampa ID** → culture limited_mission.
+- **#6124 New City Fellowship, Grand Rapids MI** → culture limited_mission.
+- **#2239 Providence, West Lebanon NH** → culture limited_mission.
+- **#6562 Brainerd Lakes Reformed Church, Brainerd MN** → culture limited_mission.
+- **#1761 Living Hope Community Church, Tea SD** → culture limited_mission.
+- **#6350 Brigham City Bible Church, Brigham City UT** → culture limited_mission.
+- **#273 First Southern Baptist Church, Rawlins WY** → culture limited_mission.
+- **#2229 First Church Of Merrimack, Merrimack NH** → culture limited_mission.
+- **#3840 Heritage Protestant Reformed, Sioux Falls SD** → culture limited_mission.
+- **#1264 Church of the Cross, Whitefish MT** → culture limited_mission.
+- **#2128 Westminster, Hamill SD** → culture limited_mission.
+- **#5356 Redemption Church, North Ogden, Pleasant View UT** → culture limited_mission, gender complementarian, sexuality traditional.
+- **#4934 Emmanuel Reformed Church, Moscow ID** → culture limited_mission.
+- **#565 Presbyterian Church of Coventry, Coventry CT** → culture limited_mission.
+- **#2231 Second Parish, Portland ME** → culture limited_mission.
+- **#171 Grace Gospel Fellowship, Hamilton MT** → culture limited_mission.
+- **#250 Roy Bible Church, Roy UT** → culture limited_mission.
+- **#1391 Christ Presbyterian Church, Nashua NH** → culture limited_mission.
+- **#3906 Sioux Center United Reformed Church, Sioux Center IA** → culture limited_mission.
+- **#3886 Belgrade United Reformed Church, Gallatin County MT** → culture limited_mission.
+- **#6063 Boise Presbyterian Church, Boise ID** → culture limited_mission.
+- **#558 Christ is Life Presbyterian Church, Fairfield CT** → culture limited_mission.
+- **#4938 Trinity Reformed Church, Moscow ID** → culture limited_mission, sexuality traditional.
+- **#5786 Redeemer Community Church, Murray KY** → culture limited_mission.
+- **#258 Reformed Bible Church, West Rutland VT** → culture limited_mission.
+- **#5408 Campton Baptist Church, Campton KY** → culture limited_mission, gender complementarian, sexuality traditional.
+- **#6550 Hope Reformed Presbyterian Orthodox Presbyterian Church, Pella IA** → culture limited_mission.
+- **#2225 Limington, Limington ME** → culture limited_mission.
+- **#4588 Harmony Missionary Baptist Church, Versailles KY** → no stance changed.
+- **#4555 Bullitt Lick Baptist Church, Shepherdsville KY** → gender complementarian, sexuality traditional, social justice anti_crt.
+- **#4286 Berean Bible Church, Broken Bow NE** → sexuality traditional.
+- **#4598 Kings Baptist Church, Taylorsville KY** → no stance changed.
+- **#4651 Tabb Street Presbyterian Church, Petersburg VA** → culture limited_mission.
+- **#4581 First Baptist Church, Silver Grove KY** → no stance changed.
+- **#4627 Slaty Point Baptist Church, Morehead KY** → no stance changed.
+- **#4607 Mt Washington Missionary Baptist Church, Mt Washington KY** → no stance changed.
+- **#4573 Fellowship Louisville, Louisville KY** → sexuality traditional.
+- **#4591 Heritage Baptist Church, Lexington KY** → sexuality traditional, social justice anti_crt.
+- **#4614 Oak Grove Baptist Church, Cadiz KY** → gender complementarian, sexuality traditional.
+- **#4997 Troutdale Community Church, Troutdale OR** → culture limited_mission, gender complementarian, sexuality traditional, social justice anti_crt.
+- **#6099 Christ Community Church, St. Francisville LA** → culture limited_mission.
+- **#2788 Providence Baptist Church, Norfolk MA** → culture limited_mission.
+- **#4836 Reformation Baptist Church, Greeley CO** → culture limited_mission.
+- **#6579 Marysville Orthodox Presbyterian Church, Marysville OH** → culture limited_mission.
+- **#6277 Valley Presbyterian Church, Selinsgrove PA** → culture limited_mission.
+- **#5837 Christ the King, Lexington SC** → culture limited_mission.
+
+**Duplicates hidden (kept row in brackets):** #3001 (#3044).
+
+- **#2904 Sovereign Grace Church, Evansville WY** → HIDDEN: CLOSED. Its site, now under the name High Plains Bible Church, says: "After 21 years, God is closing the doors for High Plains Bible Church."
+
+- **#2418 Coastside Baptist Church, Half Moon Bay CA** → HIDDEN: CLOSED. Its site says "We no longer have meeting times"; pastor Michael D. Orlicky served until February 2025, and the site now only keeps past sermons.
+- **Wrong or dead website removed:** #1509 Ethos (machine-made text), #3782 Tusca Area (unrelated site), #4242 Rock of Ages, Gordon NE (an ELCA church elsewhere), #4732 Heritage Reformed, Waterville ME (domain for sale), #2480 Faith Bible, Bow NH (an information site).
+- **#53 Christ Church Las Vegas:** abortion law, end times, theonomy and Federal Vision set back to unknown; those defaults came from another denomination.

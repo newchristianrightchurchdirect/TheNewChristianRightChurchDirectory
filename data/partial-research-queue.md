@@ -2,21 +2,17 @@
 
 Generated 2026-12-26 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 1286 rows — AK 4 (4 partial) · AL 26 (26 partial) · AR 21 (21 partial) · AZ 19 (19 partial) · CA 69 (66 partial) · CO 14 (14 partial) · CT 9 (9 partial) · DE 8 (7 partial) · FL 60 (58 partial) · GA 79 (78 partial) · HI 4 (4 partial) · IA 23 (22 partial) · ID 17 (17 partial) · IL 26 (26 partial) · IN 54 (54 partial) · KS 17 (17 partial) · KY 85 (85 partial) · LA 28 (28 partial) · MA 14 (14 partial) · MD 12 (12 partial) · ME 7 (7 partial) · MI 4 (4 partial) · MN 12 (12 partial) · MO 16 (16 partial) · MS 54 (54 partial) · MT 9 (9 partial) · NC 66 (64 partial) · ND 2 (2 partial) · NE 40 (40 partial) · NH 6 (6 partial) · NJ 39 (39 partial) · NM 5 (5 partial) · NV 10 (10 partial) · NY 41 (40 partial) · OH 29 (28 partial) · OK 15 (15 partial) · OR 7 (7 partial) · PA 40 (39 partial) · RI 2 (2 partial) · SC 45 (44 partial) · SD 15 (15 partial) · TN 31 (31 partial) · TX 77 (76 partial) · UT 11 (11 partial) · VA 55 (55 partial) · VT 4 (4 partial) · WA 18 (18 partial) · WI 18 (18 partial) · WV 13 (13 partial) · WY 6 (6 partial)
+**Totals:** 1172 rows — AK 2 (2 partial) · AL 24 (24 partial) · AR 21 (21 partial) · AZ 18 (18 partial) · CA 66 (64 partial) · CO 12 (12 partial) · CT 5 (5 partial) · DE 7 (6 partial) · FL 59 (57 partial) · GA 79 (78 partial) · HI 4 (4 partial) · IA 19 (18 partial) · ID 10 (10 partial) · IL 26 (26 partial) · IN 51 (51 partial) · KS 14 (14 partial) · KY 79 (79 partial) · LA 23 (23 partial) · MA 11 (11 partial) · MD 11 (11 partial) · ME 5 (5 partial) · MI 3 (3 partial) · MN 9 (9 partial) · MO 16 (16 partial) · MS 53 (53 partial) · MT 6 (6 partial) · NC 60 (58 partial) · ND 2 (2 partial) · NE 34 (34 partial) · NH 3 (3 partial) · NJ 37 (37 partial) · NM 2 (2 partial) · NV 8 (8 partial) · NY 39 (39 partial) · OH 27 (26 partial) · OK 14 (14 partial) · OR 4 (4 partial) · PA 37 (36 partial) · RI 2 (2 partial) · SC 42 (41 partial) · SD 11 (11 partial) · TN 30 (30 partial) · TX 74 (73 partial) · UT 8 (8 partial) · VA 51 (51 partial) · VT 3 (3 partial) · WA 18 (18 partial) · WI 18 (18 partial) · WV 12 (12 partial) · WY 3 (3 partial)
 
 
-## AK — 4 rows, 4 partial
+## AK — 2 rows, 2 partial
 
 - **#3313 Anchorage New Life Presbyterian Church**, Anchorage — PARTIAL 2026-12-23 · flags: denom_corrected, corrected
   The row's site (newlifechurchak.org) renders empty on 2026-12-23. The row's minister (Rev. Yong Dok Pak, PCA roster) is not re-confirmed. The theologicalNotes ("Three Forms of Unity ... Amillennial. Pastor Young Duk Pak.") were template text that contradict…
 - **#4716 Denali Center Assembly**, Fairbanks — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
   No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). NCFIC network listing only (Elder Luke Szklarz; 1510 19th Avenue, Fairbanks).
-- **#4917 Covenant Reformed Church**, Fairbanks — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
-  WEBSITE ADDED (the row had none): crcfairbanks.com, from the CREC presbytery directory. Confession: the creeds, the Westminster Confession and the CREC Book of Memorials. Its own words: "to behold Christ in worship, to build His church ... and to bless the …
-- **#5629 1st Baptist church North Pole**, North Pole — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed, verify_pastor
-  The church's Founders Ministries listing (its own voluntary record) affirms the Danvers Statement → GENDER SET TO complementarian. Its Founders listing also records the Dallas Statement on Social Justice and the Gospel. The site (1,657 characters) lists onl…
 
-## AL — 26 rows, 26 partial
+## AL — 24 rows, 24 partial
 
 - **#2294 Redeemer**, Birmingham — PARTIAL 2026-12-25 · flags: denom_verify, possibly_closed
   The OPC's own locator (read 2026-12-25) does not list this church. A web search for it (2026-12-25) found no website. It is not on the OPC list (read 2026-12-25); an undated directory has it meeting at 3139 Cahaba Heights Road.
@@ -38,8 +34,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site gives only about 850 characters of text.
 - **#3404 Connections Presbyterian Church**, Madison — PARTIAL 2026-12-25
   The recorded site does not answer (2026-12-25). Its denomination's own list (read 2026-12-25) does not show this church.
-- **#3416 Pressly Memorial ARP Church**, Red Level — PARTIAL 2026-12-25 · flags: website_conflict
-  The recorded site does not answer (2026-12-25). The ARP's own church finder (read 2026-12-25) does not list this church.
 - **#4661 Christ The Reconciler Presbyterian Church**, Hoover — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
   The site gives only about 1 characters of text. The Vanguard directory gives christthereconcilerchurch.com (site did not open) and 2057 Lakeview Lane, Hoover; a mission church.
 - **#4734 Church At Opelika**, Opelika — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
@@ -68,8 +62,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The PCA directory (read 2026-12-25) lists it, with no minister named. The PCA directory lists no website for it.
 - **#5893 Providence Presbyterian Church**, Montgomery — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
   The PCA directory (read 2026-12-25) lists it, with no minister named. The PCA directory lists no website for it.
-- **#5895 Taylor Presbyterian Church**, Dothan — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
-  The PCA's own directory (read 2026-12-25) does not list this church. A web search for it (2026-12-25) found no website.
 
 ## AR — 21 rows, 21 partial
 
@@ -116,7 +108,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6405 Heritage Reformed Congregation of Conway**, Conway — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The recorded address (gmpg.org) is a web-coding page, not a church site, so it was removed. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
 
-## AZ — 19 rows, 19 partial
+## AZ — 18 rows, 18 partial
 
 - **#414 Covenant Community Church**, Scottsdale — PARTIAL 2026-12-25 · flags: denom_verify
   The recorded site does not answer (2026-12-25).
@@ -124,8 +116,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The recorded site does not answer (2026-12-25).
 - **#423 Korean-American PC of Arizona Mission**, Peoria — PARTIAL 2026-12-25 · flags: denom_verify
   No website is recorded and none was found (2026-12-25).
-- **#2376 Abounding Grace Baptist Church**, Phoenix — PARTIAL 2026-12-25
-  The site gives only about 2916 characters of text.
 - **#2710 Legacy Baptist Church**, Coolidge — PARTIAL 2026-12-25 · flags: family_integrated, founders_listed
   The site gives only about 3915 characters of text. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Statement on Social Justice and the Gospel (Dallas, 2018) → SOCIAL JUSTICE anti_crt.
 - **#2888 Sovereign Grace Baptist Church**, Globe — PARTIAL 2026-12-25
@@ -157,7 +147,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#5534 Country Estates Southern Baptist Church**, Hereford — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   No website is recorded and none was found (2026-12-25). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; th…
 
-## CA — 69 rows, 66 partial
+## CA — 66 rows, 64 partial
 
 - **#485 Living Hope Church**, Pasadena — UNTOUCHED · flags: website_removed
 - **#2244 Grace**, Madera — PARTIAL 2026-12-25 · flags: website_removed, denom_verify, possibly_closed
@@ -166,13 +156,10 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The OPC directory (read 2026-12-25) lists it with Jason Vartanian. The site blocks automated reading or refuses the request. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
 - **#2347 Christ And Heaven**, Garden Grove — PARTIAL 2026-12-25
   The site gives only about 189 characters of text. The OPC's own locator (read 2026-12-25) does not list this church.
-- **#2353 Redeemer**, Santa Maria — UNTOUCHED · flags: website_removed
 - **#2356 Resurrection (vietnamese)**, Westminster — PARTIAL 2026-12-25
   The site gives only about 872 characters of text. The OPC's own locator (read 2026-12-25) does not list this church.
 - **#2399 Centinela Baptist Church**, Lawndale — PARTIAL 2026-12-25
   The site gives only about 2460 characters of text. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
-- **#2418 Coastside Baptist Church**, Half Moon Bay — PARTIAL 2026-12-25
-  The site gives only about 1017 characters of text.
 - **#2562 Grace Baptist Church Jacumba**, Jacumba Hot Springs — PARTIAL 2026-12-25
   The site blocks automated reading or refuses the request.
 - **#2631 Grace Providence Church**, Cerritos — PARTIAL 2026-12-25 · flags: website_removed
@@ -236,10 +223,8 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The recorded site does not answer (2026-12-25).
 - **#5228 Hope Christian Church**, Santa Clarita — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed, website_removed
   Its recorded web address no longer belongs to the church: it now shows a parking page (2026-12-25); it was removed.
-- **#5374 Hillside Church**, San Jose — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
-  The site gives only about 2352 characters of text. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Sta…
-- **#5410 Cornerstone Baptist Church**, Martinez — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed, name_collision, website_removed
-  Its recorded web address no longer belongs to the church: it now shows a parking page (2026-12-25); it was removed. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Statement on Social Justice and the…
+- **#5410 Cornerstone Baptist Church**, Martinez — PARTIAL 2026-12-26 · flags: added_via_crosscheck, verify_stance, founders_listed, name_collision, website_removed
+  Its recorded web address no longer belongs to the church: it now shows a parking page (2026-12-26); it was removed. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Statement on Social Justice and the…
 - **#5427 First Baptist Church of Norwalk**, Norwalk — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site blocks automated reading or refuses the request. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Nashville Statement → SEXUALITY traditional; the Statement on Social Justice and the Gospel (…
 - **#5536 Iglesia Biblica Por Su Gracia**, El Cajon — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
@@ -278,8 +263,8 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The PCA directory (read 2026-12-25) lists it with Rev. Sin Jun Choi. The PCA directory lists no website for it.
 - **#5933 La Crescenta New Light Church**, La Crescenta — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
   The PCA directory (read 2026-12-25) lists it, with no minister named. The recorded site does not answer (2026-12-25).
-- **#5937 Onjeonhan Church**, Sacramento — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
-  The PCA directory (read 2026-12-25) lists it with Rev. Sang Hwan Do. The PCA directory lists no website for it.
+- **#5937 Onjeonhan Church**, Sacramento — PARTIAL 2026-12-26 · flags: denominational_coverage, verify_stance
+  The PCA directory (read 2026-12-26) lists it with Rev. Sang Hwan Do. The PCA directory lists no website for it.
 - **#5941 Redeemer Presbyterian Church 2nd site**, Lomita — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The PCA directory (read 2026-12-25) lists it with Rev. James J. Han. The PCA directory lists no website for it.
 - **#5943 Reformed Presbyterian Church in Palm Springs**, Palm Desert — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
@@ -295,14 +280,12 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6444 Reformed Bible Presbyterian Church**, Weed — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The site gives only about 1 characters of text.
 
-## CO — 14 rows, 14 partial
+## CO — 12 rows, 12 partial
 
 - **#540 Covenant Reformed Presbyterian Church**, Pueblo West — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it with Rev. Matthew Paul Eide. The site blocks automated reading.
 - **#543 Disciple Mission Church of Denver**, Denver — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it with Rev. Young Ki Pak. The site gives only about 7 characters of text.
-- **#552 Skyview Presbyterian Church**, Centennial — PARTIAL 2026-12-25
-  The PCA directory (read 2026-12-25) lists it with Rev. Rick Vasquez. The site blocks automated reading.
 - **#556 Westside Church**, Colorado Springs — PARTIAL 2026-12-25 · flags: website_conflict, denom_verify
   The recorded web address now leads to an Indonesian gambling site, so it was taken off the row.
 - **#2122 Emmanuel**, Castle Rock — PARTIAL 2026-12-25 · flags: denom_verify
@@ -315,8 +298,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   It shares an address with #2607 (Grace Covenant).
 - **#3765 Springs Reformed Church**, Colorado Springs — PARTIAL 2026-12-25 · flags: denom_verify
   The RPCNA directory (read 2026-12-25) lists it, with no minister named. The recorded web address is not a real address, so it was taken off the row. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted h…
-- **#4836 Reformation Baptist Church**, Greeley — PARTIAL 2026-12-26 · flags: added_via_crosscheck, verify_stance, family_integrated
-  The site gives only about 2490 characters of text.
 - **#4921 Christ Covenant Church**, Steamboat Springs — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
   The CREC directory (read 2026-12-25) lists it, with no minister named. The CREC directory lists it as a mission of Providence Reformed Evangelical Church, Grand Junction.
 - **#5183 Crossroads Bible Church**, Aurora — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
@@ -326,28 +307,20 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6447 Grace Fellow Bible Presbyterian Church**, Windsor — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   No website is recorded and none was found (2026-12-25).
 
-## CT — 9 rows, 9 partial
+## CT — 5 rows, 5 partial
 
-- **#558 Christ is Life Presbyterian Church**, Fairfield — PARTIAL 2026-12-23
-  WRONG-SITE RISK: the row's website (cpcct.org) is "Christ Presbyterian Church", Park City Music Hall, Bridgeport (mailing address Fairfield), not "Christ is Life Presbyterian Church"; it names no pastor and gives no beliefs text. Pastor Luiz Henrique Rossi …
 - **#561 Christian Community Church of Danbury**, Danbury — PARTIAL 2026-12-23
   The site (ccdanbury.org) gives about 1,300 characters and no beliefs or staff page on 2026-12-23. Pastor Darcy Caires Jr. (earlier note) is not re-confirmed.
 - **#564 New England Grace Presbyterian Church**, West Hartford — PARTIAL 2026-12-23
   The site (negrace.org) shows only a Korean-language title page (about 140 characters) on 2026-12-23. Pastors DJ Kim and Kyeon Heo (earlier note) are not re-confirmed.
-- **#565 Presbyterian Church of Coventry**, Coventry — PARTIAL 2026-12-23
-  PCA congregation (Westminster Standards). A confession adopted by reference sets no stance on its own (rule applied in every batch). YouTube @CoventryPCA: "\"Of God and Nations\" - Rev. Bill Clark (11/11/18)" is a lead on Christian nationalism that cannot b…
 - **#567 Trinity Grace Church**, Suffield — PARTIAL 2026-12-23 · flags: denom_verify
   The site (trinitygracect.org) does not respond on 2026-12-23. Pastor Joseph Fisher (earlier note) is not re-confirmed.
 - **#4662 Cornerstone Presbyterian Church**, Northford — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
   No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Listed as Cornerstone Presbyterian Church, Northford (Vanguard Presbyterian Church; Rev. Mark Turcio). WRONG-CHURCH TRAP: …
-- **#5040 The Church of New Life**, Middlebury — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
-  The site posts the Second London Baptist Confession of 1689 as its confession. Its YouTube channel has a sermon titled "Will Your Election Inform the Upcoming Election" — the one lead on the markers; YouTube blocks the watch page and transcript from this ma…
-- **#5065 Grace Church**, South Windsor — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
-  Meets at Truth Baptist Church, 60 Burnham St., South Windsor, Sundays 2:30 p.m.; "We are ruled by a plurality of elders". The "What We Teach" statement has an "About the End Times" section whose text did not load (only the heading came through), so eschatol…
 - **#5627 Willington Baptist Church**, Willington — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site (willingtonbaptist.com) returns a Cloudflare 522 (origin down) on 2026-12-23, so nothing could be read. NAME SEARCH: "John Seyboth" was searched with the church name against abortion/abolition, Christian nationalism, Israel, postmillennialism, theo…
 
-## DE — 8 rows, 7 partial
+## DE — 7 rows, 6 partial
 
 - **#94 Grace Fellowship Church**, Lincoln — PARTIAL 2026-12-23
   The site (gfcde.com) does not respond on 2026-12-23. No pastor is named in the row.
@@ -360,12 +333,10 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   13 Pennington St., Middletown (organized Feb. 2, 1938). SERMONAUDIO (broadcaster "gopcm", 405 sermons): searched for abortion, abolish, nation, Israel, millennium, theonomy, patriarchy, magistrate, politic, homosexual, transgender and culture — 0 on abortio…
 - **#5519 Kent Bible Church**, Viola — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
   "We are a Reformed Baptist church that gathers together to worship the Lord every Sunday at 10:30 AM in Viola Delaware"; "expository, verse-by-verse preaching". The Founders listing says "Senior Pastor: Open"; the site names Luke Billings as Pastor-Teacher …
-- **#5970 Good News Church**, Hockessin — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
-  About page: "Where the patterns of Christ's Kingdom resonate as a joyous alternative to the noise of our cultural moment"; "We want to be people who can tell God's story with as much clarity and passion as others might bring to sports, finance, or politics"…
 - **#5972 Great Exchange Church**, Newark — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   The site (greatexchangechurch.org) is behind a Cloudflare check. PCA MNA: the Browns are "starting a church on Newark's southwest side, near the University of Delaware campus"; Faith Presbyterian, Wilmington lists it as a missions partner. No sermon archive…
 
-## FL — 60 rows, 58 partial
+## FL — 59 rows, 57 partial
 
 - **#583 Areumdown Presbyterian Church**, Miami — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it, with no minister named. The recorded site does not answer (2026-12-25).
@@ -448,8 +419,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The ARP's own church finder (read 2026-12-25) does not list this church. Its SermonAudio page has sermons to December 2026 by Dr. Robert Adams, Jr. and Rev. Chad Sadorf. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). …
 - **#5859 First Presbyterian Church Sebring**, Sebring — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The ARP directory (read 2026-12-25) lists it with Rev. Karl Davis. The ARP directory lists no website for it.
-- **#5860 First Presbyterian Church Frostproof**, Frostproof — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
-  The ARP directory (read 2026-12-25) lists it with Rev. Garison Taylor. The ARP directory lists no website for it.
 - **#5862 First Presbyterian Church Avon Park**, Avon Park — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
   The ARP directory (read 2026-12-25) lists it, with no minister named. The ARP directory lists no website for it.
 - **#5976 Christ Central Presbyterian Church**, Tampa — PARTIAL 2026-12-26 · flags: denominational_coverage, verify_stance
@@ -657,7 +626,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6058 Hawaii Central Presbyterian Church**, Honolulu — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   The site (hawaiicpc.org) is in Korean and only its privacy page rendered on 2026-12-23. Rev. Kenneth Kang (PCA roster) is not re-confirmed from the site. #3318 (a duplicate of this church under a URC label) is hidden in this batch.
 
-## IA — 23 rows, 22 partial
+## IA — 19 rows, 18 partial
 
 - **#892 Faith Presbyterian Church**, Ackley — PARTIAL 2026-12-24 · flags: denom_verify, possible_duplicate
   No working website, social account or staff listing was found (searched 2026-12-24). The PCA's own history lists one Ackley congregation: "Cornerstone Presbyterian Church (org. 1982 as Faith PC)", with East Friesland before it. This row is therefore probabl…
@@ -679,8 +648,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   No working website, social account or staff listing was found (searched 2026-12-24). Its stored street address ("620 E 1st St") belongs to #3662 in Corsica SD, a data mix-up.
 - **#3871 Netherlands Reformed Congregation**, Sioux Center — PARTIAL 2026-12-24 · flags: website_removed
   No working website, social account or staff listing was found (searched 2026-12-24).
-- **#3906 Sioux Center United Reformed Church**, Sioux Center — PARTIAL 2026-12-24 · flags: denom_corrected, corrected, verify_pastor
-  The pages read give about 2,000 characters and name no minister.
 - **#3910 Providence Reformed Church**, Des Moines — UNTOUCHED · flags: corrected
 - **#3982 Grace Reformed Baptist Church**, Elkader — PARTIAL 2026-12-24
   The stored "website" was a general site for the 1689 Confession, not this church; it is removed. No site found.
@@ -694,23 +661,15 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   No working website, social account or staff listing was found (searched 2026-12-24).
 - **#5118 Camanche First Baptist Church**, Camanche — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, founders_listed
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only).
-- **#5160 Redemption Hill Church**, Clive — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, founders_listed
-  The site blocks automated reading.
 - **#5413 Dallas Christian Church**, Dallas — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, founders_listed
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Nashville Statement → SEXUALITY traditional.
 - **#5768 United Reformed Church of Wellsburg**, Wellsburg — PARTIAL 2026-12-24 · flags: denominational_coverage, verify_stance, pastor_vacant
   No working website, social account or staff listing was found (searched 2026-12-24). The URCNA roster gives no minister.
-- **#6060 Cornerstone Presbyterian Church**, Ackley — PARTIAL 2026-12-24 · flags: denominational_coverage, verify_stance, pastor_vacant, possible_duplicate
-  The site (weebly) blocks automated reading. PCA succession list: "Cornerstone Presbyterian Church (org. 1982 as Faith PC)", pulpit vacant in 2019. Rows #892 and #900 (Ackley) may be this church.
-- **#6550 Hope Reformed Presbyterian Orthodox Presbyterian Church**, Pella — PARTIAL 2026-12-24 · flags: denominational_coverage, verify_stance
-  Meets at Pella Christian Grade School, 216 Liberty St. The site gives about 2,000 characters.
 
-## ID — 17 rows, 17 partial
+## ID — 10 rows, 10 partial
 
 - **#2255 Arco**, Arco — PARTIAL 2026-12-23 · flags: denom_verify, verify_open
   Arco OPC: no website; directories list it as closed (159 North Idaho Street / 320 N Water St). A December 2026 East Idaho News article about a new Arco congregation does not name a denomination.
-- **#2781 Port Cities Reformed Baptist Church**, Lewiston — PARTIAL 2026-12-24 · flags: verify_pastor
-  The site gives about 2,000 characters and names no elder.
 - **#3279 The Potter's Clay Church**, Hazelton — PARTIAL 2026-12-23
   No website found for The Potter's Clay Church, Hazelton. POSSIBLE DUPLICATE of #4149 (not proven).
 - **#3549 First Presbyterian Church**, PO Box 1066 — PARTIAL 2026-12-23 · flags: city_is_county, corrected
@@ -721,22 +680,10 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   Household of Faith Reformed Church, 3331 Roosevelt Road, Moyie Springs (NCFIC network listing): no website or other listing found (searches 2026-12-23). Pastor Bobby Read Jr (NCFIC) is not re-confirmed.
 - **#4933 Christ Church Troy**, Troy — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
   CREC (Communion of Reformed Evangelical Churches) roster, read 2026-12-23. "Christ Church Troy" — "A Mission Church of Christ Church, Moscow"; no website and no pastor listed.
-- **#4934 Emmanuel Reformed Church**, Moscow — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
-  CREC (Communion of Reformed Evangelical Churches) roster, read 2026-12-23. Emmanuel Reformed Church, Moscow; Pastor Jeff Harlow; site emmanuelkirk.com (about 10,000 characters read: names Patch Blakey, Ryan Handerman, Justin Swift, Jeff Harlow, Mike Abels; …
-- **#4935 King's Covenant Church**, Nampa — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
-  CREC (Communion of Reformed Evangelical Churches) roster, read 2026-12-23. King's Covenant Church, Nampa — "Mission Church of The King's Congregation"; Pastor Nathan Dowd (roster); site kingscovenant.com lists elders pro tem Alan Burrow, Jonathan Jones, Cas…
 - **#4936 Palouse Fellowship**, Moscow — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
   CREC (Communion of Reformed Evangelical Churches) roster, read 2026-12-23. Palouse Fellowship, Moscow; Elder Jonathan McIntosh (roster); its site (palousefellowship.org) gives about 600 characters.
-- **#4937 The King's Congregation**, Meridian — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
-  CREC (Communion of Reformed Evangelical Churches) roster, read 2026-12-23. The King's Congregation, Meridian (thekingscongregation.com). Its own text: "where Christ's crown rights are openly confessed and joyfully practiced in every area of life"; "We equip…
-- **#4938 Trinity Reformed Church**, Moscow — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
-  CREC (Communion of Reformed Evangelical Churches) roster, read 2026-12-23. Trinity Reformed Church, Moscow (trinitykirk.com, about 7,500 characters read; no statement on civil law, theonomy or Federal Vision). Pastors per roster: Joshua Appel, CJ Bowen, Rya…
-- **#4939 Valley Covenant Church**, Lewiston — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
-  CREC (Communion of Reformed Evangelical Churches) roster, read 2026-12-23. Valley Covenant Church, 1228 9th Ave, Lewiston (valleycovenantchurch.org). Sermons not read.
 - **#5591 Valley Bible Church, Kooskia**, Kooskia — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site (valleybiblechurchkooskia.org) gives under 300 characters on 2026-12-23. Its Founders Ministries directory listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER SET TO complementarian; the Nash…
-- **#6063 Boise Presbyterian Church**, Boise — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
-  The site (boisepres.org) gives about 470 characters on 2026-12-23. Rev. Brian Frey (PCA roster import) is not re-confirmed.
 - **#6440 Providence Bible Presbyterian Church**, Bonners Ferry — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   Providence Bible Presbyterian Church, 6530 Washington Street, Bonners Ferry (BPC, Great Western Presbytery; planted 2010). Pastor: Rev. Leonard W. (Len) Pine, D.Min. (church's SermonAudio about page). Only a SermonAudio site (providencebpcidaho); sermons no…
 - **#6465 Treasure Valley RP Church**, Meridian — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
@@ -797,7 +744,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6555 Radiant Orthodox Presbyterian Church**, Peoria — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The OPC directory (read 2026-12-25) lists it with Kevin Godsey. The OPC directory lists no website for it.
 
-## IN — 54 rows, 54 partial
+## IN — 51 rows, 51 partial
 
 - **#120 Christ Reformed Baptist Church**, New Castle — PARTIAL 2026-12-25 · flags: family_integrated
   The site blocks automated reading. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
@@ -811,8 +758,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The recorded site does not answer (2026-12-25), and the PCA directory does not list this church.
 - **#2535 Gospel Avenue Bible Church**, Richmond — PARTIAL 2026-12-25
   The recorded site does not answer (2026-12-25).
-- **#2546 Grace Baptist Church**, Warsaw — PARTIAL 2026-12-25
-  The site blocks automated reading.
 - **#2649 Green River Area Deaf Fellowship**, Evansville — PARTIAL 2026-12-25
   The only web address is a Facebook page, which cannot be read here.
 - **#2893 Sovereign Grace Baptist Church**, Brownsburg — PARTIAL 2026-12-25 · flags: corrected
@@ -881,8 +826,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
 - **#4530 Bethel Church**, Bluffton — PARTIAL 2026-12-25
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what i…
-- **#4531 Ancient Landmark Baptist Church**, Idaville — PARTIAL 2026-12-25
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
 - **#4532 Bethlehem Lutheran**, Ossian — PARTIAL 2026-12-25 · flags: verify_pastor
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
 - **#4533 Zion Lutheran Church**, Fort Wayne — PARTIAL 2026-12-25
@@ -903,12 +846,10 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site has been switched off by its host ("Customer Cancelled Site Disabled"), so the address was taken off the row. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER compl…
 - **#5628 The Remnant Reformed Baptist Church**, Scottsburg — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site blocks automated reading.
-- **#5687 Christ Fellowship Church**, Edinburgh — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed, name_collision
-  The site blocks automated reading. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Statement on Social…
 - **#6083 Fountain Square Presbyterian Church**, Indianapolis — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The PCA directory (read 2026-12-25) lists it with Rev. Pat Hickman. The site fails with a certificate error (2026-12-25).
 
-## KS — 17 rows, 17 partial
+## KS — 14 rows, 14 partial
 
 - **#4 Covenant Baptist Church**, Topeka — PARTIAL 2026-12-25 · flags: corrected
   No website is recorded and none was found (2026-12-25).
@@ -918,16 +859,12 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The recorded site does not answer (2026-12-25).
 - **#3043 Wellsville Baptist Church**, Franklin — PARTIAL 2026-12-25 · flags: founders_listed
   The site blocks automated reading. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Statement on Social…
-- **#3177 Lighthouse Bible Church**, Topeka — PARTIAL 2026-12-25 · flags: corrected
-  The site gives only about 736 characters of text.
 - **#3188 Shepherd's Field Family Church**, Moundridge — PARTIAL 2026-12-25 · flags: corrected, family_integrated
   The site blocks automated reading.
 - **#3800 Quinter Reformed Presbyterian**, Quinter — PARTIAL 2026-12-25 · flags: in_transition, denom_verify, pastor_vacant
   The site blocks automated reading. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
 - **#3803 Minneola Reformed Presbyterian Church**, Minneola — PARTIAL 2026-12-25 · flags: denom_verify
   No website is recorded and none was found (2026-12-25).
-- **#3809 Winchester Reformed Presbyterian Church, RPCNA**, Winchester — PARTIAL 2026-12-25 · flags: denom_verify
-  No website is recorded and none was found (2026-12-25). CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
 - **#3811 Topeka Reformed Presbyterian**, Shawnee County — PARTIAL 2026-12-25 · flags: city_is_county, denom_verify
   The site blocks automated reading.
 - **#4886 New Hope Bible Church**, Wichita — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
@@ -936,8 +873,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   No website is recorded and none was found (2026-12-25). CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
 - **#5371 First Baptist Church of Cherokee**, Cherokee — PARTIAL 2026-12-26 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site gives only about 2421 characters of text. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Baptist Faith and Message 2000 as its recorded confession (Art. VI, Art. XVIII) → complementarian an…
-- **#5539 Pearl Street Reformed Baptist Church**, Paola — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
-  The site blocks automated reading. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Statement on Social…
 - **#5580 Word of Christ Fellowship**, Abilene — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   The recorded site does not answer (2026-12-25). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Statem…
 - **#5589 Emmanuel Southern Baptist Church**, Coffeyville — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
@@ -945,12 +880,10 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6430 Harvest Community Church**, Wichita — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   No website is recorded and none was found (2026-12-25).
 
-## KY — 85 rows, 85 partial
+## KY — 79 rows, 79 partial
 
 - **#127 Community Well Church**, Thelma — PARTIAL 2026-12-24
   Its only web page is on Facebook, which cannot be read from here.
-- **#981 Grace & Peace Church**, Bowling Green — PARTIAL 2026-12-24 · flags: verify_pastor
-  The site gives about 2,000 characters and names no pastor.
 - **#982 Grace and Peace Presbyterian Church**, Florence — PARTIAL 2026-12-24 · flags: denom_verify
   The site returned a host error (522).
 - **#984 Grace Fellowship Middlesboro**, Middlesboro — PARTIAL 2026-12-24
@@ -977,7 +910,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
 - **#4554 Buffalo Missionary Baptist Church**, Corbin — PARTIAL 2026-12-25
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4555 Bullitt Lick Baptist Church**, Shepherdsville — PARTIAL 2026-12-25 · flags: founders_listed
+- **#4555 Bullitt Lick Baptist Church**, Shepherdsville — PARTIAL 2026-12-25 · flags: founders_listed, verify_pastor
   The signer, Jim Orrick, is not named on the pages that could be read. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY t…
 - **#4557 Calvary Baptist Church**, Grand Rivers — PARTIAL 2026-12-25
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
@@ -1013,13 +946,13 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
 - **#4587 Hardmoney Baptist Church**, Boaz — PARTIAL 2026-12-25
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4588 Harmony Missionary Baptist Church**, Versailles — PARTIAL 2026-12-25
+- **#4588 Harmony Missionary Baptist Church**, Versailles — PARTIAL 2026-12-25 · flags: verify_pastor
   The pastor page shows no name, so the signer, Hunter Wood, is still not confirmed. It holds the New Hampshire Confession. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is quoted here bears…
 - **#4589 Harvest Church**, Eminence — PARTIAL 2026-12-25
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
 - **#4590 Hellier Missionary Baptist Church**, Elkhorn City — PARTIAL 2026-12-25
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4591 Heritage Baptist Church**, Lexington — PARTIAL 2026-12-25 · flags: founders_listed
+- **#4591 Heritage Baptist Church**, Lexington — PARTIAL 2026-12-25 · flags: founders_listed, verify_pastor
   The site does not name a pastor, so the signer, Daniel Akers, is still not confirmed. It holds the New Hampshire Confession. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Nashville Statement → SEXU…
 - **#4592 Heritage Church**, Shelbyville — PARTIAL 2026-12-25
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
@@ -1049,7 +982,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
 - **#4612 New Salem Baptist Church**, Hustonville — PARTIAL 2026-12-25 · flags: verify_pastor
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4614 Oak Grove Baptist Church**, Cadiz — PARTIAL 2026-12-25
+- **#4614 Oak Grove Baptist Church**, Cadiz — PARTIAL 2026-12-25 · flags: verify_pastor
   The site has a "Pastor search committee survey" and does not name the signer, Nicholas Clark.
 - **#4615 Ottawa Baptist Church**, Brodhead — PARTIAL 2026-12-25
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
@@ -1103,22 +1036,12 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
 - **#4689 Bethany Baptist Church**, Bowling Green — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, family_integrated, founders_listed
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement →…
-- **#4912 Christ Fellowship**, Louisville — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, family_integrated, name_collision, verify_pastor
-  The site gives about 4,000 characters and names no elder.
-- **#5321 White Sulphur Baptist**, Georgetown — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, founders_listed
-  Its only web page is on Facebook, which cannot be read from here.
-- **#5408 Campton Baptist Church**, Campton — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, founders_listed, verify_pastor
-  The site gives about 2,000 characters and names no pastor. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional;…
-- **#5414 Reconciled Church**, Owenton — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, founders_listed
-  The site blocks automated reading. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Baptist Faith and Message 2000 as its recorded confession (Art. VI, Art. XVIII) → complementarian and traditional.
 - **#5450 First Baptist Church of Jackson**, Jackson — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, founders_listed
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Baptist Faith and Message 2000 as its recorded confession (Art. VI, A…
 - **#5642 New Life Baptist Church**, Hancock County — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, founders_listed
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Statement on Social Justice and the Gospel (Dallas, 2018) → SOCIAL JU…
-- **#5786 Redeemer Community Church**, Murray — PARTIAL 2026-12-24 · flags: denominational_coverage, verify_stance, pastor_vacant
-  Redeemer Community Church (ARP), 1714 Plainview Dr, Murray; the site gives about 1,000 characters and names no pastor.
 
-## LA — 28 rows, 28 partial
+## LA — 23 rows, 23 partial
 
 - **#133 Conexión Calvario**, New Orleans — PARTIAL 2026-12-25
   Only a Facebook page is recorded.
@@ -1128,8 +1051,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site gives only about 115 characters of text.
 - **#1000 New Orleans Onnuri Presbyterian Church**, Metairie — PARTIAL 2026-12-25 · flags: denom_verify
   No website is recorded and none was found (2026-12-25).
-- **#1001 Parish Church**, Lafayette — PARTIAL 2026-12-25
-  The PCA directory (read 2026-12-25) lists it with Rev. Jordan Christopher Huff. The site blocks automated reading.
 - **#1005 St. Peter's Presbyterian Church**, New Orleans — PARTIAL 2026-12-25 · flags: denom_verify
   No website is recorded and none was found (2026-12-25).
 - **#1007 Three Rivers Presbyterian Church**, Covington — PARTIAL 2026-12-25 · flags: denom_verify
@@ -1146,14 +1067,10 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The recorded site does not answer (2026-12-25).
 - **#3181 Ruston Reformed Baptist Mission**, Ruston — PARTIAL 2026-12-25
   No website is recorded and none was found (2026-12-25).
-- **#3191 First Baptist Church of Milton**, Lafayette — PARTIAL 2026-12-25 · flags: founders_listed
-  The site blocks automated reading. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Baptist Faith and Message 2000 as its recorded confession (Art. VI, Art. XVIII) → complementarian and traditional.
 - **#4665 The Vanguard Chapel**, Alexandria — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
   No website is recorded and none was found (2026-12-25).
 - **#4892 Church Point Assembly**, Raceland — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
   No website is recorded and none was found (2026-12-25).
-- **#4947 Christ Presbyterian**, Baton Rouge — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
-  The CREC directory (read 2026-12-25) lists it with Galen Sorey. No website is recorded and none was found (2026-12-25).
 - **#5013 Alexandria Baptist Church**, Alexandria — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site gives only about 1583 characters of text. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian. CHANNELS SEARCHED for the marker words (2026-12-25): You…
 - **#5053 Antioch Baptist Church**, Minden — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
@@ -1170,14 +1087,10 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site blocks automated reading.
 - **#5562 Fairfield Baptist Church**, Dry Prong — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   The recorded site does not answer (2026-12-25). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Baptist Faith and Message 2000 as its recorded confession (Art. VI, Art. XVIII) → complementarian and t…
-- **#5693 FIRST BAPTIST CHURCH OF JACKSON**, Jackson — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
-  The site blocks automated reading.
 - **#5698 The Field church**, Mandeville — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site blocks automated reading. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Statement on Social Justice and the Gospel (Dallas, 2018) → SOCIAL JUSTICE anti_crt.
-- **#6099 Christ Community Church**, St. Francisville — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
-  The PCA directory (read 2026-12-25) lists it with Rev. John S Stone IV. The site gives only about 1937 characters of text.
 
-## MA — 14 rows, 14 partial
+## MA — 11 rows, 11 partial
 
 - **#1015 Christ the King Presbyterian Church in Boston**, East Boston — PARTIAL 2026-12-24 · flags: denom_verify
   No working website, social account or staff listing was found (searched 2026-12-24).
@@ -1191,27 +1104,19 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   Only a Facebook page is recorded; a podcast feed titled "Iglesia Biblica Bautista El Faro" is similar in name but not proven to be this church.
 - **#2778 Pilgrim Reformed Bible Church**, Plymouth — PARTIAL 2026-12-25
   No website; its SermonAudio page (pilgrimrbc) gives 363 Court St, Plymouth, and the 1689 Confession. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
-- **#2788 Providence Baptist Church**, Norfolk — PARTIAL 2026-12-25
-  No website; its SermonAudio page (pbcma) shows Mark Lukens preaching; office 80 Boardman St, meeting at Norfolk Grange. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
-- **#3114 Legacy Church**, Sutton — PARTIAL 2026-12-25 · flags: founders_listed
-  The site blocks automated reading. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Baptist Faith and M…
 - **#3351 Faith Orthodox Presbyterian Church**, Fall River — PARTIAL 2026-12-25 · flags: denom_verify
   The recorded page is only an opc.org listing, and the church is not in the current OPC locator.
 - **#3983 Heritage Baptist Church-Worcester**, Worcester — PARTIAL 2026-12-25
   No working site. Business listings give 480 W Boylston St; Mike Renihan appears as speaker on SermonAudio (unconfirmed).
 - **#4666 Vanguard Presbyterian Church**, Norwood — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
   No website is recorded and none was found (2026-12-25).
-- **#5048 King of Grace Church**, Haverhill — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
-  The site blocks automated reading. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Baptist Faith and Message 2000 as its recorded confession (Art. VI, …
 - **#6106 Greater Springfield Korean Church**, Agawam — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The PCA directory (read 2026-12-25) lists it with Rev. Taehun Kim. The site gives only about 894 characters of text.
 - **#6108 Penuel Presbyterian Church**, Chelmsford — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The PCA directory (read 2026-12-25) lists it with Rev. Rodrigo de Azevedo. No website is recorded and none was found (2026-12-25).
 
-## MD — 12 rows, 12 partial
+## MD — 11 rows, 11 partial
 
-- **#1051 Gloria Korean Presbyterian Church**, Glen Burnie — PARTIAL 2026-12-25
-  The PCA directory (read 2026-12-25) lists it with Rev. Sang Rok Lee. The PCA directory lists no website for it.
 - **#1058 Great Love Mission Church**, Rockville — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it with Rev. Eunsub Lee. Its site is short and mostly in Korean; it was not read for doctrine.
 - **#1059 Han-Sarang Evangelical Presbyterian Church**, Millersville — PARTIAL 2026-12-25
@@ -1235,7 +1140,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6118 Port Towns Church**, Bladensburg — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The PCA directory (read 2026-12-25) lists it, with no minister named. The site gives only about 103 characters of text.
 
-## ME — 7 rows, 7 partial
+## ME — 5 rows, 5 partial
 
 - **#148 Grace and Glory Church**, Portland — PARTIAL 2026-12-23
   The site (graceandgloryportland.church) returns no usable text on 2026-12-23. Sermons by a Sam Caldwell on sermonindex.net speak of "the souls of Portland, Maine" and a church that had "just merged two church bodies"; they do not name the church, so the pas…
@@ -1243,16 +1148,12 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The row's website is a Facebook page (statestreetbaptistchurch), which cannot be read from here. Pastor Buck Booker is named in local news ("Project Blue Light" outreach with the police and fire departments, about 2016). No statement of faith or sermon arch…
 - **#2220 Penobscot Bay**, Bucksport — PARTIAL 2026-12-23 · flags: denom_verify
   No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Bangor Daily News (Nov. 2024): Penobscot Bay Presbyterian Church (OPC) had grown to about 45 members, meeting at the Veron…
-- **#2225 Limington**, Limington — PARTIAL 2026-12-23
-  Limington OPC (first pastor called 1793), Limington; Westminster Standards. Its missions page says "we support Pastor Rick Daniels as he teaches at African Reformed Theological Seminary in Uganda"; who preaches locally is not stated, and no sermon archive w…
-- **#2231 Second Parish**, Portland — PARTIAL 2026-12-23
-  Second Parish Presbyterian Church (OPC), Portland. Its site has long teaching pages (pastoral epistles, faith and work, missional discipleship), but its "Our Leaders" page did not render names on 2026-12-23. YouTube (5 videos) includes "COVID, Church and th…
 - **#2236 Skowhegan**, Skowhegan — PARTIAL 2026-12-23 · flags: denom_verify
   No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). OPC minister records list Harold Leonard Dorman as pastor of Skowhegan OPC (formerly Cornville) from 1958 to 2014; no curr…
 - **#4732 Heritage Reformed Christian Fellowship**, Waterville — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
   The site (hrcfmaine.com) now points to a domain-reseller page (Cloudflare block for expireddomains.com) on 2026-12-23. NCFIC listing only (Elder Chad Nickless, Waterville). It may be the same congregation as #4951 (Heritage Reformed Christian Fellowship, Al…
 
-## MI — 4 rows, 4 partial
+## MI — 3 rows, 3 partial
 
 - **#4687 Countryside Bible Church**, Jonesville — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
   The row's site (cbcjonesville.org) renders empty on 2026-12-23. WRONG-CHURCH TRAP: countrysidebible.org is Countryside Bible Church, Southlake, Texas (The Master's Seminary links), not this church. Podcast listings for "Countryside Bible Church (Jonesville,…
@@ -1260,10 +1161,8 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site (livingwater-bc.com) returns almost no text (16 characters) on 2026-12-23. NCFIC listing only (Pastor John Davidson; Elders Brad Olson, Jason Van Andel).
 - **#4828 Rain Bible Church**, Highland — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
   The site (rainbiblechurch.com) renders empty on 2026-12-23. NCFIC listing only (Pastor Mark Pyenta).
-- **#6124 New City Fellowship**, Grand Rapids — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
-  PCA, Grand Rapids (Westminster Confession). YouTube: abortion 1 — "JESUS + JUSTICE CONFERENCE | THE BIBLICAL CALL TO ACTION | PROMO"; abolish, millennium, theonomy, patriarchy, election 0; "Israel" 20 and "nation" 16 are Genesis/Exodus expositions (Mika Edm…
 
-## MN — 12 rows, 12 partial
+## MN — 9 rows, 9 partial
 
 - **#1107 Christ Church**, Mankato — PARTIAL 2026-12-24 · flags: denom_verify
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only).
@@ -1275,8 +1174,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site gives about 1,000 characters. URCNA news confirms the minister.
 - **#4809 Heritage Baptist Church**, Blaine — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, family_integrated
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only).
-- **#4952 Christ Church Elk River**, Elk River — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance
-  No working website, social account or staff listing was found (searched 2026-12-24).
 - **#4954 Emmanuel Reformed Church**, North Branch — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance
   No working website, social account or staff listing was found (searched 2026-12-24).
 - **#5360 Common Ground Church**, Lake Elmo — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, founders_listed
@@ -1285,10 +1182,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site gives about 1,000 characters and names no pastor.
 - **#5785 Faithful City Presbyterian Church**, St. Cloud — PARTIAL 2026-12-24 · flags: denominational_coverage, verify_stance, pastor_vacant
   The site's domain is for sale; it is removed.
-- **#6125 All Saints Community**, Minneapolis — PARTIAL 2026-12-24 · flags: denominational_coverage, verify_stance
-  No working website, social account or staff listing was found (searched 2026-12-24).
-- **#6562 Brainerd Lakes Reformed Church**, Brainerd — PARTIAL 2026-12-24 · flags: denominational_coverage, verify_stance, verify_exists
-  An exploratory OPC study, not an organised church; its site says it is on hiatus (contact Ben Dahlvang).
 
 ## MO — 16 rows, 16 partial
 
@@ -1325,7 +1218,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6565 Covenant Reformed Church**, West Plains — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The OPC directory (read 2026-12-25) lists it with Paul Mourreale. The site blocks automated reading or refuses the request. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
 
-## MS — 54 rows, 54 partial
+## MS — 53 rows, 53 partial
 
 - **#1147 Bethany Presbyterian Church**, Woodville — PARTIAL 2026-12-25 · flags: website_removed, denom_verify
   The PCA's own directory (read 2026-12-25) does not list this church. A web search for it (2026-12-25) found no website. Other directories and the National Register put it at Centreville, 2609 Ewell Road, in Amite County, so the Woodville address on this row…
@@ -1431,23 +1324,15 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The recorded site does not answer (2026-12-25). Neither of its two sites could be read: one did not answer and the other blocks automated reading.
 - **#5190 Grace Baptist Church**, Guntown — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed, name_collision
   A web search for it (2026-12-25) found no website. The International Reformed Baptist Church directory lists it at 1169 Highway 45, Guntown, with Neil Murphy as pastor (undated).
-- **#5783 Faith Presbyterian Church**, Leakesville — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
-  The ARP's own church finder (read 2026-12-25) does not list this church. A web search for it (2026-12-25) found no website. Directories give 1300 Mississippi Street, Leakesville.
 - **#6150 Hope Presbyterian Church**, Ocean Springs — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The PCA directory (read 2026-12-25) lists it with Rev. Mark E. Horn. The recorded site does not answer (2026-12-25).
 
-## MT — 9 rows, 9 partial
+## MT — 6 rows, 6 partial
 
 - **#170 Fellowship Baptist Church**, Sidney — PARTIAL 2026-12-23
   The row's website is a Facebook page (fellowshipbaptistsidney), which cannot be read from here; no other site, staff listing or statement of faith was found.
-- **#171 Grace Gospel Fellowship**, Hamilton — PARTIAL 2026-12-23 · flags: family_integrated
-  The site (gracegospelmontana.com) refuses automated reading (Cloudflare check, HTTP 403) on 2026-12-23. The row's zionist=yes and dispensational values were set before and are not confirmed from the church's own text; they stay until the row is finished.
-- **#1264 Church of the Cross**, Whitefish — PARTIAL 2026-12-23
-  The site (cotcw.org) refuses automated reading (Cloudflare check, HTTP 403) on 2026-12-23. Lead Pastor Aaron Scott (earlier note) is not re-confirmed.
 - **#3874 Netherlands Reformed Congregation**, Choteau — PARTIAL 2026-12-23 · flags: website_removed, verify_open
   No website (flag website_removed). The Netherlands Reformed Congregations' membership table lists "Choteau, Montana | Far West | 24 | 24 | 24 | vacant" (2014-2016) — the congregation exists in the denomination's records, without a minister; no current listi…
-- **#3886 Belgrade United Reformed Church**, Gallatin County — PARTIAL 2026-12-23 · flags: city_is_county
-  Belgrade United Reformed Church (URCNA; Three Forms of Unity). A confession adopted by reference sets no stance on its own (rule applied in every batch). YouTube titles "Is Christ Restoring Israel? The Real Answer in Acts 1" and "Eschatology: Church and Isr…
 - **#4724 Logos Church**, Dillon — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated, founders_listed
   The site (logosdillon.com) returns 403 Forbidden to the renderer on 2026-12-23. NCFIC listing: Elders Jacob Calhoun, Mike Dunn, Phil Saville; Founders listing records the Chicago Statement only. NAME SEARCH: "Jacob Calhoun" was searched with the church name…
 - **#5395 Wicks Lane Baptist Church**, Billings — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
@@ -1457,7 +1342,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6443 First Bible Presbyterian Church of Kalispell**, Kalispell — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). A directory gives First Bible Presbyterian Church of Kalispell at 344 5th Ave W. The row's minister (James Huff, BPC roste…
 
-## NC — 66 rows, 64 partial
+## NC — 60 rows, 58 partial
 
 - **#13 Providence Church**, Wilmington — PARTIAL 2026-12-25 · flags: website_removed, denom_verify, possibly_closed
   The PCA's own directory (read 2026-12-25) does not list this church. It is not in the PCA directory now.
@@ -1470,11 +1355,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The PCA's own directory (read 2026-12-25) does not list this church. It is not in the PCA directory now.
 - **#1310 Frank Presbyterian Church**, Newland — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it, with no minister named. The PCA directory lists no website for it.
-- **#1311 Freedom Presbyterian Church**, Charlotte — PARTIAL 2026-12-25 · flags: denom_verify, possibly_closed
-  The PCA's own directory (read 2026-12-25) does not list this church. It is not in the PCA directory now.
 - **#1322 Grace Fellowship Presbyterian**, Asheboro — PARTIAL 2026-12-25 · flags: denom_verify, possibly_closed
-  The PCA's own directory (read 2026-12-25) does not list this church. It is not in the PCA directory now.
-- **#1341 Moore County PCA Mission Church**, Southern Pines — PARTIAL 2026-12-25 · flags: denom_verify, possibly_closed
   The PCA's own directory (read 2026-12-25) does not list this church. It is not in the PCA directory now.
 - **#1342 Mount Carmel Presbyterian Church**, Ellerbe — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it with Rev. James B. Watson. The PCA directory lists no website for it.
@@ -1489,10 +1370,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The PCA's own directory (read 2026-12-25) does not list this church. A 2024 paper of the EPC gives this address for ValleyHope Church, an EPC congregation. It is not in the PCA directory now.
 - **#1375 Wayside Presbyterian Church**, Chocowinity — PARTIAL 2026-12-25 · flags: website_removed
   The PCA directory (read 2026-12-25) lists it with Rev. Jan Gerard Dykshoorn. The site gives only about 1433 characters of text. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is quoted here…
-- **#1376 West Hills Presbyterian Church**, Henderson — PARTIAL 2026-12-25 · flags: website_removed, denom_verify, possibly_closed
-  The PCA's own directory (read 2026-12-25) does not list this church. An old PCA list has it (1971). It is not in the PCA directory now.
-- **#2318 Christ**, Etowah — PARTIAL 2026-12-25 · flags: denom_verify, possibly_closed
-  The OPC's own locator (read 2026-12-25) does not list this church. The OPC history registry says it was dissolved on 31 December 2013.
 - **#2320 Providence**, Greensboro — PARTIAL 2026-12-25 · flags: denom_verify, possibly_closed
   The OPC's own locator (read 2026-12-25) does not list this church. The OPC history registry has it since 2004 at 4600 Lake Brandt Road (Arie van Eyk); it is not in the OPC list now.
 - **#2336 Trinity Reformed**, Wilmington — PARTIAL 2026-12-25 · flags: denom_verify, possibly_closed
@@ -1559,8 +1436,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site gives only about 82 characters of text.
 - **#5134 Clarks Chapel Baptist Church**, Lenoir — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   A web search for it (2026-12-25) found no website. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Baptist Faith and Message 2000 as its recorded confession (Art. VI, Art. XVIII) → complementarian an…
-- **#5281 Oak Forest Baptist Church**, Fletcher — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
-  The site blocks automated reading or refuses the request. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; …
 - **#5571 Long Branch Baptist Church**, Lumberton — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site gives only about 513 characters of text. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Baptist Faith and Message 2000 as its recorded confession (Art. VI, Art. XVIII) → complementarian and…
 - **#5586 West Hickory Baptist Church**, Hickory — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
@@ -1577,8 +1452,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The ARP directory (read 2026-12-25) lists it with Rev. Subyoung Lim. The ARP directory lists no website for it.
 - **#5865 Northside Presbyterian Church**, Greensboro — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The ARP directory (read 2026-12-25) lists it with Rev. Paul Traub. The ARP directory lists no website for it.
-- **#5867 Christ Covenant Church**, Greensboro — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
-  The ARP directory (read 2026-12-25) lists it with Dr. Neil Stewart. The ARP directory lists no website for it. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
 - **#6175 City North Church**, Wake Forest — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The PCA directory (read 2026-12-25) lists it with Rev. Paul Deschamps. The PCA directory lists no website for it.
 - **#6180 Grace Community**, Whittier — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
@@ -1597,7 +1470,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#4008 Valley Community Fellowship Ch**, Mark Hogan — PARTIAL 2026-12-23 · flags: corrupted
   MALFORMED ROW: city and address are both "Mark Hogan" (a person's name) and there is no website; the "Pastor Mark Hogan" theologicalNotes were template text and are cleared. The congregation could not be identified.
 
-## NE — 40 rows, 40 partial
+## NE — 34 rows, 34 partial
 
 - **#180 Columbus First Baptist Church**, Columbus — PARTIAL 2026-12-25 · flags: founders_listed, pastor_vacant, stance_reverted
   The 2024 Nebraska statement for equal protection was signed by Rob Clay. The church has been looking for a senior pastor since 12 March 2026 (Founders job listing), so ABOLITION and CULTURE go back to unknown (rule of 2026-12-03). The church site blocks aut…
@@ -1613,8 +1486,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   No website is recorded and none was found (2026-12-25).
 - **#4232 Chalk Hills Community Church**, Scotia — PARTIAL 2026-12-25
   No website is recorded and none was found (2026-12-25).
-- **#4236 Syracuse Bible Church**, Syracuse — PARTIAL 2026-12-25
-  No website is recorded and none was found (2026-12-25).
 - **#4242 Rock of Ages Lutheran Church**, Gordon — PARTIAL 2026-12-25
   The site blocks automated reading.
 - **#4248 St. Paul Lutheran Church**, Wisner — PARTIAL 2026-12-25
@@ -1627,19 +1498,11 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   No website is recorded and none was found (2026-12-25).
 - **#4258 Living Water Evangelical Free Church**, South Sioux City — PARTIAL 2026-12-25
   No website is recorded and none was found (2026-12-25).
-- **#4259 Pleasant Point Community Church**, Ellsworth — PARTIAL 2026-12-25
-  No website is recorded and none was found (2026-12-25).
 - **#4262 Living Life Reformed Church**, Firth — PARTIAL 2026-12-25
   The recorded site does not answer (2026-12-25).
-- **#4263 GracePoint**, Ogallala — PARTIAL 2026-12-25
-  The site does not name the pastor who signed the 2024 Nebraska statement, so his ministry here could not be confirmed.
-- **#4265 Firth Bible Church**, Firth — PARTIAL 2026-12-25
-  No website is recorded and none was found (2026-12-25).
 - **#4266 Sandhills Community Bible Church**, Mullen — PARTIAL 2026-12-25
   No website is recorded and none was found (2026-12-25).
 - **#4268 Trinity Lutheran Church**, Schuyler — PARTIAL 2026-12-25
-  No website is recorded and none was found (2026-12-25).
-- **#4269 Grace Community Fellowship**, Chappell — PARTIAL 2026-12-25
   No website is recorded and none was found (2026-12-25).
 - **#4270 Lighthouse Baptist Church**, Loomis — PARTIAL 2026-12-25
   The recorded site does not answer (2026-12-25).
@@ -1653,8 +1516,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   No website is recorded and none was found (2026-12-25).
 - **#4282 Saint Matthew Baptist Church**, Omaha — PARTIAL 2026-12-25
   No website is recorded and none was found (2026-12-25).
-- **#4286 Berean Bible Church**, Broken Bow — PARTIAL 2026-12-25
-  The site does not name the pastor who signed the 2024 Nebraska statement, so his ministry here could not be confirmed. Its statement says members are "called to defend, protect, and value all human life".
 - **#4288 Bethlehem Lutheran Church**, Crete — PARTIAL 2026-12-25
   The site does not name the pastor who signed the 2024 Nebraska statement, so his ministry here could not be confirmed.
 - **#4293 Faith Family Baptist Church**, Tekamah — PARTIAL 2026-12-25
@@ -1680,22 +1541,16 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#5721 Sovereign Grace Reformed Church**, Morrill — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance
   The row's website (sovereigngracereformedchurch.wordpress.com) renders empty. A directory lists "Sovereign Grace Church", 313 Jirdon Avenue, Morrill, NE 69358, (308) 247-2741, with no denomination or pastor; the RCUS roster is the only source for the RCUS l…
 
-## NH — 6 rows, 6 partial
+## NH — 3 rows, 3 partial
 
-- **#1391 Christ Presbyterian Church**, Nashua — PARTIAL 2026-12-23
-  PCA congregation (Westminster Standards). A confession adopted by reference sets no stance on its own (rule applied in every batch). YouTube: "theonomy" returns two items ("Christ Presbyterian Church LiveStream - Discipleship Hour", "CPC Live Stream (2024-0…
 - **#2224 Jaffrey**, Jaffrey — PARTIAL 2026-12-23 · flags: verify_open
   The row's domain (jaffreyopc.org) does not resolve on 2026-12-23. Gregory Reynolds started the Jaffrey mission before Amoskeag (2000), per Amoskeag's site; no current Jaffrey OPC listing was found. It may have closed — not confirmed.
-- **#2229 First Church Of Merrimack**, Merrimack — PARTIAL 2026-12-23
-  Congregational in government (the by-laws vest government in the members) while listed as OPC; founded as an orthodox Reformed congregationalist church (Jacob Burnap). Its YouTube channel has "Righteousness Exalts a Nation" and "The -isms of Our Day" — lead…
-- **#2239 Providence**, West Lebanon — PARTIAL 2026-12-23
-  The row's site (providencenh.org) renders empty; the officers page above is on the church's Squarespace site. Its YouTube channel (@ppcNH) could not be read from this machine and no SermonAudio archive was found, so the pastor's own output is unchecked. NAM…
 - **#2480 Faith Bible Church**, Bow — PARTIAL 2026-12-23 · flags: verify_open
   The row's domain (faithbiblechurchnh.org) now carries "Lakes Region Reformed Resources", an information site of Baptist tracts ("The Ideal Church Would Be a Baptist Church"), not a congregation's page with services or officers. Whether Faith Bible Church, B…
 - **#5727 Island Pond Baptist Church**, Hampstead — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site (IslandPondBC.com) is behind a Cloudflare check that the renderer cannot pass; its podcast is listed (sermons to May 2026) but not searchable here. 26 N Salem Road, Hampstead (SBC). NAME SEARCH: "Kyle Lewis" was searched with the church name agains…
 
-## NJ — 39 rows, 39 partial
+## NJ — 37 rows, 37 partial
 
 - **#190 Bread of Life Fellowship**, Wayne — PARTIAL 2026-12-25 · flags: family_integrated
   The earlier stances on this row came from evidence and were left as they were. The site blocks automated reading. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
@@ -1739,8 +1594,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The OPC directory (read 2026-12-25) lists it with John Keegan. The site gives only about 0 characters of text.
 - **#2204 Central Bible Church**, North Wildwood — PARTIAL 2026-12-25 · flags: denom_verify
   No website is recorded and none was found (2026-12-25).
-- **#2205 Grace**, Pennsville — PARTIAL 2026-12-25 · flags: website_removed
-  The OPC directory (read 2026-12-25) lists it with Samuel Alvira. The site blocks automated reading.
 - **#2206 River Of Life**, Phillipsburg — PARTIAL 2026-12-25
   The OPC directory (read 2026-12-25) lists it, with no minister named. No website is recorded and none was found (2026-12-25).
 - **#2209 Mt. Carmel**, Somerset — PARTIAL 2026-12-25
@@ -1769,30 +1622,20 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The PCA directory (read 2026-12-25) lists it, with no minister named. The site gives only about 621 characters of text.
 - **#6201 Christ the King Presbyterian Mission**, Princeton — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   No website is recorded and none was found (2026-12-25).
-- **#6203 Ebenezer Presbyterian Church**, Mine Hill Township — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
-  The PCA directory (read 2026-12-25) lists it with Rev. Fernando de Almeida. No website is recorded and none was found (2026-12-25).
 - **#6205 Glory Community Church**, Union City — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The PCA directory (read 2026-12-25) lists it with Rev. Samuel Sung. No website is recorded and none was found (2026-12-25).
 - **#6572 Christ The King Orthodox Presbyterian Church**, North Wildwood — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The site blocks automated reading.
 
-## NM — 5 rows, 5 partial
+## NM — 2 rows, 2 partial
 
-- **#195 Grace Bible Fellowship**, Silver City — PARTIAL 2026-12-23 · flags: founders_listed
-  The site (gracebiblefellowship.org) refuses automated reading (Cloudflare check, HTTP 403) on 2026-12-23. Pastor Michael Walker (earlier note) is not re-confirmed.
 - **#1435 Providence Presbyterian Church**, Albuquerque — PARTIAL 2026-12-23 · flags: corrected
   The site (PPCPCA.org) returns an empty page (HTTP 200, no content) on 2026-12-23. Pastor Randy Steele (earlier note) is not re-confirmed. The row's zionist=yes and premill values are denominational defaults (Bible Presbyterian) and stay until the row is fin…
 - **#4858 Canyon Bible Church**, Tijeras — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, family_integrated
   The site (CanyonBible.org) returns almost no text (131 characters) on 2026-12-23. NCFIC network listing only (Elder William Butler; 1342 NM 333, Suite D, Tijeras).
-- **#5186 Mountain View Baptist Church**, Roswell — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
-  Reformed Baptist, 206 E. Charleston Rd, Roswell. Its beliefs page: "we have come to adopt the 1689 London Baptist Confession of Faith as our primary statement of faith." The site names no pastor (the Founders listing says "N/A"), and its sermon page was not…
-- **#5261 Riverside Baptist Church**, Albuquerque — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
-  Riverside Baptist Church (est. 1943), 1601 Bridge Blvd. SW, Albuquerque. Its site posts a preaching schedule (Romans 12-14 through December 2026, with SermonAudio links), but the pastor is not named on the home page, and the Founders listing's "Jerry Minor"…
 
-## NV — 10 rows, 10 partial
+## NV — 8 rows, 8 partial
 
-- **#53 Christ Church Las Vegas**, Las Vegas — PARTIAL 2026-12-23 · flags: denom_corrected, corrected
-  Christ Church Las Vegas (CREC), Three Forms of Unity. Its own text: the church will "acknowledge the validity of his law over every area of life, and press it into every sphere, making his will done on earth as in heaven"; "We are His body, and so we live, …
 - **#1439 City-Wide Redeemer Church**, North Las Vegas — PARTIAL 2026-12-23 · flags: denom_verify
   The site (citywideredeemer.com) returns no usable text on 2026-12-23. The PCA Historical Center roster (last updated 2018) lists "City-Wide Redeemer Presbyterian, North Las Vegas" (Pacific Presbytery) with no pastor; no current listing found.
 - **#1440 Las Vegas Presbyterian Church**, Las Vegas — PARTIAL 2026-12-23
@@ -1807,20 +1650,15 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). CREC import row; no CREC congregation by this name in Carson City was found.
 - **#5062 King&#8217;s Cross Church**, Las Vegas — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site (kingscrosslv.com) returns a Cloudflare error (1014) on 2026-12-23. Founders listing: Other Pastor/Elder David DeWoody. The church's Founders Ministries listing (its own voluntary record) affirms the Danvers and Nashville Statements → GENDER SET TO…
-- **#5215 Redeemer Community Church**, Las Vegas — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
-  1717 Bonita Ave, Las Vegas. The church's Founders Ministries listing (its own voluntary record) affirms the Nashville Statement → SEXUALITY SET TO traditional (Danvers is not affirmed). A YouTube title, "Updated: Baby Saved From Abortion!", is a lead about …
 - **#5737 Orovada Community Church**, Orovada — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
   No working church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Founders listing only (Senior Pastor "Shelley Alan Gale"; PO Box 56, Orovada). A 2016 missionary blog says the church was …
 
-## NY — 41 rows, 40 partial
+## NY — 39 rows, 39 partial
 
 - **#1448 Comunidade Crista Presbiteriana**, Mineola — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it with Rev. Eliel Assis. The PCA directory lists no website for it.
-- **#1451 Covenant of Grace Church**, Briarwood — UNTOUCHED
 - **#1454 Eun Chong PC of New York**, Little Neck — PARTIAL 2026-12-25 · flags: denom_verify
   The PCA's own directory (read 2026-12-25) does not list this church. A web search for it (2026-12-25) found no website. A directory lists "Eun Chong Bible Presbyterian Church" in Little Neck.
-- **#1456 Faith Church of Westchester**, White Plains — PARTIAL 2026-12-25
-  The PCA directory (read 2026-12-25) lists it with Rev. Jisup Kim. The PCA directory lists no website for it.
 - **#1462 Korean Presbyterian Church of Southern New York**, Woodside — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it with Rev. Samuel Sang Il Park. The PCA directory lists no website for it.
 - **#1470 New York Kwang Yeom Presbyterian**, Whitestone — PARTIAL 2026-12-25
@@ -1896,7 +1734,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6503 Walton RP Church**, Walton — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The RPCNA directory (read 2026-12-25) lists it, with no minister named. The RPCNA directory lists no website for it. The RPCNA list names William Chellis as pastor and Ryan Alsheimer as associate.
 
-## OH — 29 rows, 28 partial
+## OH — 27 rows, 26 partial
 
 - **#8 Heritage Baptist Church**, Newbury — PARTIAL 2026-12-25
   No website is recorded and none was found (2026-12-25).
@@ -1939,8 +1777,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
 - **#4781 Landmark Church of Clermont County, Ohio**, Batavia — PARTIAL 2026-12-26 · flags: added_via_crosscheck, verify_stance, family_integrated
   The site gives only about 2446 characters of text.
-- **#4844 Faith Chapel of Chillicothe**, Chillicothe — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
-  A web search for it (2026-12-25) found no website. A directory confirms the address.
 - **#5133 Covenant Bible Church**, Canal Winchester — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   The recorded site does not answer (2026-12-25). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Statem…
 - **#5149 Regeneration Church**, Millersburg — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
@@ -1953,10 +1789,8 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The recorded site does not answer (2026-12-25). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Statem…
 - **#5803 Tri-State Community Church**, East Liverpool — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
   The ARP directory (read 2026-12-25) lists it with Rev. Rick Anderson, Jr.. The site gives only about 1023 characters of text. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is quoted here b…
-- **#6579 Marysville Orthodox Presbyterian Church**, Marysville — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
-  The OPC directory (read 2026-12-25) lists it with John Shaw. The site gives only about 2338 characters of text.
 
-## OK — 15 rows, 15 partial
+## OK — 14 rows, 14 partial
 
 - **#213 Calvary Baptist Church**, Sand Springs — PARTIAL 2026-12-25
   The site blocks automated reading. SermonAudio holds only sermons of a former pastor, Robert Haling. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches); podcast feed (every episode title and summary). Only what is quoted h…
@@ -1974,8 +1808,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The recorded site does not answer (2026-12-25).
 - **#2822 Redeemer Bible Church**, Owasso — PARTIAL 2026-12-26 · flags: founders_listed
   The site gives only about 2102 characters of text. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Bap…
-- **#2873 Sherwood Baptist Church**, Newcastle — PARTIAL 2026-12-25
-  The site blocks automated reading.
 - **#3230 Dolberg Baptist Church**, Roff — PARTIAL 2026-12-25
   No website is recorded and none was found (2026-12-25).
 - **#3804 Enid Reformed Church**, Enid — PARTIAL 2026-12-25 · flags: denom_verify
@@ -1989,24 +1821,18 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#5601 First Baptist Church of Piedmont**, Piedmont — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site gives only about 2421 characters of text. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Bap…
 
-## OR — 7 rows, 7 partial
+## OR — 4 rows, 4 partial
 
 - **#1524 Hope Presbyterian Church**, Portland — PARTIAL 2026-12-25 · flags: denom_verify
   The recorded web address now leads to an Indonesian gambling site, so it was taken off the row.
-- **#1525 Intown Presbyterian Church**, Portland — PARTIAL 2026-12-25 · flags: verify_stance, denom_verify
-  The recorded web address now leads to an Indonesian gambling site, so it was taken off the row.
 - **#1526 Medford Korean Presbyterian Church**, Medford — PARTIAL 2026-12-25 · flags: denom_verify
   No website is recorded and none was found (2026-12-25).
-- **#3201 Reformed Baptist Church of Douglas County**, Roseburg — PARTIAL 2026-12-25 · flags: family_integrated
-  The site blocks automated reading.
-- **#4997 Troutdale Community Church**, Troutdale — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
-  The site gives only about 1727 characters of text. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Bap…
 - **#5739 Central Oregon United Reformed Church, Redmond OR**, Redmond — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
   The URC directory (read 2026-12-25) lists it with Vacant. The site gives only about 1386 characters of text. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is quoted here bears on a marker.
 - **#6583 Klamath Reformed Church**, Klamath Falls — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   No website; it is not in the current OPC locator, and a web search found no trace of it.
 
-## PA — 40 rows, 39 partial
+## PA — 37 rows, 36 partial
 
 - **#1529 All Nations Church**, Philadelphia — PARTIAL 2026-12-25 · flags: denom_verify
   The PCA's own directory (read 2026-12-25) does not list this church. The PCA history site lists an All Nations Church in Philadelphia. A web search for it (2026-12-25) found no website.
@@ -2043,10 +1869,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site gives only about 501 characters of text.
 - **#2604 Grace Covenant Church**, Stroud Township — PARTIAL 2026-12-25
   The site gives only about 2176 characters of text.
-- **#2613 Grace Fellowship**, Ferguson Township — PARTIAL 2026-12-25
-  A Reformed Baptist list names Keith Doster as pastor. A web search for it (2026-12-25) found no website.
-- **#2648 Great Bethel Baptist Church**, Uniontown — PARTIAL 2026-12-25
-  A web search for it (2026-12-25) found no website.
 - **#2736 Montgomeryville Baptist Church**, East Franklin Township — PARTIAL 2026-12-25
   The site blocks automated reading or refuses the request.
 - **#3346 Immanuel Presbyterian Church OPC**, Coraopolis — PARTIAL 2026-12-25 · flags: denom_verify, website_removed
@@ -2079,8 +1901,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The ARP directory (read 2026-12-25) lists it with Rev. Jong Kim. The ARP directory lists no website for it.
 - **#6259 Cheltenham Presbyterian Church**, Cheltenham — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The PCA directory (read 2026-12-25) lists it with Rev. Dennis Sungsoo Kim. The site gives only about 8 characters of text.
-- **#6277 Valley Presbyterian Church**, Selinsgrove — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
-  The PCA directory (read 2026-12-25) lists it, with no minister named. The site gives only about 1927 characters of text.
 - **#6584 Joy OPC Bible Study**, Camp Hill — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The OPC's own locator (read 2026-12-25) does not list this church. It is a Bible study in the OPC list, not yet a church.
 - **#6585 Harvest Bible Study Orthodox Presbyterian Church**, Chambersburg — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
@@ -2095,7 +1915,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#3349 Grace Orthodox Presbyterian**, Barrington — PARTIAL 2026-12-23 · flags: website_conflict, denom_verify
   WRONG-CHURCH TRAP: the row's website (graceopcpgh.org) is Grace OPC, Pittsburgh — a different church; nothing from it is used here, and the website is cleared. The only trace of a Barrington congregation is a directory listing (ebiblestories) for "Grace Ort…
 
-## SC — 45 rows, 44 partial
+## SC — 42 rows, 41 partial
 
 - **#1649 Beech Street Presbyterian Church**, Gaffney — PARTIAL 2026-12-25 · flags: denom_verify
   The PCA's own directory (read 2026-12-25) does not list this church. A web search for it (2026-12-25) found no website. The PCA history site lists it (1946).
@@ -2138,8 +1958,8 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The ARP's own church finder (read 2026-12-25) does not list this church. A web search for it (2026-12-25) found no website.
 - **#3428 Travelers ARP Church**, Travelers Rest — PARTIAL 2026-12-25
   The recorded site does not answer (2026-12-25). The ARP's own church finder (read 2026-12-25) does not list this church.
-- **#3429 Young Memorial ARP Church**, Anderson — PARTIAL 2026-12-25 · flags: website_removed
-  The ARP's own church finder (read 2026-12-25) does not list this church. Its recorded web address no longer belongs to the church: it now shows an expired-domain page (2026-12-25); it was removed.
+- **#3429 Young Memorial ARP Church**, Anderson — PARTIAL 2026-12-26 · flags: website_removed
+  The ARP's own church finder (read 2026-12-26) does not list this church. Its recorded web address no longer belongs to the church: it now shows an expired-domain page (2026-12-26); it was removed.
 - **#3436 The Bridge**, Simpsonville — PARTIAL 2026-12-25 · flags: website_removed
   The site blocks automated reading or refuses the request. Its recorded web address no longer belongs to the church: it now shows an outdoor gear blog (2026-12-25); it was removed.
 - **#3437 Bethlehem ARP Church**, Due West — PARTIAL 2026-12-25
@@ -2164,43 +1984,31 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The PCA's own directory (read 2026-12-25) does not list this church. A web search for it (2026-12-25) found no website.
 - **#4014 Holly Ridge Presbyterian Church**, Cherokee County — PARTIAL 2026-12-25 · flags: city_is_county, denom_corrected, corrected
   A web search for it (2026-12-25) found no website. The CPC list names Michael Ware as pastor.
-- **#4736 Dominion Church**, Anderson — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
-  A web search for it (2026-12-25) found no website. Its recorded address, 902 Glenn Street, Anderson, is that of Living Hope (PCA, #1703).
 - **#5054 Doxa Church**, Spartanburg — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site gives only about 2205 characters of text. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional. CHANNEL…
 - **#5389 Heritage Baptist Church**, Conway — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site blocks automated reading or refuses the request. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; …
 - **#5802 Smyrna ARP Church**, Smyrna — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
   The ARP's own church finder (read 2026-12-25) does not list this church. A web search for it (2026-12-25) found no website.
-- **#5837 Christ the King**, Lexington — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
-  The ARP directory (read 2026-12-25) lists it with Rev. Jeff Tell. The site gives only about 2236 characters of text.
 - **#5842 King’s ARP Church**, Columbia — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The ARP directory (read 2026-12-25) lists it with Rev. Joshua D. Smith. The ARP directory lists no website for it.
 - **#5846 White Oak ARP Church**, Winnsboro — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
   The ARP directory (read 2026-12-25) lists it, with no minister named. The ARP directory lists no website for it.
 - **#5847 Faith ARP Church**, Sumter — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
   The ARP directory (read 2026-12-25) lists it, with no minister named. The ARP directory lists no website for it.
-- **#5850 Shem Creek Presbyterian**, Mount Pleasant — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
-  The ARP directory (read 2026-12-25) lists it with Rev. Benjamin Carver (Ben). The site blocks automated reading or refuses the request.
 - **#6291 Mountville Presbyterian Church**, Mountville — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
   The PCA directory (read 2026-12-25) lists it, with no minister named. The PCA directory lists no website for it.
 - **#6300 Servant King Presbyterian**, Taylors — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The PCA's own directory (read 2026-12-25) does not list this church. A web search for it (2026-12-25) found no website.
 
-## SD — 15 rows, 15 partial
+## SD — 11 rows, 11 partial
 
 - **#61 Grace Reformed Church**, Rapid City — PARTIAL 2026-12-23 · flags: denom_corrected, corrected
   The site (gracereformedrapidcity.com) gives under 500 characters on 2026-12-23. Pastor David Fagrey (earlier note) is not re-confirmed.
-- **#1760 Lennox Ebenezer Presbyterian Church**, Lennox — PARTIAL 2026-12-23
-  Lennox Ebenezer Presbyterian Church (PCA); Teaching Elder Rev. Ethan Sayler (church site). YouTube titles "The Millennium and the Great White Throne" (Revelation 20, 2022) and "Righteousness Exalts a Nation" (Proverbs 14:34, 2020) decide the eschatology and…
-- **#1761 Living Hope Community Church**, Tea — PARTIAL 2026-12-23
-  The site (tealivinghope.org) gives under 300 characters on 2026-12-23. Pastor Wayne W. Reed (earlier note) is not re-confirmed.
 - **#1764 Reformed Presbyterian Church**, Lemmon — PARTIAL 2026-12-23 · flags: denom_verify
   The row's website is a Facebook page (rpclemmon), which cannot be read from here; the row is not on the PCA's current directory.
 - **#2126 Bethlehem Reformed**, Freeman — PARTIAL 2026-12-23
   Bethlehem Reformed OPC, 300 S. Relanto Street, Freeman (SermonAudio broadcaster brcopcfreeman; no other site). Its sermons were not searched in this pass; no pastor is named in the listing read.
-- **#2128 Westminster**, Hamill — PARTIAL 2026-12-23
-  Westminster OPC, Hamill: its site is a Substack (about 3,400 characters) with no beliefs or staff page; no pastor named.
 - **#3632 Eureka Reformed Church**, Eureka — PARTIAL 2026-12-23 · flags: denom_corrected, corrected
   The row's website is a Facebook page (EurekaRCUS), which cannot be read from here.
 - **#3635 First Reformed Church**, Herreid — PARTIAL 2026-12-23 · flags: denom_corrected, corrected
@@ -2211,8 +2019,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The stored "website" was a map image and is removed. No site found.
 - **#3705 Providence Reformed Baptist Church**, Rapid City — PARTIAL 2026-12-24
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only).
-- **#3840 Heritage Protestant Reformed**, Sioux Falls — PARTIAL 2026-12-23
-  The site (reformedsiouxfalls.org) gives about 1,200 characters on 2026-12-23. YouTube: many sermon titles (Israel 14, nation 6) are expositions; unread.
 - **#3872 Netherlands Reformed Congregations**, Sioux Falls — PARTIAL 2026-12-23 · flags: website_removed
   No website for this row. The only Netherlands Reformed congregation found in the state is at 2201 S Western Ave, Sioux Falls (directory listing); not confirmed as this row.
 - **#6301 All Nations Presbyterian Church**, Martin — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
@@ -2220,7 +2026,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6593 Murdock Memorial Orthodox Presbyterian Church**, Bancroft — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   Murdock Memorial OPC, Bancroft: no website found. The OPC registry lists pastors through Young-Jun Son (2005); no current pastor found.
 
-## TN — 31 rows, 31 partial
+## TN — 30 rows, 30 partial
 
 - **#1767 Bridge International Fellowship**, Nashville — PARTIAL 2026-12-25 · flags: denom_verify
   The PCA's own directory (read 2026-12-25) does not list this church. A web search for it (2026-12-25) found no website. The PCA history site lists it as a Nashville congregation.
@@ -2256,8 +2062,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site gives only about 2212 characters of text. CHANNELS SEARCHED for the marker words (2026-12-26): YouTube (titles only; its videos are blocked here); SermonAudio (marker-word searches). Only what is quoted here bears on a marker.
 - **#4971 King's Cross Reformed**, Columbia — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
   The CREC directory (read 2026-12-25) lists it, with no minister named. The CREC directory lists no website for it.
-- **#5016 Forest Hill Baptist Church**, Parrottsville — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
-  The site blocks automated reading or refuses the request. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is quoted here bears on a marker.
 - **#5080 Macedonia Baptist Church**, Lawrenceburg — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   A web search for it (2026-12-25) found no website. A directory gives 105 Macedonia Road, Lawrenceburg. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Nashville Statement → SEXUALITY traditional; the…
 - **#5082 Cross Roads Baptist Church**, Centerville — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
@@ -2285,7 +2089,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6434 Providence Bible Presbyterian Church**, Limestone — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
   The site gives only about 1 characters of text.
 
-## TX — 77 rows, 76 partial
+## TX — 74 rows, 73 partial
 
 - **#1845 Bright Castle Presbyterian Church**, Killeen — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it with Rev. Sanghyun Koh. The PCA directory lists no website for it.
@@ -2368,8 +2172,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site blocks automated reading or refuses the request. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
 - **#2975 Winnsboro Bible Church**, Winnsboro — PARTIAL 2026-12-25 · flags: corrected, founders_listed
   The recorded site does not answer (2026-12-25).
-- **#3001 Sermon In The Park**, Victoria — PARTIAL 2026-12-25
-  #3044 "Sheep of His Pasture" has the same address, 102 Oak Colony Drive; the two may be one group.
 - **#3044 Sheep Of His Pasture**, Victoria — PARTIAL 2026-12-25
   A web search for it (2026-12-25) found no website. #3001 "Sermon in the Park" has the same address.
 - **#3101 Heritage Reformed Baptist Church**, Forney — PARTIAL 2026-12-25
@@ -2382,8 +2184,8 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site gives only about 16 characters of text.
 - **#3305 Christ Covenant Church Alvin**, Alvin — PARTIAL 2026-12-25
   Church lists have the Alvin Church of Christ at 1325 S. Johnson Street, and Christ Covenant at 831 FM 2917, called a Reformed Church in America congregation; this was not confirmed.
-- **#3398 Hope Church**, Pearland — PARTIAL 2026-12-25 · flags: website_removed
-  Its denomination's own list (read 2026-12-25) does not show this church. Its recorded web address no longer belongs to the church: it now shows unrelated articles (2026-12-25); it was removed.
+- **#3398 Hope Church**, Pearland — PARTIAL 2026-12-26 · flags: website_removed
+  Its denomination's own list (read 2026-12-26) does not show this church. Its recorded web address no longer belongs to the church: it now shows unrelated articles (2026-12-26); it was removed.
 - **#3610 Dallas Reformed Presbyterian Church**, Fairview — PARTIAL 2026-12-25 · flags: denom_verify, website_removed
   Its denomination's own list (read 2026-12-25) does not show this church. Its recorded web address no longer belongs to the church: it now shows a casino page (2026-12-25); it was removed.
 - **#3689 Covenant Reformed Presbyterian Church**, Guadalupe County — PARTIAL 2026-12-25 · flags: city_is_county, denom_verify
@@ -2406,12 +2208,8 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   A church list has "Iglesia Las Sendas Antiguas" (the old paths) at the same address, 985 Loma Verde.
 - **#4875 Generations of Faith Family Church**, Springtown — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
   A web search for it (2026-12-25) found no website.
-- **#4983 Trinity Reformed Presbyterian Church**, Magnolia — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
-  Its denomination's own list (read 2026-12-25) does not show this church. A web search for it (2026-12-25) found no website.
 - **#5140 Grace Reformed Baptist**, Austin — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed, name_collision
   A web search for it (2026-12-25) found no website.
-- **#5167 FBC Markham**, Markham — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
-  The site blocks automated reading or refuses the request. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; …
 - **#5188 Community Bible Church**, Farwell — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed, name_collision
   A web search for it (2026-12-25) found no website. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Statement on Social Justice and the Gospel (Dallas, 2018) → SOCIAL JUSTICE anti_crt.
 - **#5275 Independence Baptist Church**, Brenham — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
@@ -2441,12 +2239,10 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6599 Crosby Area OPC Bible Study**, Crosby — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The OPC's own locator (read 2026-12-25) does not list this church. It is a Bible study of the OPC, and no page of its own was found.
 
-## UT — 11 rows, 11 partial
+## UT — 8 rows, 8 partial
 
 - **#247 Christ Fellowship**, Harrisville — PARTIAL 2026-12-23 · flags: family_integrated, corrected, verify_stance, location_conflict, founders_listed
   The site (christfellowshipslc.com) returns no usable text on 2026-12-23. No listing for a Christ Fellowship in Harrisville was found; the pastors named (Javan Payne, Adam Madden) are not confirmed.
-- **#250 Roy Bible Church**, Roy — PARTIAL 2026-12-23
-  Roy Bible Church (non-denominational; Reformed Reader lists it as Reformed Baptist; it links the 1689 Confession). Its statement teaches "the personal, imminent, coming of the Lord Jesus Christ for His redeemed ones and His eternal reign with them in the ne…
 - **#1935 City Presbyterian**, Salt Lake City — PARTIAL 2026-12-23
   The site (citypresbyterian.org) does not respond on 2026-12-23 (empty render; no HTTP answer). The PCA Historical Center lists City Presbyterian, Salt Lake City (Northern California Presbytery), so it is PCA; a PCA succession list names Mark Peach as its pl…
 - **#1937 Gospel Presbyterian Church**, South Jordan — PARTIAL 2026-12-23
@@ -2457,16 +2253,12 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site (rbcedarcity.com) returns almost no text (28 characters) on 2026-12-23. NCFIC listing only (Interim Ministers Miguel Alfaro, Klay Klemic).
 - **#5259 LIberty Christian Church**, Sunset — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site (lccut.org) does not respond on 2026-12-23 (empty render; no HTTP answer). USA Churches: Liberty Christian Church (founded 1994), Pastor David Martin, "nondenominational that holds to the five solas of reformation theology", Sunset Square, 2465 N M…
-- **#5356 Redemption Church, North Ogden**, Pleasant View — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
-  Redemption Church, North Ogden (SBC; became an independent, elder-led, congregational church). Its statement: "Human beings are created by God as either male or female, distinct sexes that are biologically defined and divinely imparted"; "Marriage is a life…
 - **#5541 First Baptist Church**, Moab — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed, name_collision
   The site (moabfirstbaptist.com) does not respond on 2026-12-23 (empty render; no HTTP answer). Founders listing only (Senior Pastor Shane O'Guin). A community-added directory lists "First Baptist Church BC" at 420 Mivida Dr, Moab; the pastor is not confirme…
-- **#6350 Brigham City Bible Church**, Brigham City — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance, pastor_vacant
-  Brigham City Bible Church ("The Bible Church – Rooted in God's Word, Reformed by His Grace"; PCA). Its home page carries a devotional text and service times; its Church Leaders page returns "This Page Does Not Exist", and the row is marked pastor_vacant.
 - **#6352 Jordan Valley Church PCA**, West Jordan — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   Jordan Valley Church (PCA; organized 2007 as Jordan Presbyterian), 3671 Old Bingham Highway, West Jordan; Westminster Confession; services translated into Spanish. (The site's missions page names supported pastors in Kenya and Hawaii — not its own staff.) Y…
 
-## VA — 55 rows, 55 partial
+## VA — 51 rows, 51 partial
 
 - **#1943 Agape Korean Presbyterian (Mission)**, Fredericksburg — PARTIAL 2026-12-25 · flags: denom_verify, possibly_closed
   The PCA's own directory (read 2026-12-25) does not list this church. It is not in the PCA directory now.
@@ -2514,8 +2306,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The PCA's own directory (read 2026-12-25) does not list this church. It is not in the PCA directory now.
 - **#2792 Providence Baptist Church**, Harrisonburg — PARTIAL 2026-12-25 · flags: founders_listed
   The site blocks automated reading or refuses the request. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; …
-- **#2895 Sovereign Grace Baptist Church**, Abingdon — PARTIAL 2026-12-25
-  The site blocks automated reading or refuses the request.
 - **#3334 Church Hill Presbyterian**, Richmond — PARTIAL 2026-12-25 · flags: denom_corrected, corrected
   The PCA directory (read 2026-12-25) lists it with Rev. Steve Moulson. The site gives only about 627 characters of text.
 - **#3502 Edgemont Presbyterian Church**, Covington — PARTIAL 2026-12-25 · flags: denom_corrected, corrected
@@ -2534,12 +2324,8 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   A church list gives 29 Lebanon Circle, Goshen; no website.
 - **#4650 Little River Presbyterian Church**, Goshen — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
   A web search for it (2026-12-25) found no website.
-- **#4651 Tabb Street Presbyterian Church**, Petersburg — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
-  Its own site has no statement on the markers.
 - **#4654 Shenandoah Valley Reformed Presbyterian Church**, Mt. Crawford — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance
   The RPCGA lists it at 1 Ruritan Road, Mt. Crawford, with Rev. Adam Brink as pastor.
-- **#4683 Redeemer Baptist Church**, Front Royal — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
-  A web search for it (2026-12-25) found no website.
 - **#4707 Trinity Church Southside**, Brodnax — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
   The site gives only about 357 characters of text.
 - **#4827 Christ Church**, Radford — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
@@ -2552,8 +2338,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site blocks automated reading or refuses the request. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; …
 - **#5373 Artesian Baptist Church**, Big Stone Gap — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site blocks automated reading or refuses the request.
-- **#5641 Calvary Bible Church**, Duffield — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed
-  A web search for it (2026-12-25) found no website. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Baptist Faith and Message 2000 as its recorded confession (Art. VI, Art. XVIII) → complementarian an…
 - **#5833 New Covenant Presbyterian Church**, Burke — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
   The ARP directory (read 2026-12-25) lists it with Rev. Hae Lee (Jacob). The ARP directory lists no website for it.
 - **#6357 Central Presbyterian Church**, Hampton — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
@@ -2572,19 +2356,17 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The PCA directory (read 2026-12-25) lists it with Rev. Kwangeun Paul Lee. The site gives only about 938 characters of text.
 - **#6379 True Hope Church**, Manassas — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
   The PCA directory (read 2026-12-25) lists it, with no minister named. The PCA directory lists no website for it.
-- **#6426 Young-Kwang Bible Presbyterian Church**, Poquoson — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
-  A town list has it at 62 Hudgins Rd, Poquoson; a tax record names Young Sun Hwang and gives an office in Virginia Beach.
+- **#6426 Young-Kwang Bible Presbyterian Church**, Poquoson — PARTIAL 2026-12-26 · flags: denominational_coverage, verify_stance
+  The site gives only about 771 characters of text.
 - **#6606 Berryville Bible Study Orthodox Presbyterian Church**, Berryville — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The OPC directory (read 2026-12-25) lists it with Rev. Charles R. Biggs. The OPC directory lists no website for it.
 - **#6607 Mission OPC Culpeper Bible Study**, Culpeper — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The OPC directory (read 2026-12-25) lists it with Rev. Charles R. Biggs Regional Home Missionary. The OPC directory lists no website for it.
 
-## VT — 4 rows, 4 partial
+## VT — 3 rows, 3 partial
 
 - **#257 Brownington Center Church**, Brownington — PARTIAL 2026-12-23
   The row's website is a Facebook profile, which cannot be read from here; no other site, staff listing or statement of faith was found (searches 2026-12-23).
-- **#258 Reformed Bible Church**, West Rutland — PARTIAL 2026-12-23
-  Reformed Bible Church, 894 VT-133, West Rutland — "A Sovereign Grace Baptist Church", associated with the Baptist Convention of New England (SBC); "Our theology is New Covenant holding to the Doctrines of Grace". Its leadership page did not render. The Refo…
 - **#2039 Redeemer Presbyterian Church of Burlington Vermont**, Burlington — PARTIAL 2026-12-23 · flags: denom_verify
   The row's website (redeemerburlington.org) returns an empty page. WRONG-CHURCH TRAP: search results conflate this church with Redeemer Presbyterian, Austin (redeemerpres.org, Pastor Eric Landry) — a different church; nothing from it is used. The PCA Histori…
 - **#5077 Newbury Bible Church (Reformed SBC)**, Newbury — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed, website_removed
@@ -2668,7 +2450,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6615 Apple Valley Orthodox Presbyterian Church**, Neenah — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The OPC directory (read 2026-12-25) lists it with John A. Hartley. The site blocks automated reading.
 
-## WV — 13 rows, 13 partial
+## WV — 12 rows, 12 partial
 
 - **#270 New Beginnings Reformed Baptist Church**, Ronceverte — PARTIAL 2026-12-23
   The site (nbreformedchurch.org) does not respond on 2026-12-23.
@@ -2690,24 +2472,16 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site is down. The import list this row came from is the ARP's, so the "URC" denomination is doubtful.
 - **#3453 New Lebanon ARP Church**, Sinks Grove — PARTIAL 2026-12-23
   New Lebanon ARP Church: no website found; a directory places it at 10 Neff Orchard Rd, Ronceverte, while WVU archive photos place a New Lebanon ARP church near Union, Monroe County — not reconciled.
-- **#5097 Grace Baptist Church**, Parkersburg — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
-  The site (GBCParkersburg.org) gives about 1,700 characters on 2026-12-23. Its Founders Ministries directory listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER SET TO complementarian; the Nashville St…
 - **#5688 Emmanuel Baptist Church**, Great Cacapon — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site (Gracepeaceandtruth.com) gives about 500 characters on 2026-12-23. Pastor Larry Tomlinson (Founders listing) is not re-confirmed.
 - **#6402 Kanawha Salines Presbyterian Church**, Charleston — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   The site (kanawhasalinespca.com) gives about 300 characters on 2026-12-23. POSSIBLE DUPLICATE of #2085 (same name; Malden is in the Charleston area) — not proven: the two rows give different websites and no shared address.
 
-## WY — 6 rows, 6 partial
+## WY — 3 rows, 3 partial
 
-- **#273 First Southern Baptist Church**, Rawlins — PARTIAL 2026-12-23
-  First Southern Baptist, Rawlins (2005 Daley St). Its home page quotes Baptist Faith & Message headings ("God's Purpose of Grace") without naming an edition, so it sets nothing. No pastor is named on the site; Baptist Press once named Dave Stillie (police ch…
 - **#275 Laramie Faith Community Church**, Laramie — PARTIAL 2026-12-23 · flags: founders_listed
   The site (laramiefaithcommunitychurch.org) returns no usable text on 2026-12-23. No other listing names Teaching Elder Tom Lund with the church (search 2026-12-23).
 - **#276 Redeeming Grace Church**, Cody — PARTIAL 2026-12-23
   Redeeming Grace Church, 1608 19th Street, Cody (Reformed Baptist Network); adopts the 1689 London Confession. YouTube "theonomy" returns 3 items — "Sunday School - The Law and the Gospel", "The Doctrine of Man, Session 3", "Life at the Altar | Exodus" — unr…
-- **#2093 Covenant Presbyterian Church**, Lander — PARTIAL 2026-12-23 · flags: verify_pastor
-  The site says the church seeks to "engage the culture with Reformed thinking" through "deeds of love, mercy, and justice" (and the arts), with men's, women's and Refuge (domestic-violence support) ministries. Current pastor not established: the PCA successi…
-- **#2904 Sovereign Grace Church**, Evansville — PARTIAL 2026-12-23 · flags: family_integrated
-  The site (sovereigngracechurch.com) sits behind a browser security check that the renderer cannot pass (2026-12-23); no SermonAudio broadcaster found for an Evansville, WY church (the Sovereign Grace Bible Church on SermonAudio is in Worland). NAME SEARCH: …
 - **#3604 Casper Reformed Presbyterian Church**, Evansville — PARTIAL 2026-12-23 · flags: denom_verify, verify_open
   The site (casperrpchurch.org) renders empty. The RPCNA home-missions page lists Laramie as the only RPCNA congregation in Wyoming; Sam McCracken planted in Casper in 2014 (his SermonAudio speaker page). The work may have closed or merged — not confirmed.

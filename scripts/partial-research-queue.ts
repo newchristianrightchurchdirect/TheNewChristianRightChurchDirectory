@@ -5,7 +5,7 @@ import { PrismaClient } from '@prisma/client'
 import { writeFileSync } from 'fs'
 const p = new PrismaClient()
 async function main() {
-  const rows = await p.church.findMany({ where: { approved: true, OR: [{ recordFlag: { contains: 'signature_only' } }, { recordFlag: { contains: 'partial_research' } }] },
+  const rows = await p.church.findMany({ where: { approved: true, NOT: { recordFlag: { contains: 'no_public_info' } }, OR: [{ recordFlag: { contains: 'signature_only' } }, { recordFlag: { contains: 'partial_research' } }] },
     select: { id: true, name: true, city: true, state: true, recordFlag: true, researchNote: true }, orderBy: [{ state: 'asc' }, { id: 'asc' }] })
   const out: string[] = [`# Partial-research queue`, ``, `Generated ${new Date().toISOString().slice(0, 10)} by \`scripts/partial-research-queue.ts\` — approved rows still \`signature_only\` (petition rows) or \`partial_research\` (non-petition rows researched in part).`,
     `PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.`, ``]
