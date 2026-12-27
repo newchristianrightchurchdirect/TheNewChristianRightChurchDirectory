@@ -1,8 +1,8 @@
 # Partial-research queue
 
-Generated 2026-12-26 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
+Generated 2026-12-27 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 271 rows — AL 4 (4 partial) · AR 6 (6 partial) · AZ 5 (5 partial) · CA 18 (18 partial) · CO 4 (4 partial) · CT 2 (2 partial) · DE 5 (5 partial) · FL 18 (17 partial) · GA 12 (12 partial) · HI 2 (2 partial) · IA 2 (1 partial) · ID 2 (2 partial) · IL 6 (6 partial) · IN 16 (16 partial) · KS 6 (6 partial) · KY 30 (30 partial) · LA 8 (8 partial) · MA 2 (2 partial) · MD 4 (4 partial) · ME 1 (1 partial) · MI 2 (2 partial) · MN 1 (1 partial) · MO 7 (7 partial) · MS 1 (1 partial) · MT 3 (3 partial) · NC 8 (8 partial) · ND 1 (1 partial) · NE 5 (5 partial) · NH 1 (1 partial) · NJ 10 (10 partial) · NV 2 (2 partial) · NY 6 (6 partial) · OH 6 (5 partial) · OK 3 (3 partial) · PA 5 (5 partial) · RI 1 (1 partial) · SC 5 (5 partial) · SD 3 (3 partial) · TN 10 (10 partial) · TX 11 (11 partial) · UT 2 (2 partial) · VA 16 (16 partial) · VT 1 (1 partial) · WA 3 (3 partial) · WI 3 (3 partial) · WV 1 (1 partial) · WY 1 (1 partial)
+**Totals:** 272 rows — AL 4 (4 partial) · AR 6 (6 partial) · AZ 5 (5 partial) · CA 18 (18 partial) · CO 4 (4 partial) · CT 2 (2 partial) · DE 5 (5 partial) · FL 18 (17 partial) · GA 12 (12 partial) · HI 2 (2 partial) · IA 2 (1 partial) · ID 2 (2 partial) · IL 6 (6 partial) · IN 15 (15 partial) · KS 6 (6 partial) · KY 30 (30 partial) · LA 8 (8 partial) · MA 2 (2 partial) · MD 4 (4 partial) · ME 1 (1 partial) · MI 2 (2 partial) · MN 1 (1 partial) · MO 7 (7 partial) · MS 1 (1 partial) · MT 3 (3 partial) · NC 9 (8 partial) · ND 1 (1 partial) · NE 5 (5 partial) · NH 1 (1 partial) · NJ 10 (10 partial) · NV 2 (2 partial) · NY 6 (6 partial) · OH 6 (5 partial) · OK 3 (3 partial) · PA 6 (6 partial) · RI 1 (1 partial) · SC 5 (5 partial) · SD 3 (3 partial) · TN 10 (10 partial) · TX 11 (11 partial) · UT 2 (2 partial) · VA 16 (16 partial) · VT 1 (1 partial) · WA 3 (3 partial) · WI 3 (3 partial) · WV 1 (1 partial) · WY 1 (1 partial)
 
 
 ## AL — 4 rows, 4 partial
@@ -56,7 +56,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site gives only about 1323 characters of text. CHANNELS SEARCHED for the marker words (2026-12-26): SermonAudio (marker-word searches). Only what is quoted here bears on a marker.
 - **#3130 Iglesia Reformada Gracia Eterna**, Torrance — PARTIAL 2026-12-25
   The site blocks automated reading or refuses the request.
-- **#3641 Rehoboth Reformed Church**, Cerritos — PARTIAL 2026-12-25 · flags: possibly_closed, denom_verify
+- **#3641 Rehoboth Reformed Church**, Cerritos — PARTIAL 2026-12-25 · flags: denom_verify
   Its denomination's own list (read 2026-12-25) does not show this church. A church list (faithstreet.com) names Michael Voytek as pastor since 2011 and rehobothreformedchurch.org as its site, which does not answer.
 - **#3652 Calvary Reformed Chapel**, San Joaquin County — PARTIAL 2026-12-26 · flags: city_is_county, denom_verify
   It gives its beliefs in a few basic lines. Church lists place it in the Reformed Church in America, but its own pages name no denomination, so that is not settled. CHANNELS SEARCHED for the marker words (2026-12-26): YouTube (titles only; its videos are blo…
@@ -214,14 +214,12 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6466 Westminster RP Church**, Prairie View — PARTIAL 2026-12-26 · flags: denominational_coverage, verify_stance
   The site gives only about 2053 characters of text. Its denomination's own list (read 2026-12-26) does not show this church. CHANNELS SEARCHED for the marker words (2026-12-26): YouTube (titles only; its videos are blocked here); SermonAudio (marker-word sea…
 
-## IN — 16 rows, 16 partial
+## IN — 15 rows, 15 partial
 
 - **#120 Christ Reformed Baptist Church**, New Castle — PARTIAL 2026-12-25 · flags: family_integrated
   The site blocks automated reading. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
 - **#966 Trinity Presbyterian Church**, DeMotte — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it with Rev. Stephan Van Eck. The recorded site does not answer (2026-12-25).
-- **#969 Westminster Presbyterian Church**, Vincennes — PARTIAL 2026-12-25 · flags: denom_verify
-  The recorded site does not answer (2026-12-25), and the PCA directory does not list this church.
 - **#2535 Gospel Avenue Bible Church**, Richmond — PARTIAL 2026-12-25
   The recorded site does not answer (2026-12-25).
 - **#2649 Green River Area Deaf Fellowship**, Evansville — PARTIAL 2026-12-25
@@ -412,8 +410,9 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#5395 Wicks Lane Baptist Church**, Billings — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site (wickslanebaptist.com) renders empty on 2026-12-23; directories list Wicks Lane Baptist at 1605 Bench Blvd, Billings. The Founders listing's pastor, Kevin Hullinger, is the named pastor of #5042 Providence Bible Church — whether he serves both, or …
 
-## NC — 8 rows, 8 partial
+## NC — 9 rows, 8 partial
 
+- **#1320 Grace Community Church**, Concord — UNTOUCHED · flags: corrected
 - **#3062 Providence Reformed Baptist Church**, West Jefferson — PARTIAL 2026-12-25 · flags: founders_listed
   The site blocks automated reading or refuses the request.
 - **#3111 Redemption Hill Church**, Belmont — PARTIAL 2026-12-25
@@ -522,10 +521,12 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#4890 Lindsey Chapel Baptist Church**, Eufaula — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
   Only a Facebook page is recorded.
 
-## PA — 5 rows, 5 partial
+## PA — 6 rows, 6 partial
 
 - **#1594 Nak Won Presbyterian Mission**, Dresher — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it, with no minister named. The recorded site does not answer (2026-12-25).
+- **#2102 Faith Bible Church of Fawn Grove**, Fawn Grove — PARTIAL 2026-12-25 · flags: corrected
+  The OPC's own locator (read 2026-12-25) does not list this church. An OPC history registry lists it (since 1964, at 405 North Market Street, Fawn Grove); it is not in the OPC list now.
 - **#2736 Montgomeryville Baptist Church**, East Franklin Township — PARTIAL 2026-12-25
   The site blocks automated reading or refuses the request.
 - **#4673 Grace Presbyterian Church**, Hanover — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance

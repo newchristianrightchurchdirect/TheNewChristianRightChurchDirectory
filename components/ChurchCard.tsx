@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { hasFlag } from '@/lib/record-flags'
 
 interface Church {
   id: number
@@ -13,6 +14,7 @@ interface Church {
   phone: string | null
   description: string | null
   theologicalNotes: string | null
+  recordFlag?: string | null
 }
 
 // PRIMARY axis - does the church act corporately on public questions?
@@ -41,7 +43,11 @@ interface Props {
 }
 
 export default function ChurchCard({ church, index, active, onClick }: Props) {
-  const position = POSITION[church.culturalEngagement] || POSITION.unknown
+  // "No public information found" replaces "Unverified": we searched and there was nothing to read.
+  const position =
+    church.culturalEngagement === 'unknown' && hasFlag(church.recordFlag, 'no_public_info')
+      ? { cls: 'unknown', label: 'No public info found' }
+      : POSITION[church.culturalEngagement] || POSITION.unknown
   const tags = indicators(church)
   const blurb = church.description || church.theologicalNotes || ''
 

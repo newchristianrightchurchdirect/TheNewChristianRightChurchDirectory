@@ -81,3 +81,8 @@ export function parseFlags(recordFlag: string | null | undefined) {
 export function isHeldFlag(recordFlag: string | null | undefined) {
   return parseFlags(recordFlag).some(f => f.held)
 }
+
+/** True when the row carries this flag. */
+export function hasFlag(recordFlag: string | null | undefined, key: string) {
+  return parseFlags(recordFlag).some(f => f.key === key)
+}

@@ -4,6 +4,7 @@ import { useState } from 'react'
 import dynamic from 'next/dynamic'
 import Link from 'next/link'
 import { pastorName } from '@/lib/pastor-name'
+import { hasFlag } from '@/lib/record-flags'
 
 const MapView = dynamic(() => import('@/components/MapView'), { ssr: false })
 
@@ -82,7 +83,10 @@ export default function ChurchDetail({ church }: { church: Church }) {
     setReportStatus('sent')
   }
 
-  const position = POSITION[church.culturalEngagement] || POSITION.unknown
+  const noPublicInfo = church.culturalEngagement === 'unknown' && hasFlag(church.recordFlag, 'no_public_info')
+  const position = noPublicInfo
+    ? { cls: 'unknown', label: 'No public info found' }
+    : POSITION[church.culturalEngagement] || POSITION.unknown
   const pastor = pastorName(church.leadership, church.theologicalNotes)
 
   return (
@@ -119,7 +123,13 @@ export default function ChurchDetail({ church }: { church: Church }) {
 
         {church.culturalEngagement !== 'transformationalist' && (
           <div className="listing-caveat">
-            {church.culturalEngagement === 'unknown' ? (
+            {noPublicInfo ? (
+              <>
+                <strong>No public information found.</strong> We looked for this congregation and
+                found no website or published sermons that show where it stands. This says nothing
+                about what it believes. If you know this church, use <em>Report Listing</em> below to tell us more.
+              </>
+            ) : church.culturalEngagement === 'unknown' ? (
               <>
                 <strong>Not yet classified.</strong> This congregation has not been researched
                 closely enough to say whether it meets this directory&rsquo;s standard. Its
