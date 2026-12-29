@@ -295,6 +295,8 @@ input, select, textarea { font: inherit; color: inherit; }
   inset: 0;
   background: #e9dfca;
 }
+/* Mute OpenStreetMap's colours so the markers stay the loudest thing on the map. */
+.map-tiles { filter: grayscale(0.85) sepia(0.25) brightness(1.04) contrast(0.92); }
 .map-corner {
   position: absolute;
   font-family: var(--mono);

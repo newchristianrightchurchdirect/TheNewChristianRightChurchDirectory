@@ -55,16 +55,12 @@ export default function MapView({ churches, activeId = null, onSelect, focusSing
       maxZoom: 18,
     })
 
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; OSM &middot; Carto',
-      subdomains: 'abcd',
+    // OpenStreetMap's own tiles: free and keyless. CARTO, used before, began stamping
+    // "API KEY REQUIRED" across every tile. The visible credit is a condition of use.
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       maxZoom: 19,
-    }).addTo(map)
-
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}{r}.png', {
-      subdomains: 'abcd',
-      maxZoom: 19,
-      pane: 'shadowPane',
+      className: 'map-tiles',
     }).addTo(map)
 
     mapRef.current = map
@@ -151,10 +147,10 @@ export default function MapView({ churches, activeId = null, onSelect, focusSing
 
         <div className="map-legend">
           <div className="map-legend-title">Legend</div>
-          <div className="legend-item"><span className="legend-dot" style={{ background: 'var(--oxblood)' }} />Anti-Zionist</div>
-          <div className="legend-item"><span className="legend-dot" style={{ background: 'var(--brass)' }} />Non-Zionist</div>
-          <div className="legend-item"><span className="legend-dot" style={{ background: 'var(--ink)' }} />Zionist</div>
-          <div className="legend-item"><span className="legend-dot" style={{ background: 'var(--ink-mute)' }} />Unverified</div>
+          <div className="legend-item"><span className="legend-dot" style={{ background: 'var(--oxblood)' }} />Qualifying</div>
+          <div className="legend-item"><span className="legend-dot" style={{ background: 'var(--brass)' }} />Single Issue or Limited</div>
+          <div className="legend-item"><span className="legend-dot" style={{ background: 'var(--ink)' }} />Quietist</div>
+          <div className="legend-item"><span className="legend-dot" style={{ background: 'var(--ink-mute)' }} />Unresearched</div>
         </div>
       </div>
     </section>
