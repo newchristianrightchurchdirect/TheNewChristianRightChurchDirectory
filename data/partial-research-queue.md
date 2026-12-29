@@ -62,7 +62,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   It gives its beliefs in a few basic lines. Church lists place it in the Reformed Church in America, but its own pages name no denomination, so that is not settled. CHANNELS SEARCHED for the marker words (2026-12-26): YouTube (titles only; its videos are blo…
 - **#3996 Mariposa Reformed Baptist Church**, Mariposa County — PARTIAL 2026-12-25 · flags: city_is_county
   The recorded site does not answer (2026-12-25).
-- **#4004 Portico Church**, Orange — PARTIAL 2026-12-25
+- **#4004 Portico Church**, Orange — PARTIAL 2026-12-25 · flags: possibly_closed, website_removed
   The recorded site does not answer (2026-12-25).
 - **#4883 Church of Cotati**, Cotati — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
   The recorded site does not answer (2026-12-25).
@@ -142,7 +142,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The recorded site does not answer (2026-12-25).
 - **#5976 Christ Central Presbyterian Church**, Tampa — PARTIAL 2026-12-26 · flags: denominational_coverage, verify_stance
   The PCA directory (read 2026-12-26) lists it with Rev. John K. Keen. The site gives only about 744 characters of text. CHANNELS SEARCHED for the marker words (2026-12-26): YouTube (titles only; its videos are blocked here). Only what is quoted here bears on…
-- **#5978 Christ the King Chapel**, Wesley Chapel — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
+- **#5978 Christ the King Chapel**, Wesley Chapel — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, denom_verify
   The recorded site does not answer (2026-12-25). The PCA's own directory (read 2026-12-25) does not list this church.
 - **#5992 Him Church of Orlando**, Orlando — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance
   The PCA directory (read 2026-12-25) lists it with Rev. Juseong Paek. The site blocks automated reading or refuses the request.
@@ -152,7 +152,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 
 ## GA — 13 rows, 12 partial
 
-- **#2313 Redeemer**, Atlanta — UNTOUCHED · flags: possibly_closed, website_removed
+- **#2313 Redeemer**, Atlanta — UNTOUCHED · flags: possibly_closed, website_removed, denom_verify
 - **#2433 Cornerstone Reformed Baptist Church**, Harlem — PARTIAL 2026-12-25 · flags: family_integrated, founders_listed
   The site blocks automated reading or refuses the request. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Statement on Social Justice and the Gospel (Dallas, 2018) → SOCIAL JUSTICE anti_crt.
 - **#2660 Heritage Baptist Church**, Fayetteville — PARTIAL 2026-12-25
@@ -371,7 +371,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 
 ## MN — 1 rows, 1 partial
 
-- **#1107 Christ Church**, Mankato — PARTIAL 2026-12-24 · flags: denom_verify
+- **#1107 Christ Church**, Mankato — PARTIAL 2026-12-24 · flags: denom_verify, website_removed
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only).
 
 ## MO — 7 rows, 7 partial
@@ -413,7 +413,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site blocks automated reading or refuses the request.
 - **#3435 Brookside Presbyterian Church**, Boone — PARTIAL 2026-12-25 · flags: denom_corrected, corrected
   The ARP directory (read 2026-12-25) lists it, with no minister named. The ARP directory lists no website for it.
-- **#3546 Hillside ARP Church**, Burlington — PARTIAL 2026-12-25
+- **#3546 Hillside ARP Church**, Burlington — PARTIAL 2026-12-25 · flags: denom_verify
   The site blocks automated reading or refuses the request. The ARP's own church finder (read 2026-12-25) does not list this church.
 - **#4752 Lighthouse Church**, Louisburg — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
   The site blocks automated reading or refuses the request.
@@ -431,7 +431,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 
 - **#180 Columbus First Baptist Church**, Columbus — PARTIAL 2026-12-25 · flags: founders_listed, pastor_vacant, stance_reverted
   The 2024 Nebraska statement for equal protection was signed by Rob Clay. The church has been looking for a senior pastor since 12 March 2026 (Founders job listing), so ABOLITION and CULTURE go back to unknown (rule of 2026-12-03). The church site blocks aut…
-- **#1385 Grace Reformed Church Gretna**, Gretna — PARTIAL 2026-12-25 · flags: denom_verify
+- **#1385 Grace Reformed Church Gretna**, Gretna — PARTIAL 2026-12-25 · flags: denom_verify, website_removed
   The recorded site does not answer, the PCA directory does not list it, and it shares an address with Grace Church PCA, Fremont (#1383); they were not merged, because nothing else ties them together.
 - **#4226 Aurora Evangelical Free Church**, Aurora — PARTIAL 2026-12-25
   The recorded site does not answer (2026-12-25).
@@ -451,7 +451,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site gives only about 2041 characters of text. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
 - **#1397 Calvary Presbyterian Church**, Allenwood — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it with Rev. Thomas Michael Harr Jr.. The recorded site does not answer (2026-12-25).
-- **#1408 Good News Church**, New Brunswick — PARTIAL 2026-12-25
+- **#1408 Good News Church**, New Brunswick — PARTIAL 2026-12-25 · flags: denom_verify
   The recorded site does not answer (2026-12-25).
 - **#1416 Hudson Korean Presbyterian Church**, Union City — PARTIAL 2026-12-25 · flags: denom_verify
   The site blocks automated reading.
@@ -588,7 +588,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 
 ## UT — 2 rows, 2 partial
 
-- **#1941 New Song Presbyterian Church**, Salt Lake City — PARTIAL 2026-12-23
+- **#1941 New Song Presbyterian Church**, Salt Lake City — PARTIAL 2026-12-23 · flags: denom_verify
   The site (newsong.org) does not respond on 2026-12-23 (empty render; no HTTP answer). New Song Presbyterian Church (PCA, organized 1999), Salt Lake City; the PCA succession list names Sam Wheatley as pastor 2000-2016. No current pastor found.
 - **#6352 Jordan Valley Church PCA**, West Jordan — PARTIAL 2026-12-23 · flags: denominational_coverage, verify_stance
   Jordan Valley Church (PCA; organized 2007 as Jordan Presbyterian), 3671 Old Bingham Highway, West Jordan; Westminster Confession; services translated into Spanish. (The site's missions page names supported pastors in Kenya and Hawaii — not its own staff.) Y…
