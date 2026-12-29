@@ -8491,3 +8491,56 @@ The PCA and OPC lists were read for all states (13 states were missing before). 
 ## 2026-12-29 — Batch 135: owner ruling on Jubilee Fellowship
 
 - **#6039 Jubilee Fellowship, Fairburn GA** — HIDDEN: OUT OF SCOPE by owner ruling. Its own site says it belongs to the Anglican Church in North America, which lets each diocese decide on ordaining women; the policy of its diocese was not found. <https://jubileefellowshipatl.com/>
+
+## 2026-12-29 — Batch 136: contact details for the transformationalist churches
+
+- **Method:** phone, office email and street address read from each church's own site, only when the site names the church and its town. A number shared by two churches is not used, and nothing already recorded was replaced. Of 13 churches that already had a phone, 10 matched; the three that differ (#21, #979, #3678) were left alone.
+- **#4451 Foothills Reformed Church, Winchester OH** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://foothillsreformed.org/).
+- **#29 Trinity Church Kirkland, Kirkland WA** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://trinitykirk.org/).
+- **#5405 Master’s Bible Church, Vancouver WA** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone, email (https://www.mastersbiblechurch.com/).
+- **#21 Trinity Church, Coeur d'Alene ID** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://www.trinitycda.org/).
+- **#282 Faith Orthodox Presbyterian Church, Lincoln NE** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://faithopc.com/).
+- **#36 Liberty Fellowship, Kalispell MT** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://libertyfellowshipmt.com/).
+- **#4131 Church of the King, Sacramento CA** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone, email (https://cotksac.com/).
+- **#4341 Covenanted Reformed Presbyterian Church, Prosper TX** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://www.reformedonline.com/).
+- **#28 Providence Church Lynchburg, Lynchburg VA** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://www.providencekirk.com/).
+- **#4456 First Baptist Church of Gahanna, Gahanna OH** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone, address (https://FBCGAHANNA.ORG/).
+- **#4985 Christ Church DC (Christ Kirk DC), Washington DC** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://christkirkdc.com/).
+- **#4392 CrossPointe Church, Westerville OH** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://experiencecrosspointe.church/).
+- **#3307 St. David's Reformed Church, Tomball TX** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://saintdavids.church/).
+- **#4039 East River Church, Batavia OH** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://eastriverchurch.org/).
+- **#4144 Covenant Presbyterian Church, Buford GA** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://www.covenant-presbyterian.church/).
+- **#41 Christ Church Denver, Englewood CO** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://www.christkirkdenver.church/).
+- **#46 Christ the Redeemer Church, Pella IA** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://redeemerpella.org/).
+- **#23 Reformation Covenant Church, Oregon City OR** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://reformationcovenant.org/).
+- **#4038 King's Cross Church, Moscow ID** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://www.kingscrossmoscow.com/).
+- **#4046 Fellowship Church Lubbock, Lubbock TX** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone, email (https://www.fellowshiplubbock.com/).
+- **#4528 Clearnote Church, Indianapolis IN** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone, email (https://clearnotechurch.com/).
+- **#4400 The Village Church Columbus, Columbus OH** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://villagechurchcolumbus.squarespace.com/).
+- **#4437 Dayton Avenue Baptist Church, Xenia OH** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone, email, address (https://www.daytonave.org/).
+- **#67 The Well Church, Boulder CO** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://boulderwell.org/).
+- **#60 All Saints Church, New Holland PA** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone, email (https://allsaints-church.com/).
+- **#4942 Trinity Reformed Church, South Whitley IN** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone, email (https://trinityreformed.us/).
+- **#4161 Silver City Church, Mount Sterling KY** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://www.silvercityky.com/).
+- **#4176 Grace Covenant Reformed Church, Clovis NM** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://clovisreformed.com/).
+- **#4051 Vision Community Church, Marsing ID** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://www.visioncommunity.net/).
+- **#4206 Grace Covenant Presbyterian Church, Nacogdoches TX** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://www.gcov.org/).
+- **#24 The Shepherd's Church, Chelmsford MA** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://www.theshepherds.church/).
+- **#4220 Mercy Seat Christian Church, Hartland WI** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://mercyseat.net/).
+- **#3301 St. John's Reformed Church, Friedensburg PA** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://allofchrist.org/).
+- **#3294 Christ Reformed Fellowship, Garner NC** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://christreformedfellowship.com/).
+- **#3289 Immanuel Baptist Church, Tucumcari NM** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone, email (https://ibctucumcari.org/).
+- **#3309 Reformed Bible Church in Central Virginia, Appomattox VA** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://reformedbiblechurch.net/).
+- **#4290 Christ Church Omaha, Omaha NE** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://christchurchomaha.org/).
+- **#4621 Royal Spring Chapel, Georgetown KY** — CONTACT DETAILS ADDED (2026-12-29) from its own site: address (https://www.royalspringchapel.com/).
+- **#4990 Emmanuel Church, Bothell WA** — CONTACT DETAILS ADDED (2026-12-29) from its own site: address (https://emmanuel.org/).
+- **#4455 Norton Baptist Church, Norton OH** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone, email (https://www.nortonbaptist.com/).
+- **#216 Grace Reformed Baptist Church of Elgin, Elgin OK** — CONTACT DETAILS ADDED (2026-12-29) from its own site: email (https://www.grbcelgin.com/).
+- **#4370 Calvary Bible Church, Columbus OH** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone, email, address (https://www.cbcohio.org/).
+- **#4045 Redeemer Church of South Hills, West Mifflin PA** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone, email (https://redeemercsh.org/).
+- **#4618 Reformation Church, Shelbyville KY** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://refchurch.com/).
+- **#4021 Reformation Church of Elizabeth, Elizabeth CO** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone, address (https://www.reformationchurch.com/).
+- **#4482 Christ Presbyterian Church, Grandview MO** — CONTACT DETAILS ADDED (2026-12-29) from its own site: address (https://cpc-kc.com/).
+- **#4035 By the Word Baptist Church (formerly First Baptist Church of Briar), Azle TX** — CONTACT DETAILS ADDED (2026-12-29) from its own site: phone (https://www.sermonaudio.com/solo/fbcbriar).
+- **#1744 Trinity Presbyterian Church, Spartanburg SC** — LABEL CORRECTED (2026-12-29): the same position under its standard name; nothing else changed. Stance label: socialJusticeStance anti_woke → anti_crt.
+- **#1768 Bridwell Heights Presbyterian Church, Kingsport TN** — LABEL CORRECTED (2026-12-29): the same position under its standard name; nothing else changed. Stance label: eschatology postmillennial → postmill.
