@@ -345,7 +345,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 
 - **#2685 Iglesia Bautista Biblica**, Lawrence — PARTIAL 2026-12-25
   Only a Facebook page is recorded; a podcast feed titled "Iglesia Biblica Bautista El Faro" is similar in name but not proven to be this church.
-- **#3351 Faith Orthodox Presbyterian Church**, Fall River — PARTIAL 2026-12-25 · flags: denom_verify
+- **#3351 Grace Orthodox Presbyterian Church**, Fall River — PARTIAL 2026-12-25 · flags: denom_verify
   The recorded page is only an opc.org listing, and the church is not in the current OPC locator.
 
 ## MD — 4 rows, 4 partial
