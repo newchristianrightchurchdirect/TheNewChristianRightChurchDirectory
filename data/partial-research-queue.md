@@ -1,8 +1,8 @@
 # Partial-research queue
 
-Generated 2026-12-27 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
+Generated 2026-12-29 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 272 rows — AL 4 (4 partial) · AR 6 (6 partial) · AZ 5 (5 partial) · CA 18 (18 partial) · CO 4 (4 partial) · CT 2 (2 partial) · DE 5 (5 partial) · FL 18 (17 partial) · GA 12 (12 partial) · HI 2 (2 partial) · IA 2 (1 partial) · ID 2 (2 partial) · IL 6 (6 partial) · IN 15 (15 partial) · KS 6 (6 partial) · KY 30 (30 partial) · LA 8 (8 partial) · MA 2 (2 partial) · MD 4 (4 partial) · ME 1 (1 partial) · MI 2 (2 partial) · MN 1 (1 partial) · MO 7 (7 partial) · MS 1 (1 partial) · MT 3 (3 partial) · NC 9 (8 partial) · ND 1 (1 partial) · NE 5 (5 partial) · NH 1 (1 partial) · NJ 10 (10 partial) · NV 2 (2 partial) · NY 6 (6 partial) · OH 6 (5 partial) · OK 3 (3 partial) · PA 6 (6 partial) · RI 1 (1 partial) · SC 5 (5 partial) · SD 3 (3 partial) · TN 10 (10 partial) · TX 11 (11 partial) · UT 2 (2 partial) · VA 16 (16 partial) · VT 1 (1 partial) · WA 3 (3 partial) · WI 3 (3 partial) · WV 1 (1 partial) · WY 1 (1 partial)
+**Totals:** 272 rows — AL 4 (4 partial) · AR 6 (6 partial) · AZ 5 (5 partial) · CA 18 (18 partial) · CO 4 (4 partial) · CT 2 (2 partial) · DE 5 (5 partial) · FL 18 (17 partial) · GA 13 (12 partial) · HI 2 (2 partial) · IA 2 (1 partial) · ID 2 (2 partial) · IL 6 (6 partial) · IN 15 (15 partial) · KS 6 (6 partial) · KY 30 (30 partial) · LA 8 (8 partial) · MA 2 (2 partial) · MD 4 (4 partial) · ME 1 (1 partial) · MI 2 (2 partial) · MN 1 (1 partial) · MO 7 (7 partial) · MS 1 (1 partial) · MT 3 (3 partial) · NC 8 (7 partial) · ND 1 (1 partial) · NE 5 (5 partial) · NH 1 (1 partial) · NJ 10 (10 partial) · NV 2 (2 partial) · NY 6 (6 partial) · OH 6 (5 partial) · OK 3 (3 partial) · PA 6 (6 partial) · RI 1 (1 partial) · SC 5 (5 partial) · SD 3 (3 partial) · TN 10 (10 partial) · TX 11 (11 partial) · UT 2 (2 partial) · VA 16 (16 partial) · VT 1 (1 partial) · WA 3 (3 partial) · WI 3 (3 partial) · WV 1 (1 partial) · WY 1 (1 partial)
 
 
 ## AL — 4 rows, 4 partial
@@ -152,8 +152,9 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site gives only about 1134 characters of text.
 - **#6438 Tampa Bible Presbyterian Church**, Tampa — UNTOUCHED · flags: denominational_coverage, website_removed
 
-## GA — 12 rows, 12 partial
+## GA — 13 rows, 12 partial
 
+- **#2313 Redeemer**, Atlanta — UNTOUCHED · flags: possibly_closed, website_removed
 - **#2433 Cornerstone Reformed Baptist Church**, Harlem — PARTIAL 2026-12-25 · flags: family_integrated, founders_listed
   The site blocks automated reading or refuses the request. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Statement on Social Justice and the Gospel (Dallas, 2018) → SOCIAL JUSTICE anti_crt.
 - **#2660 Heritage Baptist Church**, Fayetteville — PARTIAL 2026-12-25
@@ -410,7 +411,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#5395 Wicks Lane Baptist Church**, Billings — PARTIAL 2026-12-23 · flags: added_via_crosscheck, verify_stance, founders_listed
   The site (wickslanebaptist.com) renders empty on 2026-12-23; directories list Wicks Lane Baptist at 1605 Bench Blvd, Billings. The Founders listing's pastor, Kevin Hullinger, is the named pastor of #5042 Providence Bible Church — whether he serves both, or …
 
-## NC — 9 rows, 8 partial
+## NC — 8 rows, 7 partial
 
 - **#1320 Grace Community Church**, Concord — UNTOUCHED · flags: corrected
 - **#3062 Providence Reformed Baptist Church**, West Jefferson — PARTIAL 2026-12-25 · flags: founders_listed
@@ -421,8 +422,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The ARP directory (read 2026-12-25) lists it, with no minister named. The ARP directory lists no website for it.
 - **#3546 Hillside ARP Church**, Burlington — PARTIAL 2026-12-25
   The site blocks automated reading or refuses the request. The ARP's own church finder (read 2026-12-25) does not list this church.
-- **#4684 Heritage Bible Fellowship**, Eastover — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
-  The site gives only about 862 characters of text. Its SermonAudio page gives this address and Sunday service at 11:00; it has no statement on the markers. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is qu…
 - **#4752 Lighthouse Church**, Louisburg — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, family_integrated
   The site blocks automated reading or refuses the request.
 - **#5798 First Korean Presbyterian Church  (샬롯제일장로교회)**, Charlotte — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, pastor_vacant
