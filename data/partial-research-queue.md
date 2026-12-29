@@ -453,7 +453,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The PCA directory (read 2026-12-25) lists it with Rev. Thomas Michael Harr Jr.. The recorded site does not answer (2026-12-25).
 - **#1408 Good News Church**, New Brunswick — PARTIAL 2026-12-25 · flags: denom_verify
   The recorded site does not answer (2026-12-25).
-- **#1416 Hudson Korean Presbyterian Church**, Union City — PARTIAL 2026-12-25 · flags: denom_verify
+- **#1416 Hudson Korean Presbyterian Church**, Union City — PARTIAL 2026-12-25 · flags: denom_verify, website_removed
   The site blocks automated reading.
 - **#1427 Redentor Presbyterian Church**, South River — PARTIAL 2026-12-25
   The PCA directory (read 2026-12-25) lists it with Rev. Williamys Lopes. The site gives only about 613 characters of text.
