@@ -8487,3 +8487,7 @@ The PCA and OPC lists were read for all states (13 states were missing before). 
 - **#461 Grace Covenant Church, Vista CA** — WEBSITE CHECKED (2026-12-29): a 2023 seminary list gives gccvista.com, but that address now sells property in the Gulf, so it is not recorded.
 - **#2157 Bethel Reformed, Fredericksburg VA** — STILL OPC IN 2023 (2026-12-29): the report of the 89th OPC General Assembly names Andrew Miller of Bethel Reformed, Fredericksburg (https://opc.org/GA/89th_GA_rpt.html). It has gone from the list since then; why is not known.
 - **Method tried on the 233 rows without a website:** likely web addresses were guessed for all of them; six pages named the right town and all six belonged to something else (a plumber, a print shop, a computer firm, a Lutheran, a Pentecostal and a non-matching church), so none was used. Ten web searches settled nothing. The OPC registry (<https://opc.ulsterworldly.com/congregations/>, data to about 2016) was read for the 31 OPC rows.
+
+## 2026-12-29 — Batch 135: owner ruling on Jubilee Fellowship
+
+- **#6039 Jubilee Fellowship, Fairburn GA** — HIDDEN: OUT OF SCOPE by owner ruling. Its own site says it belongs to the Anglican Church in North America, which lets each diocese decide on ordaining women; the policy of its diocese was not found. <https://jubileefellowshipatl.com/>
