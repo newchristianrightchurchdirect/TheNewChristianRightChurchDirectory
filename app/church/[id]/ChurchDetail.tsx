@@ -87,14 +87,20 @@ export default function ChurchDetail({ church }: { church: Church }) {
   const position = noPublicInfo
     ? { cls: 'unknown', label: 'No public info found' }
     : POSITION[church.culturalEngagement] || POSITION.unknown
+  const approximateLocation = hasFlag(church.recordFlag, 'location_approximate')
   const pastor = pastorName(church.leadership, church.theologicalNotes)
 
   return (
     <div>
       {church.latitude != null && church.longitude != null && (
         <div style={{ height: '32vh', minHeight: 240, position: 'relative', borderBottom: '1px solid var(--ink)' }}>
-          <MapView churches={[church]} focusSingle />
+          <MapView churches={[church]} focusSingle singleZoom={approximateLocation ? 10 : 13} />
         </div>
+      )}
+      {approximateLocation && (
+        <p style={{ margin: '8px 16px 0', textAlign: 'center', fontSize: 13, color: 'var(--ink-mute)' }}>
+          Approximate location. We know the town but not the street address.
+        </p>
       )}
 
       <article className="page-wrap" style={{ maxWidth: 820 }}>

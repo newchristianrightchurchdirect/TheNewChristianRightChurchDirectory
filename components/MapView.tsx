@@ -32,9 +32,11 @@ interface MapViewProps {
   /** Centre the map on the congregation when exactly one is shown (the church detail page).
    *  Off by default so the directory keeps its national view while filtering. */
   focusSingle?: boolean
+  /** Zoom used with focusSingle. Lower it when the position is only the town. */
+  singleZoom?: number
 }
 
-export default function MapView({ churches, activeId = null, onSelect, focusSingle = false }: MapViewProps) {
+export default function MapView({ churches, activeId = null, onSelect, focusSingle = false, singleZoom = 13 }: MapViewProps) {
   const containerRef = useRef<HTMLDivElement>(null)
   const mapRef = useRef<L.Map | null>(null)
   const markersRef = useRef<Record<number, L.Marker>>({})
@@ -113,9 +115,9 @@ export default function MapView({ churches, activeId = null, onSelect, focusSing
 
     if (focusSingle && withCoords.length === 1) {
       const only = withCoords[0]
-      map.setView([only.latitude!, only.longitude!], 13)
+      map.setView([only.latitude!, only.longitude!], singleZoom)
     }
-  }, [churches, focusSingle])
+  }, [churches, focusSingle, singleZoom])
 
   useEffect(() => {
     Object.entries(markersRef.current).forEach(([id, m]) => {
