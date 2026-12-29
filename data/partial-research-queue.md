@@ -2,7 +2,7 @@
 
 Generated 2026-12-29 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 260 rows — AL 4 (4 partial) · AR 6 (6 partial) · AZ 5 (5 partial) · CA 17 (17 partial) · CO 4 (4 partial) · CT 2 (2 partial) · DE 5 (5 partial) · FL 18 (17 partial) · GA 13 (12 partial) · HI 2 (2 partial) · IA 2 (1 partial) · ID 2 (2 partial) · IL 6 (6 partial) · IN 15 (15 partial) · KS 5 (5 partial) · KY 30 (30 partial) · LA 8 (8 partial) · MA 2 (2 partial) · MD 4 (4 partial) · ME 1 (1 partial) · MI 1 (1 partial) · MN 1 (1 partial) · MO 7 (7 partial) · MS 1 (1 partial) · MT 3 (3 partial) · NC 7 (7 partial) · ND 1 (1 partial) · NE 5 (5 partial) · NH 1 (1 partial) · NJ 8 (8 partial) · NV 2 (2 partial) · NY 6 (6 partial) · OH 6 (5 partial) · OK 2 (2 partial) · PA 4 (4 partial) · SC 5 (5 partial) · SD 3 (3 partial) · TN 10 (10 partial) · TX 11 (11 partial) · UT 2 (2 partial) · VA 15 (15 partial) · VT 1 (1 partial) · WA 2 (2 partial) · WI 3 (3 partial) · WV 1 (1 partial) · WY 1 (1 partial)
+**Totals:** 259 rows — AL 4 (4 partial) · AR 6 (6 partial) · AZ 5 (5 partial) · CA 17 (17 partial) · CO 4 (4 partial) · CT 2 (2 partial) · DE 5 (5 partial) · FL 18 (17 partial) · GA 13 (12 partial) · HI 2 (2 partial) · IA 2 (1 partial) · ID 2 (2 partial) · IL 6 (6 partial) · IN 15 (15 partial) · KS 5 (5 partial) · KY 30 (30 partial) · LA 8 (8 partial) · MA 2 (2 partial) · MD 4 (4 partial) · ME 1 (1 partial) · MI 1 (1 partial) · MN 1 (1 partial) · MO 7 (7 partial) · MS 1 (1 partial) · MT 3 (3 partial) · NC 7 (7 partial) · ND 1 (1 partial) · NE 5 (5 partial) · NH 1 (1 partial) · NJ 8 (8 partial) · NV 2 (2 partial) · NY 6 (6 partial) · OH 6 (5 partial) · OK 2 (2 partial) · PA 4 (4 partial) · SC 5 (5 partial) · SD 3 (3 partial) · TN 9 (9 partial) · TX 11 (11 partial) · UT 2 (2 partial) · VA 15 (15 partial) · VT 1 (1 partial) · WA 2 (2 partial) · WI 3 (3 partial) · WV 1 (1 partial) · WY 1 (1 partial)
 
 
 ## AL — 4 rows, 4 partial
@@ -540,14 +540,12 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#3635 First Reformed Church**, Herreid — PARTIAL 2026-12-23 · flags: denom_corrected, corrected
   The row's website is a Facebook page (herreidreformed), which cannot be read from here.
 
-## TN — 10 rows, 10 partial
+## TN — 9 rows, 9 partial
 
 - **#2379 Antioch Baptist Church**, Munford — PARTIAL 2026-12-25
   No website is on record.
 - **#2585 Grace Church**, Smyrna — PARTIAL 2026-12-25 · flags: founders_listed
   The site blocks automated reading or refuses the request.
-- **#2598 Grace Community Church**, Maryville — PARTIAL 2026-12-25 · flags: founders_listed
-  The site blocks automated reading or refuses the request. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; …
 - **#2753 New Life Baptist Church**, Collinwood — PARTIAL 2026-12-25
   The site blocks automated reading or refuses the request.
 - **#3049 The Rock Reformed Baptist Church**, Dover — PARTIAL 2026-12-25
