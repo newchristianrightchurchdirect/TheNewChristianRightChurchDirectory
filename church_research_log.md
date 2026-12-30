@@ -9876,3 +9876,87 @@ marq@christcovenantc.com cannot work, the part after the @ no longer exists.
   - #4990 Emmanuel Church, Bothell WA: no position change.
     OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Jerry Owen, "The Word of Light" (6 Dec 2026): Christians should want to spread their culture, first "by preaching the good news", then "we're going to persuade, and then we're going to legislate" against evils such as child sacrifice. He also calls Jesus "the true Israel" (13 Dec); the modern state is not mentioned.
     Recordings: "Peace on Earth, Good Will to Men" (13 Dec 2026); "The Word of Light" (06 Dec 2026).
+
+## 2026-12-30 — Batch 145: churches' own sermons and podcasts transcribed and read
+
+  - #23 Reformation Covenant Church, Oregon City OR: theonomy sympathetic → theonomic.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 1 recording(s) looked at. The church's own podcast "More Bible" (8 Sep 2026) presents its Sunday school class on the "pillars of Christian reconstruction", taken from a pamphlet the church itself wrote almost 40 years ago: God's sovereignty in redemption, in the law of God, in revelation, and in the end times (postmillennialism). The hosts commend Rushdoony and Bahnsen, want Old Testament penal laws applied "wisely" rather than word for word, and prefer "Christian imperialism" to "Christian nationalism" because Christ is emperor of the whole world.
+    Positions set from this: theonomy sympathetic → theonomic.
+    Recordings: "Christian Reconstruction" (08 Sep 2026).
+  - #25 Providence Church Pensacola, Pensacola FL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 1 recording(s) looked at. Video outside Pensacola's last abortion clinic (13 Mar 2020): the associate pastor says they reported it to the state for performing abortions without a license, which closed it for about a year and a half. He asks people to pray that Florida "would not simply regulate abortion" but "declare abortion to be illegal murder". This leans toward abolition, but it does not reject step-by-step laws, so the record stays.
+    Recordings: "Praying for an end to abortion in our state." (13 Mar 2020).
+  - #2758 North Athens Baptist Church, Athens TN: sexualityStance unknown → traditional.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 5 recording(s) looked at. Sermon on Romans 1:24-27 (15 Mar 2020): sex belongs only in "a monogamous heterosexual marriage", homosexuality for either sex "goes against God's intention and creation", and widespread homosexuality "is the judgment of God", not merely a cause of judgment to come.
+    Positions set from this: sexualityStance unknown → traditional.
+    Recordings: "God Gave Them Up Romans 1:24-27" (15 Mar 2020).
+  - #1296 Covenant Reformed Presbyterian Church, Burlington NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Six recordings checked (2020-2026), mostly the church's sermon-discussion podcast. On Romans 11 (29 Jul 2026) the hosts discuss a future revival before Christ's one return. On Ephesians 2 (16 Jul 2020) they say the Jew-Gentile wall is not mainly about race but that racial pride is a sin to repent of. No statement on Christian nationalism or critical race theory.
+    Recordings: "Romans 11:11–32 "All Israel Will Be Saved"" (29 Jul 2026); "Episode 15: Brought Near by the Blood (Ephesians 2:11-13)" (16 Jul 2020).
+  - #566 Presbyterian Church of Manchester, Manchester CT: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Three recent undated sermons from its own site checked; they are straight expositions (Christ's return, the church as bride). Nothing on the positions still missing.
+  - #611 Coral Ridge Presbyterian Church, Ft. Lauderdale FL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 5 recording(s) looked at. Pastor Rob Pacienza preaches openly on public questions: a sermon calls Marxism "an atheistic and materialistic worldview", another says companies are forced to adopt "woke ideologies", and the abortion sermon says "no one has any right to take that life away". He also says "we're not dispensationalists, praise be to God. We're covenantal." These match the record.
+    Recordings: "Politics and the Kingdom of God, Part 6 | Religious Liberty | Rob Pacienza" (21 Oct 2024); "Our Good, His Glory: Part 1 | Psalm 19:7-14; Matthew 5:17 | Rob Pacienza" (27 Jan 2025); "Politics and the Kingdom of God, Part 7 | The Sanctity of Human Life | Rob Pacienza" (04 Nov 2024); "Stronghold : Marxism | Destroying Strongholds | Rob Pacienza" (25 Oct 2026).
+  - #2355 Branch Of Hope, Torrance CA: genderStance unknown → complementarian.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Pastor Paul Viggiano (radio talk, 10 May 2018) explains why the church has no women pastors or elders, quoting Paul that a woman should not teach or have authority over a man. On women as presidents or governors he says he is "not as adamant", so this is recorded as complementarian and not patriarchal. On abortion (7 Aug 2022) he says "there should be a change in the law", without saying which kind of law.
+    Positions set from this: genderStance unknown → complementarian.
+    Recordings: "Biblical Distinctions for Men and Women in Ministry" (10 May 2018); "S3EP11 Pastor Paul Discusses Roe vs. Wade" (07 Aug 2022).
+  - #4561 Christ the King Church, Ft Thomas KY: eschatology unknown → amill; zionistStance unknown → no.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Pastor Michael Clary (31 May 2026): "I'm all-millennial". He warns of "two ditches": Christian Zionism on one side and hatred of Jews on the other. Scripture does not require loyalty to the state of Israel, though he expects a future mercy for Jewish people. On God's law (8 Sep 2024) he teaches that the "general equity", the principle behind Old Testament laws, still applies; he does not call for those laws in civil courts there. A 14 Sep 2025 sermon holds up Charlie Kirk as a courageous example.
+    Positions set from this: eschatology unknown → amill; zionistStance unknown → no.
+    Recordings: "All Israel Will Be Saved | Sun, 31 May 2026"; "The Courageous Example of Charlie Kirk | Sun, 14 Sep 2025"; "God's Judgement and God's Law | Sun, 8 Sep 2024".
+  - #16 Refuge Church, Ogden UT: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 5 recording(s) looked at. Podcast (24 May 2019): the pastors reject abortion exceptions for rape, incest and the mother's life. Sermon (8 May 2022): the church holds both infant-baptism and believer's-baptism members, and explains how they stay together. Nothing heard on Federal Vision.
+    Recordings: "Abortion Exceptions?" (24 May 2019); "Second Stone: Baptismal Catholicity" (08 May 2022).
+  - #20 King's Way Reformed Church, Prescott AZ: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Podcast (24 Dec 2026) argues against competitive sports for women while accepting basic self-defense training. Sermon (18 Jun 2025), given days after Israel struck Iran, rejects the view that ethnic Jews are God's chosen people today. Both match the record.
+    Recordings: "The Biblical Case Against Women's Sports and Internet Whores" (24 Dec 2026); "How Should Christians View Israel?" (18 Jun 2025).
+  - #26 Holy Trinity Reformed Church, Concord NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Sermon on Romans 13 (22 Nov 2020) says misreading that chapter has led Christians to endorse socialism and unnecessary wars and to turn a blind eye to abortion. Matches the record.
+    Recordings: "Sermons & Media — Holy Trinity Reformed Church ~ 2020.11.22+The+Government+&+God_s+Pe.mp3".
+  - #1383 Grace Church PCA, Fremont NE: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 5 recording(s) looked at. Five sermons checked (2021-2024). On 1 Peter 2 (2 Oct 2024) the pastor teaches submission to government "whether good or wicked". Nothing on Christian nationalism or critical race theory.
+    Recordings: "1 Peter 2:13-17" (02 Oct 2024).
+  - #3247 Ekklesia of Grand Blanc, Grand Blanc MI: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 4 recording(s) looked at. Four more recordings checked (Nov 2025 - Aug 2026). After Charlie Kirk's killing (21 Sep 2025) a pastor called him a man who "believed and trusted in Jesus Christ" and criticized the social justice movement's "white guilt". The church also runs a "Word & World" series on current issues, such as artificial intelligence (10 Aug 2026).
+    Recordings: "Word & World: Artificial Intelligence" (10 Aug 2026); "Sunday Sermon: The Graceless Gospel and the Response to Charlie Kirk’s Assassination" (21 Sep 2025).
+  - #279 Parish Presbyterian Church, Franklin TN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Its podcast feed still lists 487 episodes, but the audio files are no longer online: every one tried on 30 Dec 2026, from 2016 to 2026, gave "not found". Nothing could be heard.
+  - #5701 First Baptist Church of Pollock, Pollock LA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Only three recordings checked, one of them by a Gideons guest speaker. The two by the church are on Genesis 49 and touch none of the missing positions.
+  - #4161 Silver City Church, Mount Sterling KY: sexualityStance unknown → traditional; genderStance unknown → complementarian.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Sunday school on civil government (9 Nov 2026): the teacher says a mother who had an abortion should "go to prison, she murdered her", which fits the abolitionist record. Another class (4 Oct 2026) teaches that Israel's civil laws expired but their underlying principle still applies. The Titus 2 sermon on women (6 Nov 2022) teaches wives to submit and to manage the home, and rejects feminism and the "transgender revolution". The church now teaches through the Westminster Confession.
+    Positions set from this: sexualityStance unknown → traditional; genderStance unknown → complementarian.
+    Recordings: "Sermon: Titus 2 (Women)" (06 Nov 2022); "Sunday School: WCF 23.1-23.4 — Of the Civil Magistrate" (09 Nov 2026); "Sunday School: WCF 19.1-19.4 — The Three Kinds of Law and the Principle of General Equity" (04 Oct 2026).
+  - #30 Tri-City Covenant Church, Somersworth NH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Three recordings from Nov 2025 checked. One laments that churches did not unite on common ground such as abortion and the family, while still calling the differences with Rome serious. Nothing that changes the record.
+    Recordings: "Audio & Video | Tri-City Covenant Church ~ 11-2-25-WS-Jay-MacDougall.mp3".
+  - #4931 Trinity Reformed Church, Columbus GA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 1 recording(s) looked at. Only one sermon found on its site (22 Mar 2026, Genesis 18). It touches none of the missing positions.
+  - #4891 Redeemer Church Lynnwood, Lynnwood WA: eschatology unknown → postmill; zionistStance unknown → no; genderStance unknown → complementarian; sexualityStance unknown → traditional.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. The pastor calls himself "a solid post-millennialist" (21 Jan 2024) and denies that the modern state of Israel or a return of the Jews has to come before the end. "Women cannot be pastors or elders or deacons", and women should not fight in wars (21 Apr 2024). The same sermon rejects transgender claims and wants marriage and children celebrated. In a 27 Sep 2026 sermon he describes a loud street-preaching group that says on its website it hates Federal Vision, and says "they are not our buddies"; he does not state his own view of Federal Vision there.
+    Positions set from this: eschatology unknown → postmill; zionistStance unknown → no; genderStance unknown → complementarian; sexualityStance unknown → traditional.
+    Recordings: "The Theater of God's Glory - The Forgiven Life Is a Holy Life" (27 Sep 2026); "He Made Man Male and Female - He Made Man Male and Female" (21 Apr 2024); "Israel is a Chosen Nation - The True Israel of God" (14 Jan 2024); "Israel is a Nation of Faith, Not Flesh - The True Israel of God" (21 Jan 2024).
+  - #3251 Christ Church Branchville, Odenville AL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Three July 2025 sermons on 2 Corinthians checked. The church speaks of bringing "the kingdom of God to earth", but takes no stand on the missing positions there.
+    Recordings: "Sermon 2025-07-27 “Yoked Together”" (27 Jul 2025).
+  - #4984 Christ Covenant Reformed Church, Chesapeake VA: zionistStance unknown → no.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 1 recording(s) looked at. Only one sermon found on its site (Matthew 8-9, undated). It teaches one covenant of grace for Jew and Gentile, calls Jesus "the true Israel" and his disciples "the new Israel", and rejects dispensational theology.
+    Positions set from this: zionistStance unknown → no.
+    Recordings: "audio.mp3".
+  - #4146 Crossroads Church of Dunwoody, Dunwoody GA: genderStance unknown → complementarian.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Chris Lind (27 Mar 2022) sums up church leadership as "multiple male elders" and "multiple male deacons", and on 18 Jun 2023 tells women to "submit to a male spiritual authority in all of life". He says women may lead at home only until such a man is there.
+    Positions set from this: genderStance unknown → complementarian.
+    Recordings: "Isaiah 11:10" (18 Jun 2023); "Christian Leadership – Titus 2" (27 Mar 2022).
+  - #3948 Manasquan Reformed Bible Church, Manasquan NJ: socialJusticeStance unknown → anti_crt.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Sermon of 22 Nov 2026 warns: "Beware of Satan's peddling of his falsehoods" through words like "social justice" and "equity" that "seem to be so good".
+    Positions set from this: socialJusticeStance unknown → anti_crt.
+    Recordings: "Weekly Sermons | Manasquan Reformed Bible Church ~ MI11-22-26M.mp3".
+  - #4198 Christ Presbyterian Church, Knoxville TN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. The podcast only has older sermons by a former preacher, Mike Pasarilla (2016). One warns parents against relying on public schools and urges support for Christian education. Nothing recent from the present pastor was found, so no position was set.
+    Recordings: "Saving, Seeing, Serving: Two Choices" (03 Apr 2016).
+  - #4397 Sacred Mission Church, Mason OH: zionistStance unknown → no.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Sermon on Romans 11 (1 Aug 2021) says "all Israel" means "the true Israel, those of faith, not flesh", and that the promises belong to Christ and those in him. Sermon on Romans 13 (29 Aug 2021) says rulers must apply God's ethic and not their own, but also tells members not to live in resistance to government or to dress up candidates as Christians.
+    Positions set from this: zionistStance unknown → no.
+    Recordings: "The Mystery of Israel" (01 Aug 2021); "A Gospel Centered Relationship with the Government" (29 Aug 2021).
