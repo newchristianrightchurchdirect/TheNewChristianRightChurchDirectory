@@ -9804,3 +9804,75 @@ marq@christcovenantc.com cannot work, the part after the @ no longer exists.
     OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Catechism class on the Federal Vision (1 Nov 2026): it leads to being "Pelagian at worst or semi-Pelagian at best". "Not All Israel is Israel" (June 2025): 1948 did not fulfil Zechariah 10, today's Israel is an "apostate nation", and God's favor comes through repentance from homosexuality and abortion. "R2K & Theocracy" (Sep 2026), working through a book against two-kingdoms theology: "we live in a theocracy no matter what government we're in", and the separation of church and state is biblical but not "the separation of Christ and state".
     Positions set from this: federalVision unknown → critical; zionistStance unknown → no; theonomy unknown → sympathetic; christianNationalism unknown → sympathetic; sexualityStance unknown → traditional.
     Recordings: "Federal Vision Part 3 - 11/1/26 Catechism class" (01 Nov 2026); "Not All Israel is Israel - 6-22-25 Sermon" (24 Jun 2025); "R2K & Theocracy" (01 Sep 2026).
+
+## 2026-12-30 — Batch 144: churches' own sermons and podcasts transcribed and read
+
+  - #3241 American Reformation Church, West Melbourne FL: genderStance complementarian → patriarchal.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Rusty Thomas, Father's Day message (June 2023): "God Almighty established Christianity as a patriarchal religion", and before the fall "patriarchy was God's standard for all human government". Introducing his book on the kingdom (Aug 2025) he says he was raised a dispensationalist and no longer sees it as the orthodox view; he does not name his millennial position, so that stays unknown. Talk with Derin Stidd (Mar 2024) traces critical race theory and feminism to Gramsci. Jason Storms (July 2024) warns that state abortion amendments shut the door on equal protection laws.
+    Positions set from this: genderStance complementarian → patriarchal.
+    Recordings: "Enshrining Abortion in State Constitutions: Interview with Jason Storms" (15 Jul 2024); "When the Kingdom Introduction" (13 Aug 2025); "Father’s Day Message" (12 Jun 2023); "Gramsci & Social Justice with Past. Derin Stidd" (18 Mar 2024).
+  - #3289 Immanuel Baptist Church, Tucumcari NM: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. "Prophecy 101" lessons (Nov 2026) argue against dispensationalism: Satan is bound now (Revelation 20), and Daniel's 70 weeks run as one 490-year period with no gap and no future seven-year tribulation. Gordan Runyan also calls death taxes on families a government attack on the household (Jan 2026). Israel as a nation is not discussed, so that stays unknown.
+    Recordings: "Prophecy 101: Revelation 20" (20 Nov 2026); "Prophecy 101: Daniel's 70 Weeks" (04 Nov 2026); "Levirate Marriage and the Government's Hatred of Family" (12 Jan 2026).
+  - #18 Christ Church, Moscow ID: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Doug Wilson, "What it Means to be Genuinely Pro-Life" (5 May 2019), raises "should we be incrementalists or abolitionists?" and leaves it for another day, but criticises politicians who allow exceptions for rape or incest. Jared Longshore's "Postmillennialism for Such a Time as This" (Apr 2023) confirms the end-times view.
+    Recordings: "Postmillennialism for Such a Time as This" (23 Apr 2023); "What it Means to be Genuinely Pro-Life" (05 May 2019).
+  - #64 Whitleyville Reformation Church, Whitleyville TN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. The sermon files tried on the church's site give no sound (30 Dec 2026).
+  - #3 Apologia Church, Mesa AZ: genderStance complementarian → patriarchal.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Jeff Durbin, "Dangerous Women" (16 Mar 2026): the husband leads and the wife submits, and it is a sign of judgment when women rule a city, state or nation; "God condemns that". On Christian nationalism (sermon posted Mar 2022) he was not sure what the term means, but if it means "trying to make every nation Christian, then my answer... is duh".
+    Positions set from this: genderStance complementarian → patriarchal.
+    Recordings: "Why We Believe - Abortion is Murder" (7 Mar 2022 ); "Dangerous Women" (16 Mar 2026).
+  - #4048 Hope Fellowship, Gatesville NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. The pastor preaches the "dominion mandate" as the basis for work (Apr 2024), praises abortion abolitionists for their street witness and joined about 300 people at a campus outreach in Charlotte (Sep 2024), and says "Jesus is an abolitionist of all injustice". After Charlie Kirk's killing (Sep 2025) he prayed that evildoers "would fear the sword of the civil magistrate".
+    Recordings: "Iryna & Charlie Kirk - How We Got Here" (15 Sep 2025); "God Visits the Earth - How to Subdue the Earth and Take Dominion | Psalm 65" (09 Apr 2024); "The Kingdom Comes to Thessalonica | Acts 17:1-9" (30 Sep 2024); "Oh How I Love Your Law! | Part 3 | Matt. 5:17-26" (01 Apr 2025).
+  - #3771 Syracuse Reformed Presbyterian Church, City of Syracuse NY: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. The recordings in its feed are from 2015-2016 and are ordinary Bible teaching; nothing that adds a position.
+  - #4621 Royal Spring Chapel, Georgetown KY: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. "Whole Truth" podcast (Michael Thiessen, Dec 2026) has a series on pornography, asking why it is legal and pointing to the 1873 Comstock Act as law built on Christian morals. He says they know a state senator in town personally and value that access.
+    Recordings: "Why Is Porn Legal? | THE TRUTH ABOUT PORNOGRAPHY III (Episode 5)" (11 Dec 2026).
+  - #4985 Christ Church DC (Christ Kirk DC), Washington DC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Brooks Potteiger (27 Dec 2026) urges family worship and says colonial magistrates "understood the importance of family worship more than the church does today", while adding he does not want officials checking on people's devotions. Nothing that adds a position.
+    Recordings: "Brooks Potteiger; Liturgies Build Legacies (Proverbs 13:11, Luke 4:16)" (27 Dec 2026).
+  - #4392 CrossPointe Church, Westerville OH: theonomy unknown → non_theonomic; christianNationalism unknown → critical; socialJusticeStance unknown → anti_crt.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. "The Keys and the Sword" (21 June 2023) teaches against theonomy and Christian nationalism: they "cannot work" because they look to a ruler to be "what only Jesus can be". "The god of Social Justice" (Sep 2021) says the movement and critical race theory are rooted in cultural Marxism. "A Biblical View of Israel" (June 2025) explains covenant and dispensational views side by side, says Israel has a right to exist and defend itself, but that events there are "not a sign" of Christ's return; the teacher does not choose a side, so Israel and end times stay unknown.
+    Positions set from this: theonomy unknown → non_theonomic; christianNationalism unknown → critical; socialJusticeStance unknown → anti_crt.
+    Recordings: "A Biblical View of Israel | Thu, 26 Jun 2025"; "The Keys and the Sword | Wed, 21 Jun 2023"; "The god of Social Justice | Wed, 08 Sep 2021".
+  - #3307 St. David's Reformed Church, Tomball TX: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Sermons on Exodus (Dec 2026) teach "a new people of God with Jews and Gentiles united together in one covenant". Nothing said on the modern state of Israel or the other open positions.
+    Recordings: "Home |  St. David's Reformed Church ~ Adam-McIntosh_Dec13-2026_Exodus31.mp3".
+  - #2543 Grace Baptist Church, Cape Coral FL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 1 recording(s) looked at. The recording link found on its site gave no sound (30 Dec 2026).
+  - #4050 First Baptist Church of Beggs, Beggs OK: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Sermons on marriage ("Home Defense") and on money (May 2026) from Proverbs; nothing that adds a position.
+    Recordings: "A Sure Snare: How Financial Decisions Can Ruin Households" (24 May 2026); "Home Defense: A Good Marriage and a Good Marriage Bed" (03 May 2026).
+  - #67 The Well Church, Boulder CO: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Chase Davis, "Dominion in Marriage" (Apr 2023), teaches the husband as head and ties egalitarianism to transgenderism, which supports the record. "Racism and the Imago Dei" (14 June 2020), after George Floyd's death, says "the church should be anti-racist" and quotes Tony Evans; it does not endorse critical race theory, so that position stays unknown.
+    Recordings: "Dominion in Marriage" (30 Apr 2023); "Racism and the Imago Dei" (14 Jun 2020).
+  - #2477 Faith Baptist Church, Longview TX: sexualityStance unknown → traditional; genderStance unknown → complementarian.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Lessons through the 1689 Confession (Sep 2025): marriage is between one man and one woman and this binds everyone, the husband is head of the wife, and Christians in office should refuse orders contrary to God's word. The lesson also praises Baptist forefathers who, unlike the Anabaptists, let Christians hold public office.
+    Positions set from this: sexualityStance unknown → traditional; genderStance unknown → complementarian.
+    Recordings: "The 1689 Confession: Chapter Twenty-Four | Civil Government" (14 Sep 2025); "The 1689 Confession: Chapter Twenty-Five | Marriage" (21 Sep 2025).
+  - #1768 Bridwell Heights Presbyterian Church, Kingsport TN: socialJusticeStance unknown → anti_crt.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Patrick Hines (Mar 2021) says he told his church critical race theory is "a doctrine of demons" that "needs to be rejected", and calls dispensationalism unbiblical. He also criticises Moscow, Idaho as "federal visionism 101", which supports the record.
+    Positions set from this: socialJusticeStance unknown → anti_crt.
+    Recordings: "Covenant Theology - Part 01" (09 Mar 2021); "Christianity & Progressivism - Part 3" (17 Mar 2021).
+  - #4942 Trinity Reformed Church, South Whitley IN: zionistStance unknown → no.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. "The King of Israel" (8 Mar 2026): the modern state "is not in covenant with God", and the true Israel is "all of those who trust in Christ as King". "O Kings, Be Wise" (26 June 2022), two days after Roe fell, calls on Indiana's legislators "to abolish abortion".
+    Positions set from this: zionistStance unknown → no.
+    Recordings: "The King of Israel — John 12:9–19" (08 Mar 2026); "O Kings, Be Wise — Psalm 2:10-12" (26 Jun 2022).
+  - #4290 Christ Church Omaha, Omaha NE: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Recent sermons (Oct 2026) on Nehemiah and John; nothing that adds a position.
+    Recordings: "Exposing Sin" (04 Oct 2026).
+  - #60 All Saints Church, New Holland PA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Has a class series on the Federal Vision (May 2026) that explains it favorably, and a lesson on the sixth commandment (July 2023) that speaks of a "post-millennial, long march back through the institutions" and warns that critical race theory groups have taken over charities. Both support the record.
+    Recordings: "07 The Sixth Commandment" (23 Jul 2023); "08 – Federal Vision and Union with Christ Part 2" (10 May 2026).
+  - #28 Providence Church Lynchburg, Lynchburg VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Sermon of 20 Dec 2026 says a "great Christian prince" laying down Christian laws will not fix everything; lasting change comes through the gospel, and "we believe that the nations will be discipled". This is a caution, not a rejection, so the record stays.
+    Recordings: "Sermons — Providence Church ~ 261220sermon2.mp3".
+  - #3160 Faithful Stones Church, Buffalo NY: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Sermons on church discipline and Christmas; nothing that adds a position.
+    Recordings: "The Gospel of Church Discipline (Selected Scriptures) – Part 2" (19 Jan 2025).
+  - #4990 Emmanuel Church, Bothell WA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Jerry Owen, "The Word of Light" (6 Dec 2026): Christians should want to spread their culture, first "by preaching the good news", then "we're going to persuade, and then we're going to legislate" against evils such as child sacrifice. He also calls Jesus "the true Israel" (13 Dec); the modern state is not mentioned.
+    Recordings: "Peace on Earth, Good Will to Men" (13 Dec 2026); "The Word of Light" (06 Dec 2026).
