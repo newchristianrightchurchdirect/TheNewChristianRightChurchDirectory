@@ -10803,3 +10803,9 @@ marq@christcovenantc.com cannot work, the part after the @ no longer exists.
 **Stance change:** #4609 New Hope Baptist Church, Stanford KY: genderStance unknown → complementarian (its adopted confession).
 
 **Address rows:** #3700, #3777, #3412, #4023, #3801, #3592, #4015, #3981, #3948, #3329, #5189, #3821, #3790, #3829, #3820, #512, #3785, #3774, #5624, #3763, #3793, #3762, #3973, #3769, #2002, #3917, #1212, #1921, #3808, #1701, #3918, #353, #3780, #3795, #3771, #3976, #3778, #3654, #3947, #4019, #3797, #3894, #3955, #3916, #3899, #3900, #3673, #3936, #3888, #3382, #3889, #3595, #3551, #916, #3884, #3878, #5290, #3841, #3729, #1732, #1976, #3848, #3320, #3978, #3357, #3886, #3813, #3731, #3766, #3824, #3339, #3751, #3959, #3738, #3616, #3814, #3902, #5406, #3805, #3881, #3849, #3914, #3337
+
+## 2026-12-31 — Batch 156 (`hide144.json`, `upd163.json`): one PC(USA) church hidden, two pairs settled
+
+- Hidden: #3953 Southminster Presbyterian, Crestwood MO; its own page says it belongs to the PC(USA).
+- #549 / #1436 (Providence, Durango and Farmington) and #1588 / #6267 (Liberti Fairmount and River Wards) are separate congregations; addresses and map positions fixed.
+- Scan: the sites of 191 churches missing from their denomination's list, or flagged denom_verify, were searched for denominations the owner's rule hides and for women pastors; 155 could be read, and no further case was found.
