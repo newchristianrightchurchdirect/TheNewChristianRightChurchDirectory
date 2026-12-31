@@ -9960,3 +9960,93 @@ marq@christcovenantc.com cannot work, the part after the @ no longer exists.
     OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Sermon on Romans 11 (1 Aug 2021) says "all Israel" means "the true Israel, those of faith, not flesh", and that the promises belong to Christ and those in him. Sermon on Romans 13 (29 Aug 2021) says rulers must apply God's ethic and not their own, but also tells members not to live in resistance to government or to dress up candidates as Christians.
     Positions set from this: zionistStance unknown → no.
     Recordings: "The Mystery of Israel" (01 Aug 2021); "A Gospel Centered Relationship with the Government" (29 Aug 2021).
+
+## 2026-12-30 — Batch 146: churches' own sermons and podcasts transcribed and read
+
+  - #3674 Grace Reformed Church, Jersey City NJ: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Three undated sermons from its own site checked (Ecclesiastes and Psalm 119 among them). They are expositions and touch none of the missing positions.
+  - #2142 New Life Fellowship, Holland MI: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Two December 2026 sermons checked. On Ephesians 2 the preacher says Christ abolished Israel's ceremonial and civil laws and made Jew and Gentile "one new man", which fits the record (not theonomic, "no" on Zionism). Nothing on the missing positions.
+    Recordings: "Sermons – New Life Fellowship ~ December-27-2026.mp3".
+  - #27 Christ the King Church, Greenville SC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 4 recording(s) looked at. Four sermons checked (2023-2024), all exposition or on infant baptism. Nothing that changes the record.
+  - #3288 Cornerstone Bible Church, Great Falls MT: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Three March 2026 sermons on John checked. Nothing on the missing positions.
+  - #3248 CityGate Church, Portage MI: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Sermons on the family (Dec 2023): wives are to "submit" and husbands to take responsibility; the pastor adds that God is "not an oppressive patriarchal figure". He speaks of husbands "building culture". This matches the complementarian record; nothing on the other missing positions.
+    Recordings: "Ephesians 5:22-33 Men and the Family" (10 Dec 2023); "Ephesians 5:22-33 Women and the Family" (05 Dec 2023).
+  - #50 Christ Reformed Evangelical Church, Annapolis MD: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 4 recording(s) looked at. On 14 Sep 2025 the church gave its Sunday school hour to Charlie Kirk, calling him "our brother" and thanking God for the minds changed through him; his killer is said to have believed a "totalitarian atheistic catechism". A March 2022 sermon is titled "The Temptation of Jesus: Spiritual Marxism". Both match the record.
+    Recordings: "Sunday School: Charlie Kirk (9/14/25)" (23 Sep 2025); "The Temptation of Jesus: Spiritual Marxism" (07 Mar 2022).
+  - #885 Westminster Presbyterian Church, Martinez GA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Three December 2026 sermons checked. Expositions only; nothing on the missing positions.
+  - #4174 Emmanuel Church, Helena MT: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. The only audio found is three 2015 posts whose files are no longer online. Nothing could be heard.
+  - #4214 Christ Covenant Church, Centralia WA: genderStance unknown → complementarian.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Pastor Aaron Ventura (22 Nov 2026) teaches that marriage has "a hierarchy", with the husband as head and wives submitting in all that does not go against God. At the church's marriage conference (16 Feb 2025) the guest speaker, Dave Hatcher, described history as the bride walking up the aisle to "victory, dominion, and glory".
+    Positions set from this: genderStance unknown → complementarian.
+    Recordings: "Marriage Conference - The Great Marriage & Yours" (16 Feb 2025); "The Spiritually Healthy Household (Colossians 3:18-21)" (22 Nov 2026).
+  - #3145 Trinity Baptist Church, Oktaha OK: sexualityStance unknown → traditional.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Sermon on Romans 1 (24 Apr 2023): homosexuality is "universally condemned" in both Testaments and "there is never a loophole", while anyone may come to Christ. A 2024 sermon speaks of Christ's return "when he raptures his church", without saying when that is, so the end-times record was left alone.
+    Positions set from this: sexualityStance unknown → traditional.
+    Recordings: "Romans 13:11-14" (08 Jul 2024); "Romans 1:26-32" (24 Apr 2023).
+  - #4031 First Baptist Church of Edmond, Edmond OK: socialJusticeStance unknown → anti_crt.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Podcast (18 Mar 2024): Pastor Blake Gideon will not promote a politics course by Russell Moore, David French and Curtis Chang, saying they are "contaminated with woke ideologies" and have "compromised on the issue of abortion". Other episodes teach the husband's headship and answer homosexuality and transgender claims for parents.
+    Positions set from this: socialJusticeStance unknown → anti_crt.
+    Recordings: "Ep. 12 Homosexuality and Transgenderism" (27 Feb 2024); "Ep. 9 Biblical Headship" (06 Feb 2024); "Ep. 14 Q&A" (18 Mar 2024).
+  - #2451 Covenant Reformed Baptist Church, Tullahoma TN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 1 recording(s) looked at. Only one recording found, a 2015 sermon. It touches none of the missing positions.
+  - #3268 Trinity Church Denver, Denver CO: zionistStance unknown → no; sexualityStance unknown → traditional.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Sermon on Matthew 5 (27 Oct 2025) argues against dispensationalism: "They're not two separate peoples of God. There is one." Sermon on Matthew 19 (31 May 2026): "Gay marriage by definition can't occur." Sermon on Proverbs 14:1 (17 Aug 2025) calls feminism "the ideological acceptance of women's folly as wisdom". On Matthew 22 (16 Aug 2026) he says Christ's lordship reaches laws, taxes and business.
+    Positions set from this: zionistStance unknown → no; sexualityStance unknown → traditional.
+    Recordings: "Jesus and the Household (Matthew 19:1-15)" (31 May 2026); "Giving to Caesar & Giving to God (Matthew 22:1-46)" (16 Aug 2026); "Women's Folly (Proverbs 14:1)" (17 Aug 2025); "Fulfill the Law (Matthew 5:17-20)" (27 Oct 2025).
+  - #2541 Grace Baptist Church, West Blocton AL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Three 2026 sermons on Genesis 48-49 checked. Nothing on the missing positions.
+  - #4134 Redeemer Community Church, Centennial CO: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 1 recording(s) looked at. One long recording checked (a 27 December service on John 1). Nothing on the missing positions.
+  - #4054 Pole Creek Baptist Church, Candler NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. The church holds a yearly Sanctity of Life service. On 19 Jan 2025 the preacher said there is "no situation" when killing the child is okay, rape and incest included, and that the unborn are entitled to the rights in the Constitution. In January 2023 a pregnancy center told the church it had helped at least 45 women who changed their minds. No call to outlaw abortion at once or by steps was heard, so no abortion position was set.
+    Recordings: "Sanctity of Life Service" (15 Jan 2023); "The Sanctity of Life, Genesis 1:24" (19 Jan 2025).
+  - #3918 Immanuel United Reformed Church, Jasper County IN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Its site offers only three videos on YouTube and Vimeo, which could not be read automatically. Nothing was heard.
+  - #4915 Immanuel Reformed Church, Birmingham AL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Only sung canticles and one short recording found on its site. Nothing on the missing positions.
+  - #4182 King's Park International Church, Durham NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Its own sermons: in Nov 2020 the lead pastor taught that "innocent bloodshed" includes both the 1920 Ocoee killings of Black voters and abortion, and praised laws against both racism and abortion. Its own team page calls the lead pastor's wife "Pastor Bomi Roberson", Women's Director.
+    Recordings: "Kingdom Politics: Part 3 - Pastor Reggie Roberson" (08 Nov 2020).
+  - #4916 Trinity Reformed Church, Huntsville AL: socialJusticeStance unknown → anti_crt; genderStance unknown → complementarian.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. A recording by Jason Cherry (11 May 2026), "Seven Reasons to Reject Marxism", says a "Marxist heuristic" and "identity politics or wokeness" have entered evangelical churches. His class for women (18 Apr 2025) teaches wives to submit and to help in the husband's mission. A 2022 talk by Matt Carpenter warns postmillennialists against putting their hope in political programs.
+    Positions set from this: socialJusticeStance unknown → anti_crt; genderStance unknown → complementarian.
+    Recordings: "Women Preparing for Marriage - Jason Cherry [Sunday School]" (18 Apr 2025); "Seven Reasons to Reject Marxism | Blog by Jason Cherry" (11 May 2026); "Apolitical Postmillennialism - Matt Carpenter" (25 Oct 2022).
+  - #3947 Dillingham Presbyterian Church, Buncombe County NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Sermon on the mustard seed (19 Apr 2026): Christ's kingdom grows by "gradual, progressive advancing" until it is greater than all kingdoms, and the gospel has made the world safer and more just. On 26 Apr 2026 he welcomed "whole countries declaring themselves Christian nations". This sounds postmillennial, but he does not use the word, so the position is left open.
+    Recordings: "Mark 4:30-32 – What the Kingdom Grows to Become" (19 Apr 2026); "Ephesians 2:1-22 – God’s Dwelling Place Being Built" (26 Apr 2026).
+  - #33 Christ Covenant Reformed Presbyterian Church, Wylie TX: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. The site's audio is mainly psalm singing. A 2014 sermon on 1 Peter and a conference talk by a missionary to the Muslim world were checked; neither touches the missing positions.
+    Recordings: "Conferences & Lectures – Christ Covenant ~ Merf Conference.mp3".
+  - #4919 Trinity Reformed Church, Tucson AZ: sexualityStance unknown → traditional.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Sermon on 1 Corinthians 6 (8 Jun 2026) lists homosexual practice and living as the other sex among the sins that keep people out of God's kingdom, and stresses that "such were some of you".
+    Positions set from this: sexualityStance unknown → traditional.
+    Recordings: "1 Corinthians 6:9-11" (08 Jun 2026).
+  - #4928 Trinity Reformed Evangelical Church, Orange Park FL: genderStance unknown → complementarian.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Pastor Jimmy Gill (23 Aug 2026): "female ordination is the kiss of death for any church", because the minister represents Christ to his bride. On 30 Aug 2026 he criticized churches that closed out of fear during COVID and said "the church is always leading the culture".
+    Positions set from this: genderStance unknown → complementarian.
+    Recordings: "The Dawn of a New Creation (John 20)" (23 Aug 2026); "Sent with the Spirit (John 20)" (30 Aug 2026).
+  - #4926 Trinity Presbyterian Church, Valparaiso FL: christianNationalism unknown → sympathetic.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Six-week class "Our Founding Faith" before the 2026 election. The teacher, Nate Pierpoint, says (1 Nov 2026) that America's founders meant "Christian liberty", that "we are a Christian nation where people of other faiths" were tolerated, and that pluralism is something "we would decry today". A class on covenant children (26 Apr 2026) discusses baptism and new birth without taking a side on Federal Vision.
+    Positions set from this: christianNationalism unknown → sympathetic.
+    Recordings: "Covenant Children" (26 Apr 2026); "Our Founding Faith - Week 06" (01 Nov 2026).
+  - #4927 Trinity Presbyterian Church of Winter Springs, Winter Springs FL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Three older sermons (2019-2020) checked. Nothing on the missing positions.
+  - #4218 Evangelical Reformed Church, Tacoma WA: genderStance unknown → complementarian.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. An elder's sermon on Titus 2 (8 Nov 2026) teaches young women to be "working at home" and submissive to their husbands, and rejects "our modern version of feminism". Pastor Rich Hamlin (13 Dec 2026) asks whether the church is known only as "anti-woke, anti-gay, anti-abortion", adding that not all of those are bad to be known for.
+    Positions set from this: genderStance unknown → complementarian.
+    Recordings: "Our Spiritual Reputation ~ Romans 1:8-15 | Evangelical Reformed Church ~ 2026-12-13_Our-Spiritual-Reputation_Romans-1_8-15_Pastor-Rich-Hamlin.mp3"; "The Three Sphered Life ~ Elder Ryan Frederick ~ Titus 2:1-15 | Evangelical Reformed Church ~ 2026-11-08-The-Three-Sphered-Life-Ryan-Frederick-Titus-2-1-15-update.mp3".
+  - #4932 Trinity Reformed Church, Newnan GA: eschatology unknown → postmill; zionistStance unknown → no.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Jimmy Oliver (20 May 2025) says postmillennialism is "the position that your leadership holds here", that the church is "the new Israel" and that there is "no separate Jewish millennium". The church hosted Kenneth Gentry for a postmillennialism conference on 16 Sep 2023. On the Dobbs anniversary (26 Jun 2023) Thomas Countess regretted that it was "not a comprehensive criminalization of the murder of the unborn" and held up King Josiah, who finished the job. This leans toward abolition, but he does not speak about step-by-step laws, so no abortion position was set.
+    Positions set from this: eschatology unknown → postmill; zionistStance unknown → no.
+    Recordings: "Roe V. Wade Anniversary - Thomas Countess [Exhortation]" (26 Jun 2023); "Postmillennialism - Jimmy Oliver [Sermon]" (20 May 2025).
+  - #4939 Valley Covenant Church, Lewiston ID: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Two sermons checked (Easter 2025 and 20 Dec 2026). The Easter sermon calls the church of Jews and Gentiles God's temple today. No clear statement on the missing positions.
+    Recordings: "Valley Covenant Church is a Reformed, Evangelical church in Lewiston, Idaho that exists to ~ 2025.4.20-Kellen-Easter-Sunday-89dB.m4a".
+  - #4182 King's Park International Church, Durham NC: its own team page lists "Pastor Bomi Roberson", the lead pastor's wife, as Women's Director. Sources: https://www.kingspark.org/team ; https://www.kingspark.org/about (HIDDEN: WOMAN PASTOR)
