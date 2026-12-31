@@ -10611,3 +10611,33 @@ marq@christcovenantc.com cannot work, the part after the @ no longer exists.
     OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Three sermons from 2026 checked, including the mustard seed and leaven (28 Jun 2026), which speaks of the kingdom's great growth but names no millennial view. Nothing plain enough for the missing positions.
     Recordings: "The Mustard Seed and Leaven (Matthew 13:31–35)" (28 Jun 2026).
   - #4576 leadership corrected: Jacob Clutts → Sam Hinkson, Senior Pastor (https://fbchenderson.org/about/team).
+
+## 2026-12-30 — Batch 151: churches' own sermons and podcasts transcribed and read
+
+  - #2767 Occoquan Bible Church, Woodbridge VA: abolitionStance unknown → pro_abolition; genderStance complementarian → patriarchal; culturalEngagement single_issue → mixed.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Pastor David Schrock ("Who Gets to Wield the Sword?", 2 Nov 2025) tells voters whom to refuse the sword of government: the wicked, "soft men" and gay men, untested young men, and women, saying a nation that depends on women to wield the sword "is not demonstrating strength, righteousness, or wisdom". He criticized the Virginia Republican Party for running a gay lieutenant governor candidate. In "Abolishing Abortion in Our Day" (19 Jan 2025) he calls people to "encourage the work of abolition", wants politicians "refusing to compromise" and policies giving "equal protection under the law", and says petitioning legislators is necessary. He and others from the church joined the March for Life in 2016; no petition or other recent public action by the church was found.
+    Positions set from this: abolitionStance unknown → pro_abolition; genderStance complementarian → patriarchal; culturalEngagement single_issue → mixed.
+    Recordings: "Who Gets to Wield the Sword? The Ideal and the Real (Romans 13:4) | Sun, 02 Nov 2025" ( Schrock); "Abolishing Abortion in Our Day: How Three Women Teach Us to Stand For Life | Sun, 19 Jan 2025" ( Schrock).
+  - #1744 Trinity Presbyterian Church, Spartanburg SC: christianNationalism unknown → critical; culturalEngagement unknown → mixed.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Teaching on the civil magistrate (4 Sep 2022): those who long for a "return to Christendom" seem to want church and state intermingled, and "that is not the Westminster confession of faith". The church's own podcast (31 Oct 2025) compares the methods of Christian nationalists, naming Stephen Wolfe, with those of Charles Finney, and speaks of a "Christian nationalist playbook" that turns young men against their elders. On Sanctity of Life Sunday (21 Jan 2024) the congregation was urged to contact government officials constantly, with respect, about abortion.
+    Positions set from this: christianNationalism unknown → critical; culturalEngagement unknown → mixed.
+    Recordings: "Westminster Confession of Faith Chapter by Chapter: 23. Of the Civil Magistrate" (04 Sep 2022); "Jeremiah 32:26-35 (Sanctity of Life Sunday)" (21 Jan 2024); "57. Revival & Christian Nationalism, Part 2" (31 Oct 2025).
+  - #4230 Alliance Berean Church, Alliance NE: zionistStance unknown → yes.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Pastor's sermon on Romans 11 (18 Jan 2026): God is "not done with Israel", which has led his family "to be self-proclaimed Zionists. We believe that the Jews have a right to exist in the land". He adds that this is not blanket support for everything the Israeli government does.
+    Positions set from this: zionistStance unknown → yes.
+    Recordings: "Unfinished Business | Romans 11:1-36" (18 Jan 2026).
+  - #6352 Jordan Valley Church PCA, West Jordan UT: sexualityStance unknown → traditional.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Rev. Jonathan Stoddard: "identifying as transgender is sinful", because God made two biological sexes (6 May 2024). His video "Error of Nationalism" (12 Apr 2021) rejects the idea that a true American must be a Christian and links that kind of nationalism to Germany before Hitler; this agrees with the listed position. On racism (1 Nov 2021) he mentions critical race theory without judging it.
+    Positions set from this: sexualityStance unknown → traditional.
+    Recordings: "The Kingdom of God: Error of Nationalism" (12 Apr 2021); "Biblical Gender & Sexuality: Gospel Hope for Transgender Struggles" (06 May 2024); "Who Am I: Identity & Ethnicity" (01 Nov 2021).
+  - #4319 Faith Bible Church, Lincoln NE: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. On the church's podcast (5 Aug 2020) a teacher says the biggest recent confusion is "assuming that America is the new Israel": promises to Israel "do not automatically become the promises made to American democracy". Israel's civil laws are treated as guides for living together, not as law for the nation (4 Mar 2020). Nothing plain enough for the missing positions.
+    Recordings: "Interpreting Biblical Law: Exodus, Leviticus, Numbers, & Deuteronomy" (4 Mar 2020 ); "Biblical, Political Hermeneutics: Daniel" (5 Aug 2020 ).
+  - #5302 Poquoson Baptist Church, Poquoson VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Three December 2026 sermons on suffering checked. Nothing on the missing positions.
+  - #5330 First Baptist Church of Ashland City, Ashland City TN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Three sermons checked (2022 and December 2025). The rapture is mentioned in passing; nothing plain enough for the missing positions.
+  - #4556 Burlington Baptist Church, Burlington KY: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Six recordings were chosen, including "The Coming Antichrist" (20 Feb 2022), but the podcast host refused our downloads on 30 Dec 2026. Not heard.
+  - #2401 Christ Church Carpinteria, Carpinteria CA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 6 recording(s) looked at. Six sermons were chosen, including "The Sixth Commandment" (30 Nov 2025) and "Jesus Explains the End Times" (7 Sep 2025), but the podcast host refused our downloads on 30 Dec 2026. Not heard.
