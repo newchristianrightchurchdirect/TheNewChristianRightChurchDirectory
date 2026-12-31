@@ -10549,3 +10549,7 @@ marq@christcovenantc.com cannot work, the part after the @ no longer exists.
     OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Pastor Gary Wagner on Psalm 11 (13 Dec 2026) uses Gary North's three kinds of religion: power, escapist and "dominion". He puts the church in the last, called to "advance his kingdom" until "the kingdoms of the world become the kingdoms of our God"; says the righteous man "understands that the law of God has got to be the foundation of his nation"; and faults Christian leaders who backed "pro-abortionist" Republicans. He mocks the hope to "fly away in the rapture": why is it easier "to believe that Satan will win than that Jesus will win?" On Psalm 10 (6 Dec 2026) he rejects the Marxist division of society into oppressed and oppressors, names "tyrannical DEI teachers", and calls Joshua's generation "godly first-generation Reconstructionists".
     Positions set from this: theonomy unknown → theonomic; socialJusticeStance unknown → anti_crt.
     Recordings: "A Remedy For Escapism (Psalm 11)" (12-13); "A Prayer For The Collapse Of Humanism (Psalm 10)" (12-06).
+
+## 2026-12-30 — #4393 X Church, Canal Winchester OH, hidden (owner decision)
+
+- approved true → false, flag review_nonfit. Its own Inspired Podcast ("the role of women", 26 Jan 2022) objects to churches that "will not let a woman be a pastor". No woman is titled pastor on its team page (https://thex.church/about/, read 2026-12-30). No position changed.
