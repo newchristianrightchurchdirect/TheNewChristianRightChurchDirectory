@@ -10665,3 +10665,86 @@ marq@christcovenantc.com cannot work, the part after the @ no longer exists.
     OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 6 recording(s) looked at. Preaching on Luke 21 (22 Aug 2023) the pastor says: "As a historic pre-millennialist, I believe that the very end of the great tribulation, detailed in the book of Revelation, is what is being described here."
     Positions set from this: eschatology unknown → premill.
     Recordings: "The Coming of the Son of Man" (22 Aug 2023).
+
+## 2026-12-31 — Batch 153: churches' own sermons and podcasts transcribed and read
+
+  - #5636 Faith Fellowship Church, Oak Brook IL: eschatology unknown → premill; theonomy unknown → non_theonomic; christianNationalism unknown → critical; genderStance unknown → complementarian.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 3 recording(s) looked at. Pastor David Lovi's video on Christian nationalism (11 May 2026): "I am unabashedly pre-millennial"; "I'm not a theonomist"; and "Our hope is not Christian nationalism, but in Christ". He rejects ethnic, theocratic and utopian forms of it, but accepts the name if it only means wanting revival in one's own nation, and says Christians should "influence law and culture and education". Women cannot hold the office of elder. He says no earthly nation, "not even the nation of Israel", is the holy nation; that alone does not settle the Zionism position.
+    Positions set from this: eschatology unknown → premill; theonomy unknown → non_theonomic; christianNationalism unknown → critical; genderStance unknown → complementarian.
+    Recordings: "Christian Nationalism - Striving for a Holy Nation" (11 May 2026).
+  - #5235 Village Church, Richmond VA: abolitionStance unknown → incrementalist; theonomy unknown → sympathetic.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 6 recording(s) looked at. Pastor Steve Gentry's sermon on the Virginia abortion amendment (18 Oct 2026, in the series Politics and Christ) tells the church "You must vote no" and calls the rape, incest and health exceptions "red herrings". On the church's podcast (23 Jul 2020) the abortion abolition movement is called foolish because "it's an all-or-nothing thing", and Christians are told to celebrate "incremental victories". In the talk of 19 Jun 2020: "Everyone's a theonomist. It's just an issue of timing", with God's law to be applied "to modern society", while pointing to the 1689 Confession's general principles of justice. The 6 Dec 2026 sermon names the millennial views but does not choose one.
+    Positions set from this: abolitionStance unknown → incrementalist; theonomy unknown → sympathetic.
+    Recordings: "A Covidly Candid Conversation (Part 2)" (19 Jun 2020); "Abortion, Part 2" (23 Jul 2020); "The Savior Is Born: Week 2 - "Joy"" (06 Dec 2026); "Politics and Christ: Week 6 - "The Abortion Amendment"" (18 Oct 2026).
+  - #5694 Emmanuel Baptist Church, Sterling CO: culturalEngagement limited_mission → mixed.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 6 recording(s) looked at. Pastor Sean Cole led a voting discussion at the church (25 Oct 2026): rulers' standard for just law is the Bible, voting is a duty, and he went through Colorado's ballot measures on taxes, fentanyl, child trafficking, school sports by sex and surgery on minors, giving his own view on many while telling people to vote their conscience on candidates. He expects a final, personal Antichrist (3 Nov 2024) but names no millennial view. A guest from Christian Witness to Israel (6 Jun 2021) rejects both replacement theology and dual-covenant theology; as a guest he does not set the church's position.
+    Positions set from this: culturalEngagement limited_mission → mixed.
+    Recordings: "Christian Witness to Israel (2) (Audio)" (06 Jun 2021); "The Antichrist, the Apostasy and the Anointing (Audio)" (03 Nov 2024); "Colorado Voting Discussion with Pastor Sean (Audio)" (25 Oct 2026).
+  - #4551 Bethlehem Baptist Church, La Center KY: zionistStance unknown → no.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 6 recording(s) looked at. Associate Pastor Adam Rogers on Romans 11 (9 Nov 2025) expects a great number of ethnic Jews to be saved at the end, but says "in Jesus, there is one people, one body, the church" and that Paul is "not hoping for the reconstitution of ethnic Israel and a temple and a sacrificial system". Pastor Tim Harvey on Romans 13 (12 Apr 2026) teaches submission to authority as God's order. No millennial view is named.
+    Positions set from this: zionistStance unknown → no.
+    Recordings: "11/09/2025 Romans 11:25-32" (09 Nov 2025); "04/12/2026 Romans 13:1-4" (12 Apr 2026).
+  - #3164 Puxico First Baptist Church, Puxico MO: eschatology unknown → amill.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 3 recording(s) looked at. The pastors' own End Times discussion (7 Aug 2022) asks of the amillennial position "Why do we hold to that specific view? Because it's correct", teaches that Satan was bound at Christ's first coming, and calls dispensationalism a new doctrine from the 1800s. This also agrees with the listed Zionism position.
+    Positions set from this: eschatology unknown → amill.
+    Recordings: "End Times" (07 Aug 2022).
+  - #5381 Grace Fellowship of South Forsyth, Cumming GA: christianNationalism unknown → critical; culturalEngagement limited_mission → mixed.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 6 recording(s) looked at. In the church's question time GraceTalk (29 May 2022): "There are no Christian nations... you can't have a Christian nation", though Christians should be engaged as citizens. On 9 Jan 2022 the speakers say God has given civil government the task of restraining evil and of protecting unborn children, that it is not doing so, and "we call them to do that".
+    Positions set from this: christianNationalism unknown → critical; culturalEngagement limited_mission → mixed.
+    Recordings: "GraceTalk 5-29-22" (29 May 2022); "GraceTalk 1-9-22" (09 Jan 2022).
+  - #3034 Noblesville Baptist Church, Noblesville IN: sexualityStance unknown → traditional.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 4 recording(s) looked at. The church's own podcast (Feb 2024) tells one man's story of leaving homosexuality and calls it a "sinful lifestyle". On abortion (30 Mar 2023) the hosts argue that a heartbeat limit is inconsistent, because the child is human from conception, which agrees with the listed abolition position. On 6 Nov 2023 they say God prohibits women from holding the office of elder.
+    Positions set from this: sexualityStance unknown → traditional.
+    Recordings: "S3: Ep. 26 - God's Grace Amidst Sexual Sin (Part 2)" (26 Feb 2024); "S1: Ep. 11 - Demolishing Pro-Abortion Arguments" (30 Mar 2023); "S3: Ep. 25 - God's Grace Amidst Sexual Sin" (16 Feb 2024); "S2: Ep. 22 - Philosophy of Women's Ministry" (06 Nov 2023).
+  - #4506 Maple Grove Church, Topeka IN: culturalEngagement single_issue → mixed.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 3 recording(s) looked at. Pastor Jason Gingerich, What is Caesar's and What is God's (26 Oct 2026), says the state has no authority to redefine marriage, parenthood or the difference between man and woman, or to close churches, and that every ruler answers to Christ. On the kingdom (14 Jul 2025) he says it grows until it "fills the whole earth", but names no millennial view.
+    Positions set from this: culturalEngagement single_issue → mixed.
+    Recordings: "What is Caesar's and What is God's" (26 Oct 2026); "The Kingdom of God" (14 Jul 2025).
+  - #5135 Grace Fellowship Sanford, Sanford FL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 4 recording(s) looked at. Guest preacher Pete Alwinson (10 Mar 2024) said "We're not promoting Christian nationalism, we're promoting Christ"; as a guest he does not set the church's position. Pastor Tim Iamaio's sermons on John 11, sexual ethics and anxiety gave nothing on the missing positions.
+    Recordings: "Anxiety and the Kingdom of God" (8 Nov 2026 ); "Jesus and the Jews" (23 Dec 2018); "Sexual Ethics Pt. 3: The Path to Pleasure" (16 Jan 2022); "The Majestic Masculinity of King Jesus: Realities of the Kingdom of God" (10 Mar 2024).
+  - #4381 Maranatha Baptist Church, Columbus OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 6 recording(s) looked at. Older recordings only touch the missing positions: a former pastor in 2016 told people to vote their own conscience and warned of pressure on Christian colleges, and a 1982 sermon speaks of being ready for the rapture. Neither is the present pastor. Pastor Andrew Shearer's sermon on Deborah (5 Jul 2026) gives nothing further.
+    Recordings: "Ready For The Rapture" (17 Oct 1982); "Deborah: Mother of Israel" (05 Jul 2026); "Bible Thinking And Politics" (03 Jul 2016).
+  - #2497 First Baptist Church Chattahoochee, Atlanta GA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 3 recording(s) looked at. A guest from Jews for Jesus (23 Jul 2018) spoke of a coming day when Israel repents as a nation; as a guest he does not set the church's position. The 6 Nov 2019 message teaches male headship in the family, which agrees with the listed position.
+    Recordings: "Genesis 3:1-16 - Male and Female Equality and the Gloriously Liberating Truth of Headship" (06 Nov 2019); "Avi Snyder from Jews for Jesus - A Message from the Word - Romans" (23 Jul 2018).
+  - #5388 Maricopa Springs Family Church, Maricopa AZ: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 3 recording(s) looked at. In the New Year sermon (7 Jan 2024) the preacher grieves over a petition for abortion rights and calls abortion murder, but says nothing about how the law should change. Two sermons on Hebrews gave nothing more.
+    Recordings: "Hebrews Introduction" (14 Jan 2024); "New Year Vision" (07 Jan 2024); "Hebrews 1:1-2" (21 Jan 2024).
+  - #5686 Westport Baptist Church, Denver NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 3 recording(s) looked at. Three 2026 sermons (Matthew 16, 1 Thessalonians 4, Luke 2) checked. Nothing on the missing positions.
+    Recordings: "Matthew 16:13-19 - Building With Jesus" (28 Dec 2026); "1 Thessalonians 4:3-8 - Sexual Purity (Part 3)" (28 Jun 2026); "Luke 2:8-14 - Peace In The Midst Of A Chaotic World!" (10 Dec 2026).
+  - #4267 Stromsburg Evangelical Free Church, Stromsburg NE: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 3 recording(s) looked at. Three sermons (2017-2019) by Pastors Keet Redden and Jim Kappers checked. Nothing on the missing positions.
+  - #3224 Trinity Baptist Church, Marion OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 3 recording(s) looked at. Three May 2022 recordings checked. Nothing on the missing positions.
+  - #5015 First Baptist Church of Kenova, Kenova WV: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 3 recording(s) looked at. Three December 2026 sermons checked. Nothing on the missing positions.
+  - #5088 Pillar Baptist Church, Fremont CA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 3 recording(s) looked at. Three December 2026 sermons checked. Nothing on the missing positions.
+  - #4358 Substance Church, Ashland OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 3 recording(s) looked at. Three sermons (2016, 2020, 2026) checked. Nothing on the missing positions.
+  - #4426 Redemption Hill Church, Columbus OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 3 recording(s) looked at. Three sermons on Luke 11-12 (Nov-Dec 2026) checked. They teach readiness for Christ's return without naming a millennial view.
+    Recordings: "Luke 12:35-48; Blessed Are the Ready" (27 Dec 2026).
+  - #4823 Evergreen Baptist Church, Cashmere WA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 0 recording(s) looked at. Looked for sermons and podcasts on 31 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4526 Heather Hills Baptist Church, Indianapolis IN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 0 recording(s) looked at. Looked for sermons and podcasts on 31 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #1648 Antioch Presbyterian Church, Woodruff SC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 0 recording(s) looked at. Looked for sermons and podcasts on 31 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #126 New Hope Baptist Church, Seneca KS: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 0 recording(s) looked at. Looked for sermons and podcasts on 31 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4354 Kerusso Baptist Church, Hamilton OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 0 recording(s) looked at. Looked for sermons and podcasts on 31 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #5340 First Baptist Church of Goodpine, Jena LA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 0 recording(s) looked at. Looked for sermons and podcasts on 31 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #3233 Christ's Church, Federal Way WA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 0 recording(s) looked at. Looked for sermons and podcasts on 31 Dec 2026: its website was read and it has a messages page, but no recording or podcast we could open turned up there.
+  - #2996 Antioch Baptist Church, Lewisburg KY: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 0 recording(s) looked at. Looked for sermons and podcasts on 31 Dec 2026: its website was read, but no sermon audio or podcast turned up.
+  - #4508 College Park Castleton → renamed Castleton Community Church, Indianapolis IN: sexualityStance unknown → traditional; website, phone, email, address, map point and leadership filled in; flag no_public_info removed.
+    IDENTIFIED (2026-12-31): the church's own history page (https://castletoncc.com/history) says the congregation called College Park Castleton became self-governing on 1 April 2020 and has been named Castleton Community Church since 14 June 2020. Its own site gives the address 5825 E 91st Street, Indianapolis 46250, phone (317) 842-0862, Lead Pastor and elder Tommy Johnston, and associate pastors and elders Eric Swanson and Luke Jones. John Crowder, who signed the Indiana petition under the church's former name, is not on the staff page, so that signer's present role is unconfirmed. Its beliefs page says God created humans male and female and ordained marriage as a lifelong covenant between one man and one woman. Its own sermon podcast was found and is queued to be read; not yet researched to the full standard.
+  - #2387 Beryl Baptist Church, Vilonia AR: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 0 recording(s) looked at. Its website links The Patriot Pastor's Podcast by Pastor Wade Lentz (92 episodes, September 2020 to October 2024). On 31 Dec 2026 the hosting company refused every recording tried, so none could be heard. Titles include "Christian Nationalism??", "Politics and the Pulpit", "Why Women Can't Preach" and "Patriotism and the Church". A title alone does not show the position, so nothing is set from it.
