@@ -10050,3 +10050,5 @@ marq@christcovenantc.com cannot work, the part after the @ no longer exists.
     OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Two sermons checked (Easter 2025 and 20 Dec 2026). The Easter sermon calls the church of Jews and Gentiles God's temple today. No clear statement on the missing positions.
     Recordings: "Valley Covenant Church is a Reformed, Evangelical church in Lewiston, Idaho that exists to ~ 2025.4.20-Kellen-Easter-Sunday-89dB.m4a".
   - #4182 King's Park International Church, Durham NC: its own team page lists "Pastor Bomi Roberson", the lead pastor's wife, as Women's Director. Sources: https://www.kingspark.org/team ; https://www.kingspark.org/about (HIDDEN: WOMAN PASTOR)
+
+- 2026-12-30: repaired the internal record flags of 43 hidden rows that had been saved as single letters (hide lists passed flags as text). No visible row and no stance was affected.
