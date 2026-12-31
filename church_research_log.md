@@ -10192,3 +10192,360 @@ marq@christcovenantc.com cannot work, the part after the @ no longer exists.
     Recordings: "Sermon: Our God Of Mercy And Justice | December 20th, 2026" (27 Dec 2026).
   - #4964 Christ Covenant Church, Enterprise OR: no position change.
     OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Three messages of December 2026 checked. Nothing on the missing positions.
+
+## 2026-12-30 — Batch 149: churches' own sermons and podcasts transcribed and read
+
+  - #4055 First Baptist Church of North Pole, North Pole AK: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #4485 Fairview Baptist Church, Edmond OK: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #4342 Word and Spirit Covenant Church, Omaha NE: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4482 Christ Presbyterian Church, Grandview MO: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4359 Koinos Church, Troy OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #2995 Grace Reformed Baptist Church, Fountain Inn SC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4451 Foothills Reformed Church, Winchester OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3257 Los Angeles Reformed Presbyterian Church, Los Angeles CA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #2126 Bethlehem Reformed, Freeman SD: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4035 By the Word Baptist Church (formerly First Baptist Church of Briar), Azle TX: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #252 Christ Church of Radford, Christiansburg VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #181 Emmaus Bible Church, Omaha NE: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #109 Eastside Baptist Church, Twin Falls ID: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4063 Immanuel Baptist Church, Pikeville KY: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4051 Vision Community Church, Marsing ID: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4053 Wellspring Bible Fellowship, Roseburg OR: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3301 St. John's Reformed Church, Friedensburg PA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #2698 Immanuel Free Reformed Church, Stevens PA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #3275 Heritage Presbyterian Church, Cumming GA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4040 Woodlawn Baptist Church, Baton Rouge LA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #32 Grace Life Church of Dallas, McKinney TX: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #4032 First Baptist Church of Buffalo, Buffalo MO: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4204 Church of the King, McAllen TX: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #4037 First Baptist Church of Mena, Mena AR: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4043 Cross & Crown Church, Warrenton VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3274 Chalcedon Presbyterian Church, Cumming GA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #21 Trinity Church, Coeur d'Alene ID: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #282 Faith Orthodox Presbyterian Church, Lincoln NE: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4144 Covenant Presbyterian Church, Buford GA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #214 Christ Reformed Baptist Church, Edmond OK: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #4021 Reformation Church of Elizabeth, Elizabeth CO: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #3245 Providence Church, Caro MI: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #17 Covenant Bible Church, Georgetown TX: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #2656 Harvest Mission Baptist Church, Aubrey TX: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #216 Grace Reformed Baptist Church of Elgin, Elgin OK: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #1507 Christ the King Presbyterian Church, Norman OK: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #893 Harvest Church PCA, Orange City IA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #2684 Hopewell Church, Ashland OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4348 Cross View Church, Orrville OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4387 The Bridge Church, Miamisburg OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3678 Grace Reformed Church, Columbia MO: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #3074 Oak Grove Baptist Church, Paducah KY: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3045 Providence Church, Earleville MD: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4062 Redemption Church, Jacksonville NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4189 Ebenezer Christian Center, Tulsa OK: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4652 Bible Reformed Presbyterian Church of Wyoming Valley, Forty Fort PA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4921 Christ Covenant Church, Steamboat Springs CO: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3270 Christ Church Lakeland, Lakeland FL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3265 Iglesia Bautista Nueva Esperanza, Woodland CA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3303 Columbia Bible Assembly, Columbia TN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3227 Covenant Baptist Church, Baker FL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #3276 Bethany Baptist Church, Tennille GA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4650 Little River Presbyterian Church, Goshen VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3291 Grace Bible Fellowship, Canastota NY: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #52 Immanuel Presbyterian Church, Clinton MS: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #3686 Big Ridge Presbyterian Church, Dickenson County VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4034 High Point Baptist Church, Mayfield KY: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3254 Grace Christian Fellowship, Queen Creek AZ: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #105 Christendom Reformed Baptist Church, Sioux City IA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #59 Redeemer Reformed Church, Oklahoma City OK: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3910 Providence Reformed Church, Des Moines IA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4049 Morning Star Missionary Baptist Church, Keota OK: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4061 Shelby Maranatha Bible Baptist Church, Shelby OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3264 Trinity Covenant Church, Terra Bella CA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4085 Christ the King Presbyterian Church (Shelby), Shelby MI: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #1755 Woodruff Road Presbyterian Church, Simpsonville SC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #3290 Fellowship Baptist Church, Brooklyn NY: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #3304 Christ Reformed Presbyterian Church, Paris TN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #3250 Jubilee Christian Family Church, Franklin WI: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #3944 Reformed Presbyterian Church, Manassas VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3690 Providence Reformed Presbyterian Church, Wytheville VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #2675 Hope Baptist Church, Springfield MO: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4123 Reformed Presbyterian Church of Birmingham, Hoover AL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3295 Mint Hill Presbyterian Church, Mint Hill NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3272 Solid Rock Worship Center, Mount Dora FL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4143 True Grace Church, Spring Hill FL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4135 Saint Athanasius Reformed Catholic Church, Fort Collins CO: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4148 Salem Reformed Church, Rome GA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4150 The River Community Church, Iowa City IA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4153 Christ Reformed Baptist Church, Metamora IL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3246 Faith Victory Fellowship, Buchanan MI: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4170 White Oak Bible Church, Akeley MN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4186 Sovereign Christ Church, Mansfield OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4180 Christ is King Baptist Church, Syracuse NY: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4187 Trinity Reformed Episcopal Church, Mason OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3269 Providence Reformed Evangelical Church, Grand Junction CO: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #58 All Souls Reformed Church, Green Camp OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #35 Reformation Presbyterian Church, Sheboygan WI: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #48 All Saints Reformed Church, Mandeville LA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4058 Calvary Chapel Saint Paul, Saint Paul MN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4041 Pleasant Hill Bible Church, Bedford PA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #3277 Vertical Church, Boise ID: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #31 Phoenix Reformed Baptist Church, Phoenix AZ: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #34 Brainerd Hills Reformed Presbyterian Church, Chattanooga TN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #106 Reformed Baptist Church of Tama, Tama IA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #3252 Covenant Bible Church, Palmer AK: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #4158 Trinity Evangelical Church, Pratt KS: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3262 Covenant Reformed Church of Sacramento, Sacramento CA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #3253 Valley Fellowship, Wasilla AK: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3677 Greenville Presbyterian Church, Taylors SC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #4136 Covenant Presbyterian Church, Belleview FL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4172 Sovereign Grace OPC, Doniphan MO: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4141 Christ the King Baptist Church, Plant City FL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #4209 Grace Reformed Presbyterian Church, Dublin VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3259 Covenant Church, Mentone CA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3293 East Syracuse House Church, East Syracuse NY: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #966 Trinity Presbyterian Church, DeMotte IN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #4154 New Hope Church, Carmel IN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3278 The Well Reformed Church, Boise ID: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #63 Christ Church of Morgantown, Morgantown WV: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #4930 Reformation Parish, Senoia GA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3946 Presbyterian Reformed Fellowship, Morehead City NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4646 Calaveras Presbyterian Church, Vallecito CA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4651 Tabb Street Presbyterian Church, Petersburg VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4649 Lebanon Presbyterian Church, Goshen VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4145 Providence Reformed Presbyterian Church, Covington GA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3286 Sunrise Baptist Church, Petal MS: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4197 Holy Trinity Reformed Evangelical Church, Greenville SC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4917 Covenant Reformed Church, Fairbanks AK: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4918 Cross and Crown Reformed Church of Flagstaff, Flagstaff AZ: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4184 Christ the King Anglican Church, Dayton OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #4925 Covenant First Presbyterian Church, Live Oak FL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4923 Christ Church, Pace FL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #4935 King's Covenant Church, Nampa ID: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4940 Cornerstone Reformed Church, Carbondale IL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4949 Covenant Reformed Church, Sulphur LA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4947 Christ Presbyterian, Baton Rouge LA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4959 Christ Church, Raleigh NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #1361 Sandhills Presbyterian Church, Southern Pines NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #4961 Covenant Community Presbyterian, Orient OH: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #4960 Christ Church Boone, Boone NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4968 Providence Reformed Church, Union City PA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4966 Trinity Reformed Church, Beaverton OR: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4163 Grace and Peace Presbyterian Church, California MD: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4980 King's Covenant Reformed Church, Georgetown TX: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4988 Christ Church Tri-Cities, Richland WA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4993 King's Cross Church, Wenatchee WA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #4992 King's Church, Spokane Valley WA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4989 Christ Covenant Church, Mount Vernon WA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3150 Dandridge Community Church, Dandridge TN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #174 Catherine Lake Baptist Church, Richlands NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3255 Covenant Reformed Church, Heber Springs AR: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3282 Fox Lake Community Church, Fox Lake IL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4057 Grace Fellowship Church, Davenport IA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4727 Redeemer Church, Demotte IN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #3593 Trinity Chapel Charlotte, Weddington NC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #4977 Christ Covenant Presbyterian Church, Granbury TX: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4740 Trinity Church, Bolivar MO: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4983 Trinity Reformed Presbyterian Church, Magnolia TX: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3271 Sharon Orthodox Presbyterian Church, Hialeah FL: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3302 Foothills Christian Assembly, Edgefield SC: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4648 Faith Presbyterian Church Reformed, Kemp TX: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #1585 Laurel Highlands Presbyterian Church, Bovard PA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #1904 Providence Presbyterian Church, Sugar Land TX: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #1948 Calvary Reformed Presbyterian Church, Hampton VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #4950 Christ the King Church, Belfast ME: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #39 Christ Church Searcy, Searcy AR: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4991 Holy Covenant Church, Mead WA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church posts on YouTube, but no video there matched the topics still missing.
+  - #440 Christ Church Presbyterian, Irvine CA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website could not be read by our tool, and no podcast was found in Apple's podcast directory.
+  - #4127 Grace Orthodox Presbyterian Church, Costa Mesa CA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4212 Sterling Presbyterian Church, Sterling VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4210 Grace Orthodox Presbyterian Church, Lynchburg VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4047 Broadview Baptist Church, Lubbock TX: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3273 Atlanta Presbyterian Fellowship, Atlanta GA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: the church's sermons are on SermonAudio, which does not allow AI tools to read it, and no podcast or other audio was found.
+  - #4933 Christ Church Troy, Troy ID: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4936 Palouse Fellowship, Moscow ID: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4934 Emmanuel Reformed Church, Moscow ID: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4704 Reformation Church of Washington, Iowa, Washington IA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4647 Christ Church of Story City, Story City IA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4954 Emmanuel Reformed Church, North Branch MN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4962 Trinity Reformed Church, Tulsa OK: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #3950 Southbridge Community Church, Chatham County GA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #1967 Dickenson First Presbyterian Church, Haysi VA: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #4995 Christ the King Presbyterian Church, Evansville WI: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: its website was read and Apple's podcast directory searched, but no sermon audio or podcast we could read turned up.
+  - #4971 King's Cross Reformed, Columbia TN: no position change.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 0 recording(s) looked at. Looked for sermons and podcasts on 30 Dec 2026: no working website is on file and no podcast was found in Apple's podcast directory.
+  - #3258 Reformed Heritage Church, Los Gatos CA: theonomy unknown → theonomic; socialJusticeStance unknown → anti_crt.
+    OWN SERMONS AND PODCASTS STUDIED (2026-12-30): 3 recording(s) looked at. Pastor Gary Wagner on Psalm 11 (13 Dec 2026) uses Gary North's three kinds of religion: power, escapist and "dominion". He puts the church in the last, called to "advance his kingdom" until "the kingdoms of the world become the kingdoms of our God"; says the righteous man "understands that the law of God has got to be the foundation of his nation"; and faults Christian leaders who backed "pro-abortionist" Republicans. He mocks the hope to "fly away in the rapture": why is it easier "to believe that Satan will win than that Jesus will win?" On Psalm 10 (6 Dec 2026) he rejects the Marxist division of society into oppressed and oppressors, names "tyrannical DEI teachers", and calls Joshua's generation "godly first-generation Reconstructionists".
+    Positions set from this: theonomy unknown → theonomic; socialJusticeStance unknown → anti_crt.
+    Recordings: "A Remedy For Escapism (Psalm 11)" (12-13); "A Prayer For The Collapse Of Humanism (Psalm 10)" (12-06).
