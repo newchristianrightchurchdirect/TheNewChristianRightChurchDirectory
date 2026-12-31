@@ -2,7 +2,7 @@
 
 Generated 2026-12-31 by `scripts/partial-research-queue.ts` — approved rows still `signature_only` (petition rows) or `partial_research` (non-petition rows researched in part).
 PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petition signature so far.
-**Totals:** 261 rows — AL 4 (4 partial) · AR 6 (6 partial) · AZ 5 (5 partial) · CA 17 (17 partial) · CO 4 (4 partial) · CT 2 (2 partial) · DE 5 (5 partial) · FL 19 (18 partial) · GA 13 (12 partial) · HI 2 (2 partial) · IA 2 (1 partial) · ID 2 (2 partial) · IL 6 (6 partial) · IN 16 (16 partial) · KS 5 (5 partial) · KY 30 (30 partial) · LA 8 (8 partial) · MA 2 (2 partial) · MD 4 (4 partial) · ME 1 (1 partial) · MI 1 (1 partial) · MN 1 (1 partial) · MO 7 (7 partial) · MS 1 (1 partial) · MT 3 (3 partial) · NC 7 (7 partial) · ND 1 (1 partial) · NE 5 (5 partial) · NH 1 (1 partial) · NJ 8 (8 partial) · NV 2 (2 partial) · NY 6 (6 partial) · OH 6 (5 partial) · OK 2 (2 partial) · PA 4 (4 partial) · SC 5 (5 partial) · SD 3 (3 partial) · TN 9 (9 partial) · TX 11 (11 partial) · UT 2 (2 partial) · VA 15 (15 partial) · VT 1 (1 partial) · WA 2 (2 partial) · WI 3 (3 partial) · WV 1 (1 partial) · WY 1 (1 partial)
+**Totals:** 228 rows — AL 4 (4 partial) · AR 6 (6 partial) · AZ 5 (5 partial) · CA 17 (17 partial) · CO 4 (4 partial) · CT 2 (2 partial) · DE 5 (5 partial) · FL 19 (18 partial) · GA 13 (12 partial) · HI 2 (2 partial) · IA 2 (1 partial) · ID 2 (2 partial) · IL 6 (6 partial) · IN 8 (8 partial) · KS 5 (5 partial) · KY 7 (7 partial) · LA 8 (8 partial) · MA 2 (2 partial) · MD 4 (4 partial) · ME 1 (1 partial) · MI 1 (1 partial) · MN 1 (1 partial) · MO 7 (7 partial) · MS 1 (1 partial) · MT 3 (3 partial) · NC 7 (7 partial) · ND 1 (1 partial) · NE 5 (5 partial) · NH 1 (1 partial) · NJ 8 (8 partial) · NV 2 (2 partial) · NY 6 (6 partial) · OH 4 (3 partial) · OK 2 (2 partial) · PA 4 (4 partial) · SC 5 (5 partial) · SD 3 (3 partial) · TN 9 (9 partial) · TX 11 (11 partial) · UT 2 (2 partial) · VA 15 (15 partial) · VT 1 (1 partial) · WA 2 (2 partial) · WI 3 (3 partial) · WV 1 (1 partial) · WY 1 (1 partial)
 
 
 ## AL — 4 rows, 4 partial
@@ -58,7 +58,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site blocks automated reading or refuses the request.
 - **#3641 Rehoboth Reformed Church**, Cerritos — PARTIAL 2026-12-25 · flags: denom_verify
   Its denomination's own list (read 2026-12-25) does not show this church. A church list (faithstreet.com) names Michael Voytek as pastor since 2011 and rehobothreformedchurch.org as its site, which does not answer.
-- **#3652 Calvary Reformed Chapel**, San Joaquin County — PARTIAL 2026-12-26 · flags: city_is_county, denom_verify
+- **#3652 Calvary Reformed Chapel**, Stockton — PARTIAL 2026-12-26 · flags: denom_verify, website_removed, corrected
   It gives its beliefs in a few basic lines. Church lists place it in the Reformed Church in America, but its own pages name no denomination, so that is not settled. CHANNELS SEARCHED for the marker words (2026-12-26): YouTube (titles only; its videos are blo…
 - **#3996 Mariposa Reformed Baptist Church**, Mariposa County — PARTIAL 2026-12-25 · flags: city_is_county
   The recorded site does not answer (2026-12-25).
@@ -215,7 +215,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6466 Westminster RP Church**, Prairie View — PARTIAL 2026-12-26 · flags: denominational_coverage, verify_stance, location_approximate
   The site gives only about 2053 characters of text. Its denomination's own list (read 2026-12-26) does not show this church. CHANNELS SEARCHED for the marker words (2026-12-26): YouTube (titles only; its videos are blocked here); SermonAudio (marker-word sea…
 
-## IN — 16 rows, 16 partial
+## IN — 8 rows, 8 partial
 
 - **#120 Christ Reformed Baptist Church**, New Castle — PARTIAL 2026-12-25 · flags: family_integrated
   The site blocks automated reading. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
@@ -227,22 +227,6 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The only web address is a Facebook page, which cannot be read here.
 - **#3115 Northside Reformed Baptist Church**, Highland — PARTIAL 2026-12-25 · flags: website_removed
   No website is recorded and none was found (2026-12-25).
-- **#4486 University Lutheran Church**, West Lafayette — PARTIAL 2026-12-25 · flags: verify_pastor
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4504 Charity Baptist Church**, Indianapolis — PARTIAL 2026-12-25
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4507 Victory Christian Fellowship**, North Manchester — PARTIAL 2026-12-25 · flags: location_approximate
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4508 Castleton Community Church**, Indianapolis — PARTIAL 2026-12-25 · flags: corrected
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4509 Brandywine Community Church**, Greenfield — PARTIAL 2026-12-25
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4512 Indy Metro Church**, Indianapolis — PARTIAL 2026-12-25 · flags: verify_pastor
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4515 Post Road Christian Church**, Indianapolis — PARTIAL 2026-12-25
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4524 Bloomington Bible Church**, Bloomington — PARTIAL 2026-12-25 · flags: location_approximate
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches); podcast fee…
 - **#4530 Bethel Church**, Bluffton — PARTIAL 2026-12-25 · flags: location_approximate
   It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what i…
 - **#5628 The Remnant Reformed Baptist Church**, Scottsburg — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed, location_approximate
@@ -263,7 +247,7 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#5589 Emmanuel Southern Baptist Church**, Coffeyville — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed, location_approximate
   Only a Facebook page is recorded. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY traditional; the Baptist Faith and Me…
 
-## KY — 30 rows, 30 partial
+## KY — 7 rows, 7 partial
 
 - **#127 Community Well Church**, Thelma — PARTIAL 2026-12-24
   Its only web page is on Facebook, which cannot be read from here.
@@ -275,54 +259,8 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
   The site blocks automated reading or refuses the request. The rest of what is known is in the earlier entries above.
 - **#4034 High Point Baptist Church**, Mayfield — PARTIAL 2026-12-23 · flags: added_via_crosscheck, corrected
   No church website, social account or staff listing was found for this row (searches and candidate domains checked 2026-12-23). Signer not confirmed by any source found (web search; KY SOS filings where indexed). The Kentucky HB 523 pastors' statement (aboli…
-- **#4555 Bullitt Lick Baptist Church**, Shepherdsville — PARTIAL 2026-12-25 · flags: founders_listed, verify_pastor, location_approximate
-  The signer, Jim Orrick, is not named on the pages that could be read. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement → SEXUALITY t…
-- **#4569 Cumberland Baptist Church**, Russell Springs — PARTIAL 2026-12-25 · flags: location_approximate
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4573 Fellowship Louisville**, Louisville — PARTIAL 2026-12-25 · flags: verify_pastor
-  The leaders page shows no names, so the signer, Lee Nessmith, is still not confirmed. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here); podcast feed (every episode title and summary). Only what is quote…
-- **#4574 First Baptist Church**, Barlow — PARTIAL 2026-12-25 · flags: location_approximate
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4576 First Baptist Church**, Henderson — PARTIAL 2026-12-25
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4577 First Baptist Church**, Hindman — PARTIAL 2026-12-25 · flags: in_transition
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4581 First Baptist Church**, Silver Grove — PARTIAL 2026-12-25 · flags: location_approximate
-  The pastor (the signer) is confirmed, but the site has no statement of beliefs.
-- **#4588 Harmony Missionary Baptist Church**, Versailles — PARTIAL 2026-12-25 · flags: verify_pastor
-  The pastor page shows no name, so the signer, Hunter Wood, is still not confirmed. It holds the New Hampshire Confession. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is quoted here bears…
-- **#4591 Heritage Baptist Church**, Lexington — PARTIAL 2026-12-25 · flags: founders_listed, verify_pastor
-  The site does not name a pastor, so the signer, Daniel Akers, is still not confirmed. It holds the New Hampshire Confession. Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Nashville Statement → SEXU…
-- **#4598 Kings Baptist Church**, Taylorsville — PARTIAL 2026-12-25 · flags: location_approximate
-  The signer, Jarrad Mattingly, is the worship pastor; the senior pastor, Derrick Ousley, did not sign. The site has no statement of beliefs. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is…
-- **#4599 Lakeville Baptist Church**, Salyersville — PARTIAL 2026-12-25 · flags: verify_pastor, location_approximate
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4601 Liberty Avenue Baptist Church**, Berea — PARTIAL 2026-12-25
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4603 Living Hope Baptist Church**, Hopkinsville — PARTIAL 2026-12-25 · flags: location_approximate
-  The site gives only about 199 characters of text. The rest of what is known is in the earlier entries above.
-- **#4604 Locust Grove Baptist Church**, Girdler — PARTIAL 2026-12-25 · flags: location_approximate
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4607 Mt Washington Missionary Baptist Church**, Mt Washington — PARTIAL 2026-12-25 · flags: verify_pastor, location_approximate
-  The site does not name a pastor, so the signer, Zach Wilson, is still not confirmed. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked here). Only what is quoted here bears on a marker.
-- **#4609 New Hope Baptist Church**, Stanford — PARTIAL 2026-12-25
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4614 Oak Grove Baptist Church**, Cadiz — PARTIAL 2026-12-25 · flags: verify_pastor
-  The site has a "Pastor search committee survey" and does not name the signer, Nicholas Clark.
-- **#4621 Royal Spring Chapel**, Georgetown — PARTIAL 2026-12-25
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4627 Slaty Point Baptist Church**, Morehead — PARTIAL 2026-12-25
-  The staff page still holds the web designer's sample text ("connect@churchname.org"), so the pastor it names cannot be trusted and the signer, Rusty Hedrick, is not confirmed. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its vi…
-- **#4628 Smithfield Baptist Church**, Smithfield — PARTIAL 2026-12-25
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4635 The Point Community Church**, Frankfort — PARTIAL 2026-12-25 · flags: location_approximate
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
 - **#4636 The Solid Rock Baptist Church**, Benton — PARTIAL 2026-12-25 · flags: family_integrated, location_approximate
   Its only web presence is a SermonAudio page (Kyle Reeder, 920 sermons) with no statement of faith. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what is quoted here bears on a marker.
-- **#4637 Torch Community Church**, Florence — PARTIAL 2026-12-25
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
-- **#4639 Union Missionary Baptist Church**, Marion — PARTIAL 2026-12-25 · flags: verify_pastor, location_approximate
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time. CHANNELS SEARCHED for the marker words (2026-12-25): SermonAudio (20 marker searches). Only what i…
 - **#4689 Bethany Baptist Church**, Bowling Green — PARTIAL 2026-12-24 · flags: added_via_crosscheck, verify_stance, family_integrated, founders_listed, website_removed
   The recorded site gave no usable text on 2026-12-24 (down, empty or script-only). Its Founders Ministries listing (the church's own recorded affirmations, captured 2026-08-06) affirms the Danvers Statement → GENDER complementarian; the Nashville Statement →…
 
@@ -490,15 +428,11 @@ PARTIAL = researched in part (latest reason quoted); UNTOUCHED = only the petiti
 - **#6429 Peace Presbyterian Church of NY**, Bayside — PARTIAL 2026-12-25 · flags: denominational_coverage, verify_stance, location_approximate
   The site gives only about 75 characters of text. Its site refuses automated reading.
 
-## OH — 6 rows, 5 partial
+## OH — 4 rows, 3 partial
 
 - **#3296 Knox Orthodox Presbyterian Church**, Mount Vernon — UNTOUCHED · flags: denom_corrected, corrected, denom_verify, website_removed
-- **#4439 Abbe Road Baptist Church**, Elyria — PARTIAL 2026-12-25 · flags: verify_pastor
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time. CHANNELS SEARCHED for the marker words (2026-12-25): YouTube (titles only; its videos are blocked …
 - **#4458 First Baptist Church of Tallmadge**, Tallmadge — PARTIAL 2026-12-25 · flags: stale_leadership, verify_pastor, pastor_vacant
   The site gives only about 1129 characters of text.
-- **#4477 Delaware Bible Church**, Delaware — PARTIAL 2026-12-25 · flags: verify_pastor, location_approximate
-  It was searched for in the two passes above (web search and candidate addresses, up to 2026-12-23) and no website was found; it was not searched a third time.
 - **#4781 Landmark Church of Clermont County, Ohio**, Batavia — PARTIAL 2026-12-26 · flags: added_via_crosscheck, verify_stance, family_integrated
   The site gives only about 2446 characters of text.
 - **#5266 First Baptist Church of Howland**, Warren — PARTIAL 2026-12-25 · flags: added_via_crosscheck, verify_stance, founders_listed

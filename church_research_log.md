@@ -10795,3 +10795,11 @@ marq@christcovenantc.com cannot work, the part after the @ no longer exists.
     Recordings: "The Beginning of the End: The Rapture and Why It Matters" (l 2021); "12.20.26 | Isaiah 9:2-7 | Mark Stickler" (c 2026); "Sanctity of Life Sunday" (b 2020); "Will the Church go through the tribulation described by Christ in the 70th week of Daniel?" (p 2023).
   - #4515 Post Road Christian Church, Indianapolis IN: no position change.
     OWN SERMONS AND PODCASTS STUDIED (2026-12-31): 3 recording(s) looked at. Three autumn 2026 sermons from the church's podcast were read (13 Sep, 18 Oct, 6 Dec 2026). They are on the armor of God and Christmas and say nothing on the open questions.
+
+## 2026-12-31 — Batch 155 (`upd162.json`): addresses, one wrong website, leftover flags
+
+122 rows. 81 churches had junk or a county in place of a street address or town; the real address now comes from each church's own site (75 map positions reset, 15 phones and 7 emails added). #3652 Calvary Reformed Chapel had the website, phone and pastor of a different church in Ripon; removed, town set to Stockton. 32 rows read in full on 2026-12-26 still carried `signature_only`; removed. #4508 finished to the full standard. Five broken email fields fixed (#3258, #3220, #2378, #2633, #3367). Denomination set to SBC: #4614, #4576, #4603. Senior pastor corrected: #4509. YouTube still refused at 13:27 on 12-31; next try a day later.
+
+**Stance change:** #4609 New Hope Baptist Church, Stanford KY: genderStance unknown → complementarian (its adopted confession).
+
+**Address rows:** #3700, #3777, #3412, #4023, #3801, #3592, #4015, #3981, #3948, #3329, #5189, #3821, #3790, #3829, #3820, #512, #3785, #3774, #5624, #3763, #3793, #3762, #3973, #3769, #2002, #3917, #1212, #1921, #3808, #1701, #3918, #353, #3780, #3795, #3771, #3976, #3778, #3654, #3947, #4019, #3797, #3894, #3955, #3916, #3899, #3900, #3673, #3936, #3888, #3382, #3889, #3595, #3551, #916, #3884, #3878, #5290, #3841, #3729, #1732, #1976, #3848, #3320, #3978, #3357, #3886, #3813, #3731, #3766, #3824, #3339, #3751, #3959, #3738, #3616, #3814, #3902, #5406, #3805, #3881, #3849, #3914, #3337
