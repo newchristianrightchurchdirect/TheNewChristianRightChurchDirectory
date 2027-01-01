@@ -10809,3 +10809,10 @@ marq@christcovenantc.com cannot work, the part after the @ no longer exists.
 - Hidden: #3953 Southminster Presbyterian, Crestwood MO; its own page says it belongs to the PC(USA).
 - #549 / #1436 (Providence, Durango and Farmington) and #1588 / #6267 (Liberti Fairmount and River Wards) are separate congregations; addresses and map positions fixed.
 - Scan: the sites of 191 churches missing from their denomination's list, or flagged denom_verify, were searched for denominations the owner's rule hides and for women pastors; 155 could be read, and no further case was found.
+
+## 2027-01-01 — Batch 157 (`hide145.json`, `upd164.json`): duplicate pairs settled
+
+- Hidden as proven duplicates: #2150 Providence, Southfield MI (now Christ Presbyterian, #6123); #1474 Queens Presbyterian, Astoria NY (= Astoria Community Church, #6216); #6269 New Hope, "Wyncote PA" (= New Hope, Cherry Hill NJ, #1422).
+- Proven separate: #319/#363, #1448/#6222, #786/#6045, #5915/#5948, #6022/#827 (each listed on its own by the PCA).
+- Not settled: #439 (shares a phone with #5915 and #5948), #2033/#6379 (shared phone only), #493/#495 (shared address), #5131/#5528 (same pastor named), #3426/#3427.
+- Corrected: phone of #786 (it was #6045's); website, email and town of #3427 (old web address for sale); addresses of #1422, #6123, #6216; phones added for #6045, #5915, #6222, #6123; email for #319. No stance changed.
